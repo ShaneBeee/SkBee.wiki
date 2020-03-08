@@ -5,15 +5,15 @@ You can find this plugin on [**SpigotMC**](soon)
 # Recipes
 
 ## Custom Recipes:
-[**Shaped Recipe**](https://github.com/ShaneBeee/SkRecipe/wiki/Shaped-Recipe)   
-[**Shapeless Recipe**](https://github.com/ShaneBeee/SkRecipe/wiki/Shapeless-Recipe)   
-[**Cooking Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Cooking-Recipes)   
-[**Stonecutting Recipe**](https://github.com/ShaneBeee/SkRecipe/wiki/Stonecutting-Recipe)   
+[**Shaped Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Shaped-Recipe)   
+[**Shapeless Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Shapeless-Recipe)   
+[**Cooking Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Cooking-Recipes)   
+[**Stonecutting Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Stonecutting-Recipe)   
 
 ## Recipe Handling:
-[**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Locking-Unlocking-Recipes)  
-[**Removing Minecraft Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Remove-Minecraft-Recipe)    
-[**Knowledge Book**](https://github.com/ShaneBeee/SkRecipe/wiki/Knowledge-Book)  
+[**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Locking-Unlocking-Recipes)  
+[**Removing Minecraft Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Remove-Minecraft-Recipe)    
+[**Knowledge Book**](https://github.com/ShaneBeee/SkBee/wiki/Knowledge-Book)  
 
 ## Docs
 You can find all the docs on SkriptHub   
