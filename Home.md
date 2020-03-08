@@ -16,7 +16,7 @@ You can find this plugin on [**SpigotMC**](soon)
 [**Knowledge Book**](https://github.com/ShaneBeee/SkBee/wiki/Knowledge-Book)  
    
 # Boards
-## Scoreboard Stuff
+## Scoreboard Stuff:
 [**Scoreboards**](https://github.com/ShaneBeee/SkBee/wiki/Scoreboards)
 
 # Docs
