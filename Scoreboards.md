@@ -1,0 +1,42 @@
+# Effects
+## Title
+You can set the title of a scoreboard.   
+**Note:** Line 15 is top line 1 is bottom.
+- set title of %players%'s [score]board[s] to %string%   
+`set title of player's scoreboard to "MyServer"`   
+`set title of all players' scoreboards to "Our Serberder!`
+
+## Lines
+You can set or delete the lines of scoreboards
+- set line %number% of %players%'s [score]board[s] to %string%   
+`set line 1 of player's scoreboard to "this is a line"`   
+`set line 3 of all players' scoreboards to "hey, more lines"`
+
+
+- delete line %number% of %players%'s [score]board[s]   
+`delete line 1 of player's scoreboard`   
+`delete line 15 of all players' scoreboards`
+
+## Clear Board
+You can clear entire scoreboards.
+- clear %players%'[s] [score]board[s]
+- clear [score]board[s] of %players%     
+`clear scoreboard of player`   
+`clear scoreboards of all players`
+
+## Toggle Board
+You can toggle a scoreboard on or off
+- toggle [score]board[s] of %players% [to] (0¦on|1¦off)
+- toggle %players%'[s] [score]board[s] [to] (0¦on|1¦off)   
+`toggle scoreboard of player on`   
+`toggle scoreboard of all players' off`
+
+# Conditions
+## Scoreboard is on
+Check if a player's scoreboard is currently toggled on or not
+- scoreboard of %player% is on
+- scoreboard of %player% is(n't| not) on   
+```vb
+if scoreboard of player is on:
+    toggle scoreboard of player off
+```
