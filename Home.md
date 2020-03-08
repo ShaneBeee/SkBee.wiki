@@ -20,6 +20,9 @@ You can find this plugin on [**SpigotMC**](soon)
 ## Scoreboard Stuff:
 [**Scoreboards**](https://github.com/ShaneBeee/SkBee/wiki/Scoreboards)
 
+# Config
+The [**config**](https://github.com/ShaneBeee/SkBee/wiki/Config) for this addon is quite small and straight forward
+
 # Docs
 You can find all the docs on SkriptHub   
 [![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](http://skripthub.net/docs/?addon=SkRecipe)
