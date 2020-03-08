@@ -12,7 +12,7 @@ You can find this plugin on [**SpigotMC**](soon)
 
 ## Recipe Handling:
 [**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Locking-Unlocking-Recipes)  
-[**Removing Minecraft Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Remove-Minecraft-Recipe)    
+[**Removing Minecraft Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Remove-Minecraft-Recipes)    
 [**Knowledge Book**](https://github.com/ShaneBeee/SkBee/wiki/Knowledge-Book)  
 
 ## Docs
