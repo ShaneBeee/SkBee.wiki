@@ -14,11 +14,11 @@ You can find this plugin on [**SpigotMC**](soon)
 [**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Locking-Unlocking-Recipes)  
 [**Removing Minecraft Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Remove-Minecraft-Recipes)    
 [**Knowledge Book**](https://github.com/ShaneBeee/SkBee/wiki/Knowledge-Book)  
-
-## Docs
-You can find all the docs on SkriptHub   
-[![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](http://skripthub.net/docs/?addon=SkRecipe)
    
 # Boards
 ## Scoreboard Stuff
 [**Scoreboards**](https://github.com/ShaneBeee/SkBee/wiki/Scoreboards)
+
+# Docs
+You can find all the docs on SkriptHub   
+[![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](http://skripthub.net/docs/?addon=SkRecipe)
