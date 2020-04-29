@@ -20,6 +20,11 @@ You can find this plugin on [**SpigotMC**](soon)
 ## Scoreboard Stuff:
 [**Scoreboards**](https://github.com/ShaneBeee/SkBee/wiki/Scoreboards)
 
+# Virtual Furnace
+[**Fuels**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace)
+[**Recipes**]()
+[**Items**]()
+
 # Config
 The [**config**](https://github.com/ShaneBeee/SkBee/wiki/Config) for this addon is quite small and straight forward
 
