@@ -30,4 +30,4 @@ The [**config**](https://github.com/ShaneBeee/SkBee/wiki/Config) for this addon 
 
 # Docs
 You can find all the docs on SkriptHub   
-[![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](http://skripthub.net/docs/?addon=SkRecipe)
+[![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](http://skripthub.net/docs/?addon=SkBee)
