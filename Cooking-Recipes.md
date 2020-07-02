@@ -1,13 +1,13 @@
 Cooking recipes allow you to create custom recipes for cooking blocks, including furnaces, smokers, blast furnaces and campfires.  
 #### Here is the basic Syntax:
 ```vb
-register [new] (furnace|(blast furnance|blasting)|smok(er|ing)|campfire) recipe for %itemtype% (using|with ingredient) %itemtype% with id %string% [[and ]with exp[erience] %number%] [[and ]with cook[ ]time %timespan%] [in group %-string] 
+register [new] (furnace|(blast furnace|blasting)|smok(er|ing)|campfire) recipe for %itemtype% (using|with ingredient) %itemtype% with id %string% [[and ]with exp[erience] %number%] [[and ]with cook[ ]time %timespan%] [in group %-string] 
 ```
 
 ## Let's break it down:
 ### Registering a recipe for an item:
 ```vb
-register [new] (furnace|(blast furnance|blasting)|smok(er|ing)|campfire) recipe for %itemtype% 
+register [new] (furnace|(blast furnace|blasting)|smok(er|ing)|campfire) recipe for %itemtype% 
 ```
 Here we are setting the item which will be the result of this recipe, and we also decide which cooking block this recipe will register to.   
 #### Special Note:
