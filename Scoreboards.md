@@ -1,13 +1,13 @@
 # Effects
 ## Title
 You can set the title of a scoreboard.   
-**Note:** Line 15 is top line 1 is bottom.
 - set title of %players%'s [score]board[s] to %string%   
 `set title of player's scoreboard to "MyServer"`   
 `set title of all players' scoreboards to "Our Serberder!`
 
 ## Lines
 You can set or delete the lines of scoreboards
+**Note:** Line 15 is top line 1 is bottom. 
 - set line %number% of %players%'s [score]board[s] to %string%   
 `set line 1 of player's scoreboard to "this is a line"`   
 `set line 3 of all players' scoreboards to "hey, more lines"`
