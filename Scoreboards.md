@@ -27,7 +27,9 @@ This is only used if you happen to want to clear their board.
 `clear scoreboards of all players`
 
 ## Toggle Board
-You can toggle a scoreboard on or off
+You can toggle a scoreboard on or off.   
+When toggled off, a player won't see their scoreboard.   
+This helps when you want to create a command for player's to toggle their board on or off without having to worry about wiping and all that.
 - toggle [score]board[s] of %players% [to] (0¦on|1¦off)
 - toggle %players%'[s] [score]board[s] [to] (0¦on|1¦off)   
 `toggle scoreboard of player on`   
