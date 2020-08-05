@@ -18,7 +18,9 @@ You can set or delete the lines of scoreboards.
 `delete line 15 of all players' scoreboards`
 
 ## Clear Board
-You can clear entire scoreboards.
+You can clear entire scoreboards.   
+**Note:** Unlike some scoreboard addons, you do **NOT** need to clear/wipe the player's board each time you set lines.   
+This is only used if you happen to want to clear their board.
 - clear %players%'[s] [score]board[s]
 - clear [score]board[s] of %players%     
 `clear scoreboard of player`   
