@@ -6,7 +6,7 @@ You can set the title of a scoreboard.
 `set title of all players' scoreboards to "Our Serberder!`
 
 ## Lines
-You can set or delete the lines of scoreboards
+You can set or delete the lines of scoreboards.   
 **Note:** Line 15 is top line 1 is bottom. 
 - set line %number% of %players%'s [score]board[s] to %string%   
 `set line 1 of player's scoreboard to "this is a line"`   
