@@ -27,7 +27,7 @@ Check out all the cool things you can do with [**Text Components**](https://gith
 [**Modifying Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#modifying)   
 [**Hover Events**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#hover-event)   
 [**Click Events**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#click-event)   
-[**Sending Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#sending).  
+[**Sending Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#sending)   
 
 # Virtual Furnace
 [**Fuels**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#fuels)   
