@@ -1,0 +1,101 @@
+Text components are a system in Minecraft, which allows you to manipulate different parts of texts, with things like links, command suggestions, etc.   
+
+## CREATING:
+Creating a new text component is fairly simple, lets take a look at the syntax.
+```vb
+[a] [new] text component[s] (from|of) %strings%
+```
+This creates a new text component.   
+Let's take a look at an example
+```
+set {_a} to a new text component from "This is my new component"
+```
+Pretty simple right? Well, we're just getting started.
+
+## MODIFYING:
+We can modify these components to run some hover and click events. Let's take a look at what we can do.
+(Note: You can add both a hover and click event to one component)   
+
+### Hover Event
+By adding a hover event to your text component, when the player hovers over the text in the chat, they will see another message or even an item.   
+Syntax:   
+(Please note a `basecomponent` is actually just a text component)
+```vb
+[the] hover event of %basecomponents%
+```
+So what kind of hover events can we do?
+```vb
+[a] [new] hover event showing %strings%
+[a] [new] hover event showing %itemtype%
+```
+oooOOOooo fun!   
+Let's try adding a hover event to our previously made text component.
+```vb
+set hover event of {_a} to a new hover event showing "Look mah I'm hovering"
+```
+Pretty simple ya? YA?   
+Here is what it would look like:   
+![](https://i.imgur.com/oBKmSEg.png)   
+   
+How about with an item?
+```vb
+set hover event of {_a} to a new hover event showing player's tool
+```
+How's it look?   
+![](https://i.imgur.com/f1n9xcy.png)   
+OOOOO That's cool!
+
+### Click Event
+We can also make things happen when you click, let's check out the syntax  
+(Please note a `basecomponent` is actually just a text component)    
+```vb
+[the] click event of %basecomponents%
+```
+What kind of click events can we do? Well I'm glad you asked
+```vb
+[a] [new] click event to run command %string%
+[a] [new] click event to suggest command %string%
+[a] [new] click event to open (link|url) %string%
+[a] [new] click event to copy %string% to clipboard
+```
+Theres are pretty self explanatory.   
+Run command will make the player run the command when clicked.   
+Suggest command will put the command in the chat bar for the player, all setup and ready to go.   
+Open link will open a link for a player.   
+Copy to clipboard will copy the given text to the clipboard of the player, for easy pasting wherever they need.   
+
+So let's try adding a click event.
+```vb
+set click event of {_a} to a new click event to suggest command "/spawn"
+```
+How's it look?   
+(As you can see here, when the player clicks the message, it suggests the "/spawn" command for them)   
+![](https://i.imgur.com/QmGNI7z.png)
+
+## SENDING
+Well now that we have all these cool new components, what do we do with them?   
+You can send one or many components to a player   
+```vb
+send component {_a} to player
+send components {_a}, {_b} and {_c} to player
+```
+
+## BRINGING IT ALL TOGETHER
+Let's bring this all together in one big example.   
+In this example, we're going to send a message, where only part of it will show the player's tool.  
+We will save their tool in a variable, so when the player clicks that part of the message, they will receive one of the item.   
+(Clearly you're going to want to do some checks and such to make sure the player doesn't get an unlimited amount of said item, but this is just an example).  
+```vb
+command /item [<player>]:
+	trigger:
+		if arg-1 is not set:
+			set {item::%player%} to 1 of player's tool
+			set {_a} to a new text component from "Hey guys check out my cool "
+			set {_b} to a new text component from "&7[&bITEM&7] &r"
+			set {_c} to a new text component from "ain't she a beauty?"
+			set hover event of {_b} to hover event showing player's tool
+			set click event of {_b} to click event to run command "/item %player%"
+			send component {_a}, {_b} and {_c} to player
+		else:
+			give player 1 of {item::%arg-1%}
+```
