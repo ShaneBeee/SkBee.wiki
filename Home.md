@@ -22,7 +22,12 @@ You can find this plugin on [**SpigotMC**](soon)
 
 # Other Stuff
 ## Text Component Stuff:
-[**Text Component**](https://github.com/ShaneBeee/SkBee/wiki/Text-components)
+Check out all the cool things you can do with [**Text Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components)   
+[**Creating Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#creating)   
+[**Modifying Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#modifying)   
+[**Hover Events**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#hover-event)   
+[**Click Events**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#click-event)   
+[**Sending Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#sending).  
 
 # Virtual Furnace
 [**Fuels**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#fuels)   
