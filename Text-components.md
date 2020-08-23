@@ -1,6 +1,7 @@
 Text components are a system in Minecraft, which allows you to manipulate different parts of texts, with things like links, command suggestions, etc.   
 
 ## CREATING:
+### Text Component:
 Creating a new text component is fairly simple, lets take a look at the syntax.
 ```vb
 [a] [new] text component[s] (from|of) %strings%
@@ -11,6 +12,48 @@ Let's take a look at an example
 set {_a} to a new text component from "This is my new component"
 ```
 Pretty simple right? Well, we're just getting started.
+
+### Translate Component:
+Well these are super cool. Most of the words/messages in Minecraft are sent to the client in a translatable context. This means a little string is sent to the client and the client translates it based on the language they're using.   
+Here is an example of what it looks like in the English lang file:
+```
+ "item.minecraft.diamond_sword": "Diamond Sword",
+```
+So if you're holding a diamond sword in your hand, the server sends `"item.minecraft.diamond_sword"` and the client will translate this to "Diamond Sword", or whatever it is for said language.    
+So we can create a component based on that.   
+Syntax:
+```vb
+[a] [new] translate component[s] (from|of) %itemtypes/strings%
+[a] [new] translate component[s] (from|of) %string% (with|using) %objects%
+```
+In this first example, we can translate based on a string from the lang file, or from an item.   
+Here are some examples:
+```vb
+set {_a} to translate component from "item.minecraft.diamond_sword"
+set {_b} to translate component from a diamond sword
+set {_c} to translate component from player's tool
+```
+Now when sending these components to a player, it will match the language they have set.   
+Some of these translatable messages include different options, lets look at some examples from the English lang file:
+```json
+"death.fell.accident.ladder": "%1$s fell off a ladder",
+"death.fell.accident.vines": "%1$s fell off some vines",
+"death.fell.accident.weeping_vines": "%1$s fell off some weeping vines",
+```
+Here, `%1$s` would be replaced by the player's name.   
+How do we use these? Super simple, let's look at the pattern again:
+```vb
+[a] [new] translate component[s] (from|of) %string% (with|using) %objects%
+```
+So we just put in our objects area, the objects that will fit this part, ex:
+```vb
+set {_a} to translate component from "death.fell.accident.ladder" using player
+```
+Now when this message is sent to the client, they will see:
+```
+ShaneBee fell off a ladder
+```
+Super easy and fun right?
 
 ## MODIFYING:
 We can modify these components to run some hover and click events. Let's take a look at what we can do.
