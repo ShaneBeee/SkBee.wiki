@@ -15,6 +15,10 @@ Pretty simple right? Well, we're just getting started.
 
 ### Translate Component:
 Well these are super cool. Most of the words/messages in Minecraft are sent to the client in a translatable context. This means a little string is sent to the client and the client translates it based on the language they're using.   
+All of the translation options can be found in the lang file of the Minecraft jar (you'll need to unzip the jar).   
+```
+(minecraft data folder)/versions/1.16.2/assets/minecraft/lang/(lang).json)
+```
 Here is an example of what it looks like in the English lang file:
 ```
  "item.minecraft.diamond_sword": "Diamond Sword",
@@ -181,4 +185,18 @@ command /item [<player>]:
 			send component {_a}, {_b} and {_c} to player
 		else:
 			give player 1 of {item::%arg-1%}
+```
+
+Here is an example showing some translations in a simple "showoff" command
+```vb
+command /showoff:
+	trigger:
+		set {_a} to text component from "&7[&a&lShowOff&7 - &b&l%player%&7] &rCheck out my &7&l["
+		set {_b} to translate component from player's tool
+		set color format of {_b} to rgb(100, 150, 100)
+		set bold format of {_b} to true
+		set hover event of {_b} to hover event showing player's tool
+		set {_c} to text component from "&7&l] &raint she a beaut?"
+
+		send components {_a}, {_b} and {_c}
 ```
