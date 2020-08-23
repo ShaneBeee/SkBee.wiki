@@ -56,8 +56,48 @@ ShaneBee fell off a ladder
 Super easy and fun right?
 
 ## MODIFYING:
-We can modify these components to run some hover and click events. Let's take a look at what we can do.
-(Note: You can add both a hover and click event to one component)   
+We can modify these components with some formatting and also have them run some hover and click events. Let's take a look at what we can do.
+(Note: You can add both a hover and click event to one component, as well as formatting)   
+
+### Formatting
+There are several different format options for components, such as color, bold, italics, obfuscation, etc.   
+Let's look at the syntax:
+```vb
+[the] (color|bold|italic|(obfuscate[d]|magic)|strikethrough|underline[d]|insert[ion]) format of %basecomponents%
+```
+Color supports both color codes (ie: `blue`), as well as RGB colors (in Minecraft 1.16+)   
+Let's see some examples:
+```vb
+set {_a} to text component from "this is a nice line"
+set color format of {_a} to blue
+set color format of {_a} to rgb(100, 55, 100)
+```
+Pretty simple.   
+We can also add an insertion. This means when the player shift-clicks on the text, that text is copied into the chat.    
+Its kinda like the click event for suggesting a command, but this will copy to where their cursor is currently in the chat bar.   
+ex:
+```
+set insertion format of {_a} to " this will be copied"
+```
+Let's pretend the players chat field currently looks like this:
+```
+hi I'm typing a message
+```
+When they shift-click that text, they will see this:
+```
+hi I'm typing a message this will be copied
+```
+They can also click it many times:
+```
+hi I'm typing a message this will be copied this will be copied this will be copied this will be copied
+```
+
+The remaining format options just use booleans, ex:
+```vb
+set bold format of {_a} to true
+set italic format of {_a} to true
+set obfuscated format of {_a} to true
+```
 
 ### Hover Event
 By adding a hover event to your text component, when the player hovers over the text in the chat, they will see another message or even an item.   
