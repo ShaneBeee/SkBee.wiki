@@ -34,3 +34,29 @@ send "NBT: %pretty nbt from {_nbt} with split "" ""%" to player
 How it looks:
 ![](https://i.imgur.com/0TAiWWm.png)
 Oh.... now that's just fancy shmancy!!
+
+# Item From NBT
+This simple syntax allows you to get an item from an NBT string or compound.   
+If using a string, it must be the FULL nbt of an item.   
+Example of normal NBT string:
+```
+NBT: {Enchantments:[{id:"minecraft:unbreaking",lvl:3s}],Damage:0,display:{Name:'{"extra":[{"text":"BOB"}],"text":""}'}}
+```
+Example of FULL NBT string:
+```
+{id:"minecraft:diamond_sword",tag:{Damage:0,display:{Name:'{"extra":[{"text":"BOB"}],"text":""}'},Enchantments:[{id:"minecraft:unbreaking",lvl:3s}]},Count:1b}
+```
+Notice the "id", "tag" and "Count" tags? These are used to create the item stack.    
+We can also just use an NBT compound.   
+Syntaxes:
+```vb
+item[s] from nbt[s] %strings/nbtcompounds%
+nbt item[s] from %strings/nbtcompounds%
+```
+Examples:
+```vb
+set {_i} to item from nbt "{id:""minecraft:diamond_sword"",tag:{Damage:0,Enchantments:[{id:""minecraft:unbreaking"",lvl:3s}]},Count:1b}"
+set {_i} to item from nbt {_nbt}
+give player item from nbt {_nbt}
+set {_i::*} to items from nbt {_nbt::*}
+```
