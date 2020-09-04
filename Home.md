@@ -17,7 +17,7 @@ You can find this plugin on [**SpigotMC**](soon)
 [**Knowledge Book**](https://github.com/ShaneBeee/SkBee/wiki/Knowledge-Book)  
 
 # NBT
-## Advanced NBT
+## Advanced NBT (As of SkBee 1.6.0)
 [**NBT Compounds**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound)
    
 # Boards
