@@ -1,4 +1,4 @@
-## Pretty Printing
+# Pretty Printing
 Find NBT compounds really hard to read when you send to player and/or console?   
 For example, here is what printing the NBT of an item would look like:
 ![](https://i.imgur.com/IphORF1.png)
