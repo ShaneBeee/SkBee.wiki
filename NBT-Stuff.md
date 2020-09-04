@@ -24,7 +24,7 @@ Syntax:
 ```vb
 pretty nbt (of|from) %nbtcompounds/strings% (with|using) split %string%
 ```
-For the string part, simply choose what you want to split with. This can be 1 space, 2 spaces, a hyphen, whatever.
+For the string part, simply choose what you want to split with. This can be 1 space, 2 spaces, a hyphen, whatever.   
 Examples:
 ```vb
 set {_p} to pretty nbt of {_nbt} with split " "
