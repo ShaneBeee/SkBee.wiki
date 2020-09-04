@@ -22,6 +22,7 @@ You can find this plugin on [**SpigotMC**](soon)
 
 ## Extra NBT stuff
 [**Pretty Printing**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Stuff#pretty-printing) (As of SkBee 1.6.0)
+[**Item From NBT**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Stuff#item-from-nbt)
    
 # Boards
 ## Scoreboard Stuff:
