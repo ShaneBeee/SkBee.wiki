@@ -3,7 +3,7 @@ This is an addon for [**Skript**](https://github.com/SkriptLang/Skript) which al
 
 You can find this plugin on [**SpigotMC**](soon)
 
-# Recipes
+# ==Recipes==
 
 ## Custom Recipes:
 [**Shaped Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Shaped-Recipe)   
@@ -16,7 +16,7 @@ You can find this plugin on [**SpigotMC**](soon)
 [**Removing Minecraft Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Remove-Minecraft-Recipes)    
 [**Knowledge Book**](https://github.com/ShaneBeee/SkBee/wiki/Knowledge-Book)  
 
-# NBT
+# ==NBT==
 ## Advanced NBT (As of SkBee 1.6.0)
 [**NBT Compounds**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound)
 
@@ -24,11 +24,11 @@ You can find this plugin on [**SpigotMC**](soon)
 [**Pretty Printing**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Stuff#pretty-printing) (As of SkBee 1.6.0)   
 [**Item From NBT**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Stuff#item-from-nbt)
    
-# Boards
+# ==Boards==
 ## Scoreboard Stuff:
 [**Scoreboards**](https://github.com/ShaneBeee/SkBee/wiki/Scoreboards)
 
-# Other Stuff
+# ==Other Stuff==
 ## Text Component Stuff:
 Check out all the cool things you can do with [**Text Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components)   
 [**Creating Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#creating)   
@@ -37,14 +37,14 @@ Check out all the cool things you can do with [**Text Components**](https://gith
 [**Click Events**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#click-event)   
 [**Sending Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#sending)   
 
-# Virtual Furnace
+# ==Virtual Furnace==
 [**Fuels**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#fuels)   
 [**Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#furnace-recipes)   
 [**Items**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#creating-items)   
 
-# Config
+# ==Config==
 The [**config**](https://github.com/ShaneBeee/SkBee/wiki/Config) for this addon is quite small and straight forward
 
-# Docs
+# ==Docs==
 You can find all the docs on SkriptHub   
 [![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](http://skripthub.net/docs/?addon=SkBee)
