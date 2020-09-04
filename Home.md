@@ -18,7 +18,7 @@ You can find this plugin on [**SpigotMC**](soon)
 
 # NBT
 ## Advanced NBT
-[**NBT Compounds**]()
+[**NBT Compounds**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound)
    
 # Boards
 ## Scoreboard Stuff:
