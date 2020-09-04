@@ -1,0 +1,64 @@
+**NBTCompounds** are an advanced NBT object which offers more functionality than the normal NBT strings.   
+
+# Get
+So how do we get an NBT compound? Well its simple.   
+We can get the compound from a block (tile/block entity, such as a furnace, hopper, campfire, etc), entity, item or a new compound from a string.
+Syntax:
+```vb
+nbt compound (of|from) %blocks/entities/itemtypes/itemstacks/slots/strings%
+```
+examples:
+```vb
+set {_n} to nbt compound of target block of player
+set {_n} to nbt compound of event-entity
+set {_n} to nbt compound of player's tool
+set {_n} to nbt compound of (diamond sword of unbreaking 2 named "Mr Strong Stuff")
+set {_n} to nbt compound from "{}" #creates a blank compound
+set {_n} to nbt compound from "{name:""blah"",age:1b}" #creates a compound from a string
+set {_n} to nbt compound from {some::old::nbt::string::variable}
+```
+
+# Tags
+Tags allow us to get/set/delete different parts of the NBT compound.   
+## Get
+If we need to get the specific element of an NBT compound, we simply grab its tag.   
+Syntax:
+```vb
+tag %string% of %nbtcompound%
+```
+For the sake of this tutorial, we're going to use a made up NBT compound:
+```
+{name:"ShaneBee",health:10.0,pos:[1,64,1]}
+```
+So let's say you wanna get the name from the compound:
+```vb
+set {_name} to tag "name" of {_nbt}
+```
+This will return the string "ShaneBee". This getter will return the correct type, if its a list, use a list variable.
+```vb
+set {_pos::*} to tag "pos" of {_nbt}
+```
+This will return the pos tag as a list `1, 64 and 1`   
+
+## Set
+Need to change a tag? No problem.
+ex:
+```vb
+set tag "name" of {_nbt} to "Bob"
+```
+If the NBT compound is from an entity/block, it will update it directly. Items on the other hand will not update (silly NBT), you will need to replace the item.   
+ex:
+```vb
+set {_nbt} to nbt compound of player's tool
+set tag "SomeTag" of {_nbt} to 10
+set player's tool to item from nbt {_nbt}
+```
+
+## Delete
+Need to delete a tag? Yeah, we can do that too. 
+ex:
+```vb
+delete tag "SomeTag" of {_nbt}
+```
+Be careful when deleting tags from entities/blocks as it may screw them up. In most cases, Minecraft should default the value, but you never know.
+
