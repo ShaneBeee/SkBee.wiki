@@ -19,6 +19,9 @@ You can find this plugin on [**SpigotMC**](soon)
 # NBT
 ## Advanced NBT (As of SkBee 1.6.0)
 [**NBT Compounds**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound)
+
+## Extra NBT stuff
+[**Pretty Printing**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Stuff#pretty-printing) (As of SkBee 1.6.0)
    
 # Boards
 ## Scoreboard Stuff:
