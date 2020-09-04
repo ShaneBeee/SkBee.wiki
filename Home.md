@@ -15,6 +15,10 @@ You can find this plugin on [**SpigotMC**](soon)
 [**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Locking-Unlocking-Recipes)  
 [**Removing Minecraft Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Remove-Minecraft-Recipes)    
 [**Knowledge Book**](https://github.com/ShaneBeee/SkBee/wiki/Knowledge-Book)  
+
+# NBT
+## Advanced NBT
+[**NBT Compounds**]()
    
 # Boards
 ## Scoreboard Stuff:
