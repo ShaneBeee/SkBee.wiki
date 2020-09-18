@@ -3,7 +3,8 @@
 # Get
 So how do we get an NBT compound? Well its simple.   
 We can get the compound from a block (tile/block entity, such as a furnace, hopper, campfire, etc), entity, item or a new compound from a string.   
-The optional `copy` will return a copy of the NBT compound. This is useful when you dont want to manipulate the actual NBT compound of the object. Do not that NBT compounds of items and files will always return a copy.   
+The optional `copy` will return a copy of the NBT compound. This is useful when you don't want to manipulate the actual NBT compound of the object.    
+Do note that NBT compounds of items and files will always return a copy.   
 Syntaxes:
 ```vb
 nbt compound [copy] (of|from) %blocks/entities/itemtypes/itemstacks/slots/strings%
