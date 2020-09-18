@@ -2,12 +2,14 @@
 
 # Get
 So how do we get an NBT compound? Well its simple.   
-We can get the compound from a block (tile/block entity, such as a furnace, hopper, campfire, etc), entity, item or a new compound from a string.
-Syntax:
+We can get the compound from a block (tile/block entity, such as a furnace, hopper, campfire, etc), entity, item or a new compound from a string.   
+The optional `copy` will return a copy of the NBT compound. This is useful when you dont want to manipulate the actual NBT compound of the object. Do not that NBT compounds of items and files will always return a copy.   
+Syntaxes:
 ```vb
-nbt compound (of|from) %blocks/entities/itemtypes/itemstacks/slots/strings%
+nbt compound [copy] (of|from) %blocks/entities/itemtypes/itemstacks/slots/strings%
+nbt compound (of|from) file[s] %strings%
 ```
-examples:
+Examples:
 ```vb
 set {_n} to nbt compound of target block of player
 set {_n} to nbt compound of event-entity
@@ -16,6 +18,7 @@ set {_n} to nbt compound of (diamond sword of unbreaking 2 named "Mr Strong Stuf
 set {_n} to nbt compound from "{}" #creates a blank compound
 set {_n} to nbt compound from "{name:""blah"",age:1b}" #creates a compound from a string
 set {_n} to nbt compound from {some::old::nbt::string::variable}
+set {_n} to nbt compound of file "world/playerdata/some-uuid.dat"
 ```
 
 # Tags
