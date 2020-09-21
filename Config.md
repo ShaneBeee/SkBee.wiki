@@ -6,7 +6,6 @@ This is the default config file, incase for some reason you lose the notes
 
 settings:
   # Enable this if you would like to see more verbose debug messages
-  # Currently only enabled for recipes
   debug: false
 
 # Disable elements you do not plan to use.
@@ -27,7 +26,19 @@ elements:
   bound: true
 
   # Enable structure elements
+  # Note: Only available on 1.9.4+
   structure: true
+
+  # Enable VirtualFurnace elements
+  # Note: Only available on 1.13+
+  virtual-furnace: true
+
+  # Enable Text Component elements
+  text-component: true
+
+  # Enable pathfinding elements
+  # Note: Only available on Paper 1.13+
+  pathfinding: true
 
 recipe:
   # This is the namespace all recipes will be saved under, you can choose whatever you wish
