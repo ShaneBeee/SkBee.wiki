@@ -37,7 +37,7 @@ set tab completions for position 1 to "one", "two" and "three"
 Now when tab completing you will see these 3 options, but only for position 1. 
 
 ## Add
-You can also add to currently done completions.   
+You can also add to currently done completions. Add will only work if there is a current list of completions. If there isn't a list already (ie: in a custom command), you will need to set your own completions. Add does not support position.   
 Example:
 ```vb
 on tab complete of "/ver":
@@ -46,7 +46,7 @@ on tab complete of "/ver":
 This will show your current list of plugins along with your "fake plugin"
 
 ## Remove
-You can also remove from the current completions.   
+You can also remove from the current completions. Remove does not support position.   
 Example:
 ```vb
 on tab complete of "/ver":
@@ -85,3 +85,6 @@ Let's see how that would look.
 <img src="https://i.imgur.com/VVXuiD7.png" width="500">   
 
 As you can see here, depending what I type in for arg-1, the arg-2/position 2 changes accordingly. 
+
+# Examples
+Let's see a bigger example.
