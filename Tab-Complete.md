@@ -87,4 +87,18 @@ Let's see how that would look.
 As you can see here, depending what I type in for arg-1, the arg-2/position 2 changes accordingly. 
 
 # Examples
-Let's see a bigger example.
+Let's see a bigger example.   
+```vb
+on tab complete:
+	if event-string contains "/ver":
+		remove "Skript", "SkBee" and "skript-reflect" from tab completions
+		add "MyPlugin", "FakePlugin", "BestPlugin" to tab completions
+```
+In this example we removed Skript related plugins from our list, and replaced with some made up plugins.   
+
+```vb
+on tab complete:
+	if event-string contains "/ver":
+		set tab completions of position 1 to "Fake", "Plugin" and "List"
+```
+In this example we just created a fake plugin list, haha player trying to figure out my plugins.   
