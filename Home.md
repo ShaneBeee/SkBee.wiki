@@ -28,8 +28,7 @@ You can find this plugin on [**SpigotMC**](soon)
 ## Scoreboard Stuff:
 [**Scoreboards**](https://github.com/ShaneBeee/SkBee/wiki/Scoreboards)
 
-# ==Other Stuff==
-## Text Component Stuff:
+# ==Text Component==
 Check out all the cool things you can do with [**Text Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components)   
 [**Creating Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#creating)   
 [**Modifying Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#modifying)   
@@ -38,6 +37,7 @@ Check out all the cool things you can do with [**Text Components**](https://gith
 [**Sending Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#sending)  
 
 # ==Tab Completion==
+Tab completion allows you to manipulate the completion lists in a tab complete event.   
 [**Tab Complete Event**](https://github.com/ShaneBeee/SkBee/wiki/Tab-Complete#event)   
 [**Tab Completions**](https://github.com/ShaneBeee/SkBee/wiki/Tab-Complete#completions)   
 [**Tab Arguments**](https://github.com/ShaneBeee/SkBee/wiki/Tab-Complete#tab-arguments)   
