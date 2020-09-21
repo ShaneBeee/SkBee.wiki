@@ -16,7 +16,8 @@ Let's see an example:
 on tab complete of "/mycommand":
 ```
 Easy right?   
-There are also some event values:   
+
+## Event-Values 
 `event-string` = the command   
 `event-player` = the player that is currently tab completing   
 
