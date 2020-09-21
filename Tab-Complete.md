@@ -97,6 +97,7 @@ on tab complete:
 		remove "Skript", "SkBee" and "skript-reflect" from tab completions
 		add "MyPlugin", "FakePlugin", "BestPlugin" to tab completions
 ```  
+<img src="https://i.imgur.com/k68Fsu6.png" width="500">
 
 In this example we just created a fake plugin list, haha player trying to figure out my plugins:
 ```vb
@@ -104,3 +105,4 @@ on tab complete:
 	if event-string contains "/ver":
 		set tab completions of position 1 to "Fake", "Plugin" and "List"
 ```  
+<img src="https://i.imgur.com/TEllTpA.png" width="500">
