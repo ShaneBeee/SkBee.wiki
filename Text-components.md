@@ -157,7 +157,7 @@ set click event of {_a} to a new click event to suggest command "/spawn"
 ```
 How's it look?   
 (As you can see here, when the player clicks the message, it suggests the "/spawn" command for them)   
-![](https://i.imgur.com/QmGNI7z.png)
+![](https://i.imgur.com/W7l7qMh.png)
 
 ## SENDING
 Well now that we have all these cool new components, what do we do with them?   
