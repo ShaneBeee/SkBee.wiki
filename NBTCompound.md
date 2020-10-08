@@ -77,7 +77,11 @@ Like the rest of NBT you can simple get the custom NBT compound, which will stor
 set {_nbt} to nbt of target entity
 set {_custom} to tag "custom" of {_nbt}
 ```
-This will retrieve the custom NBT compound.
+This will retrieve the custom NBT compound.   
+You can also get nested tags:
+```vb
+set {_p} to tag "custom;points" of {_nbt}
+```
 
 ## Set
 You won't be able to set nested custom tags, ex:
