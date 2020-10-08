@@ -67,6 +67,7 @@ delete tag "SomeTag" of {_nbt}
 Be careful when deleting tags from entities/blocks as it may screw them up. In most cases, Minecraft should default the value, but you never know.
 
 # Entity/Block(TileEntity) Custom Tags
+**NOTE**: This is only supported on Minecraft 1.14+   
 Vanilla Minecraft does not natively support custom NBT on blocks and entities. With some hacky methods I was able to make this work. That said, this system is a little more confusing that other methods. You will not be able to put your custom tags wherever you want all willy nilly, they will need to hang out in the `custom` tag. This tag is specific to SkBee.   
 
 Setting nested tags is currently not supported but getting them is. 
