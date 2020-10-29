@@ -44,6 +44,10 @@ Tab completion allows you to manipulate the completion lists in a tab complete e
 [**Tab Completions**](https://github.com/ShaneBeee/SkBee/wiki/Tab-Complete#completions)   
 [**Tab Arguments**](https://github.com/ShaneBeee/SkBee/wiki/Tab-Complete#tab-arguments)   
 
+# ==World Creator==
+Create your own custom worlds.   
+[**World Creator**](https://github.com/ShaneBeee/SkBee/wiki/World-Creator)
+
 # ==Virtual Furnace==
 [**Fuels**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#fuels)   
 [**Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#furnace-recipes)   
