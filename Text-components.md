@@ -144,6 +144,7 @@ What kind of click events can we do? Well I'm glad you asked
 [a] [new] click event to suggest command %string%
 [a] [new] click event to open (link|url) %string%
 [a] [new] click event to copy %string% to clipboard
+[a] [new] click event to change to page %number%
 ```
 Theres are pretty self explanatory.   
 Run command will make the player run the command when clicked.   
@@ -200,3 +201,25 @@ command /showoff:
 
 		send components {_a}, {_b} and {_c}
 ```
+
+## BOOK PAGES:
+You can set pages of a book using text components. Same methods as above for creating new components with hover and click events.
+
+Simple Example:
+```vb
+set {_item} to a written book
+set {_a} to text component of "RULES"
+set hover event of {_a} to hover event showing "make sure to read our rules"
+set click event of {_a} to click event run command "/rules"
+set page 1 of {_item} to {_a}
+set book author of {_item} to "Bob"
+set book title of {_item} to "MyBook"
+give player 1 of {_item}
+```
+From my testing, book author/title need to be set AFTER setting the pages. Not sure why, but thats just how it works.
+
+Books have a fancy click event too:
+```vb
+[a] [new] click event to change to page %number%
+```
+This allows a click to change pages... neat right?!?!
