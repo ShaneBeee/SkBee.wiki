@@ -36,6 +36,7 @@ Check out all the cool things you can do with [**Text Components**](https://gith
 [**Hover Events**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#hover-event)   
 [**Click Events**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#click-event)   
 [**Sending Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#sending)  
+[**Book Pages**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#book-pages)   
 
 # ==Tab Completion==
 Tab completion allows you to manipulate the completion lists in a tab complete event.   
