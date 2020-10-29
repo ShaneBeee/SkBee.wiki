@@ -1,5 +1,8 @@
 SkBee allows you to create simple worlds, similar to that of a world management plugin such as MultiVerse.
 
+### NOTE:
+- World creator is disabled by default in the SkBee config. Enable it if you wish to use it.   
+
 ## CREATING A WORLD CREATOR
 To get started, we will need to create a new world creator. 
 
