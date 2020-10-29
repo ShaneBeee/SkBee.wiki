@@ -74,12 +74,13 @@ Vanilla Minecraft does not natively support custom NBT on blocks and entities. W
 Setting nested tags is currently not supported but getting them is. 
 
 ## Get
-Like the rest of NBT you can simple get the custom NBT compound, which will store all of your custom tags.
+Like the rest of NBT you can simply get the custom NBT compound, which will store all of your custom tags.
 ```vb
-set {_nbt} to nbt of target entity
+set {_nbt} to nbt compound of target entity
 set {_custom} to tag "custom" of {_nbt}
 ```
-This will retrieve the custom NBT compound.   
+This will retrieve the custom NBT compound.  
+ 
 You can also get nested tags:
 ```vb
 set {_p} to tag "custom;points" of {_nbt}
