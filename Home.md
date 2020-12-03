@@ -1,7 +1,7 @@
 Welcome to **SkBee**.   
 This is an addon for [**Skript**](https://github.com/SkriptLang/Skript) which allows you to do a whole bunch of things, like manage your server's recipes, manipulate block/item/entity NBT, create custom regions and make fancy scoreboards.   
 
-You can find this plugin on [**SpigotMC**](soon)
+You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/skbee-skript-addon.75839/)
 
 # ==Recipes==
 
