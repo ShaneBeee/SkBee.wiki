@@ -39,6 +39,12 @@ elements:
   # Note: Only available on Paper 1.13+
   pathfinding: true
 
+  # Enable world creator elements
+  world-creator: true
+  # Whether or not custom worlds should automatically load on server start
+  # If disabled, you will need to load worlds with the load world effect
+  auto-load-custom-worlds: true
+
 recipe:
   # This is the namespace all recipes will be saved under, you can choose whatever you wish
   # Example, when using the minecraft recipe command `/minecraft:recipe give playerName skrecipe:my_custom_recipe
