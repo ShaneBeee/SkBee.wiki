@@ -11,7 +11,7 @@ register [new] shapeless recipe for %itemtype%
 ```
 Here we are setting the item which will be the result of this recipe. 
 #### Special Note:
-Recipes must be registered in a Skript load event. This is due to the fact that recipes are only sent to the player when they log onto the server. If a recipe is registered after the player joins, they will need to re-log to receive the recipe. By only using the Skript load event this ensures all recipes are only registered when the server starts up.
+Recipes should be registered in a Skript load event. This is due to the fact that recipes are only sent to the player when they log onto the server. If a recipe is registered after the player joins, they will need to re-log to receive the recipe. By only using the Skript load event this ensures all recipes are only registered when the server starts up.
 
 ### Setting the ingredients:
 ```vb
