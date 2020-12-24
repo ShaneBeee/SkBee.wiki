@@ -1,4 +1,37 @@
-Attribute modifiers allow you to add instructions to an item, which will modify the attributes of a player. In this tutorial, we will modify the player's max health for example.
+Attribute modifiers allow you to add instructions to an item, which will modify the attributes of a player. In this tutorial, we will modify the player's max health for example.   
+I will provide both a simple and advanced method, depending on what you are more comfortable with.
+
+## Simple Method ##
+
+This is a super simple way of adding a modifier (or 2 or 3) to an item
+```vb
+set {_i} to iron chestplate
+add "{AttributeModifiers:[{AttributeName:""generic.max_health"",Amount:10,Operation:0,Slot:chest,UUID:[I;-1201124,10148,125632,-20296],Name:""generic.max_health""}]}" to nbt of {_i}
+give player 1 of {_i} 
+```
+
+Let's break it down.   
+
+First we create a new item:
+```vb
+set {_i} to iron chestplate
+```
+I hope for your sake you know what this means.
+
+Now we add the attribute modifiers to our NBT:
+```vb
+add "{AttributeModifiers:[{AttributeName:""generic.max_health"",Amount:10,Operation:0,Slot:chest,UUID:[I;-1201124,10148,125632,-20296],Name:""generic.max_health""}]}" to nbt of {_i}
+```
+If the item already has some attribute modifiers, this I believe will override, and you will most likely want to see the advanced method below for adding.   
+This may seem daunting but it's actually easy, you can use a website like [**This one**](https://www.gamergeeks.nz/apps/minecraft/give-command-generator) to create your attribute modifiers. 
+
+Now that we've added the modifier to our NBT of the item, let's give the item to the player:
+```vb
+give player 1 of {_i} 
+```
+While the player is wearing this chest plate, their max health will go up a bit, and when they remove it, their max health will go back to default.
+
+## Advanced Method ##
 
 This is a simple function which will give us an iron chest plate, which will add 10 to the player's max health:
 ```vb
@@ -58,3 +91,5 @@ Last but not least:
 return nbt item from {_n}
 ```
 We're just returning an nbt item from the nbt.
+
+Give this item to the player, and while the player is wearing this chest plate, their max health will go up a bit, and when they remove it, their max health will go back to default.
