@@ -17,7 +17,7 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 [**Knowledge Book**](https://github.com/ShaneBeee/SkBee/wiki/Knowledge-Book)  
 
 ## Minecraft Tags and Material Choices
-[**MinecraftTags](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#minecraft-tags)
+[**MinecraftTags**](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#minecraft-tags)    
 [**MaterialChoices**](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#material-choices)
 
 # ==NBT==
