@@ -1,4 +1,4 @@
-SkBee introduces Material Choices and Minecraft Tags.
+SkBee introduces Minecraft Tags and Material Choices.
 
 # Minecraft Tags
 Minecraft has some built in tags, which group together some things.   
