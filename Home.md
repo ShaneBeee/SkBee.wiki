@@ -16,6 +16,10 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 [**Removing Minecraft Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Remove-Minecraft-Recipes)    
 [**Knowledge Book**](https://github.com/ShaneBeee/SkBee/wiki/Knowledge-Book)  
 
+## Minecraft Tags and Material Choices
+[**MinecraftTags](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#minecraft-tags)
+[**MaterialChoices**](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#material-choices)
+
 # ==NBT==
 ## Advanced NBT
 [**NBT Compounds**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound) (As of SkBee 1.6.0)   
