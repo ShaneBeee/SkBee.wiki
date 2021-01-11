@@ -1,26 +1,5 @@
 SkBee introduces Material Choices and Minecraft Tags.
 
-# Material Choices
-Material choices allow you to create a list of items or tags, that will be used in recipes for ingredients, thus allowing you to create one recipe that accepts variations of ingredients.
-
-The syntaxes are pretty straight forward
-```vb
-material choice of %itemtypes%
-material choice of %minecrafttag%
-```
-You can create a material choice using a bunch of items:
-```vb
-set {_m} to material choice of diamond sword, iron sword, stone sword and wooden sword
-```
-You can also create groups based on the 'every' keyword:
-```vb
-set {_m} to material choice of every sword
-```
-This will return a list of every sword available:
-```
-MaterialChoice{choices=[wood sword, stone sword, gold sword, iron sword, diamond sword, netherite sword]}
-```
-
 # Minecraft Tags
 Minecraft has some built in tags, which group together some things.   
 As of right now, SkBee supports item and block tags, but maybe more types will come in the future.    
@@ -75,3 +54,29 @@ Example usage:
 if target block is tagged with Minecraft tag "doors":
 ```
 FANCY!!!
+
+# Material Choices
+Material choices allow you to create a list of items or tags, that will be used in recipes for ingredients, thus allowing you to create one recipe that accepts variations of ingredients.
+
+The syntaxes are pretty straight forward
+```vb
+material choice of %itemtypes%
+material choice of %minecrafttag%
+```
+You can create a material choice using a bunch of items:
+```vb
+set {_m} to material choice of diamond sword, iron sword, stone sword and wooden sword
+```
+You can also create groups based on the 'every' keyword:
+```vb
+set {_m} to material choice of every sword
+```
+This will return a list of every sword available:
+```
+MaterialChoice{choices=[wood sword, stone sword, gold sword, iron sword, diamond sword, netherite sword]}
+```
+
+Lastly, you can create a material choice using tags:
+```vb
+set {_m} to material choice of minecraft tag "doors"
+```
