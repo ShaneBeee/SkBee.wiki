@@ -17,7 +17,18 @@ bmV0L3RleHR1cmUvZDc1MzA1NmVjYzEyYjY0MWJhNmE1Y2JkZjUwMzlkZWRlYzQ5MmFjNGZiNTgzNTQ1
 4) now we're going to create a simple head and apply this NBT to it
 ```vb
 set {_i} to a player head
-add "{display:{Name:""{\""text\"":\""Lightly Weathered Copper Block\""}""},SkullOwner:{Id:[I;560730361,-2039592014,-1344041958,-1058039007],Properties:{textures:[{Value:""eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDc1MzA1NmVjYzEyYjY0MWJhNmE1Y2JkZjUwMzlkZWRlYzQ5MmFjNGZiNTgzNTQ1N2QzYTRlNDMyMmJkYjNkIn19fQ==""}]}}}" to nbt of {_i}
+add "{display:{Name:""{\""text\"":\""Lightly Weathered Copper Block\""}""},SkullOwner:{Id:[I;560730361,-2039592014,-1344041958,
+-1058039007],Properties:{textures:[{Value:""eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3Rl
+eHR1cmUvZDc1MzA1NmVjYzEyYjY0MWJhNmE1Y2JkZjUwMzlkZWRlYzQ5MmFjNGZiNTgzNTQ1N2QzYTRlNDMyMmJkYjNkIn19fQ==""}]}}}" to nbt of {_i}
+```
+4b) Alternatively, if you are using NBT compounds:
+```vb
+set {_i} to a player head
+set {_n} to nbt compound of {_i}
+set tag "tag" of {_n} to nbt compound of "{display:{Name:""{\""text\"":\""Lightly Weathered Copper Block\""}""},SkullOwner:{Id:[I;560730361,-2039592014,-1344041958,
+-1058039007],Properties:{textures:[{Value:""eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3Rl
+eHR1cmUvZDc1MzA1NmVjYzEyYjY0MWJhNmE1Y2JkZjUwMzlkZWRlYzQ5MmFjNGZiNTgzNTQ1N2QzYTRlNDMyMmJkYjNkIn19fQ==""}]}}}"
+give player 1 of nbt item from {_n}
 ```
 
 5) Now we can give the item to a player, or throw it in a GUI. Let's see an example.
