@@ -1,7 +1,7 @@
 Shaped recipes may seem a little complicated but they're actually quite easy.   
 #### Here is the basic Syntax:
 ```vb
-register [new] shaped recipe for %itemtype% (using|with ingredients) %itemtypes% with id %string% [in group %string%]
+register [new] shaped recipe for %itemtype% (using|with ingredients) %itemtypes/materialchoices% with id %string% [in group %string%]
 ```
 
 ## Let's break it down:
@@ -15,7 +15,7 @@ Recipes should be registered in a Skript load event. This is due to the fact tha
 
 ### Setting the ingredients:
 ```vb
-(using|with ingredients) %itemtypes%
+(using|with ingredients) %itemtypes/materialchoices%
 ```
 Here we are going to set the ingredient for this recipe. You can use up to 9 items.   
 If you input 4 or less items, this recipe will be craftable in the player's person crafting grid, as well as a crafting table.    
@@ -43,6 +43,8 @@ air diamond air
 air diamond air
 air stick air
 ```
+
+This also supports [**material choices**](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#material-choices)
 
 ### Setting the ID:
 ```vb
