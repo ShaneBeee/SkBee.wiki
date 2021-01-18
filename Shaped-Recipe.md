@@ -44,7 +44,13 @@ air diamond air
 air stick air
 ```
 
-This also supports [**material choices**](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#material-choices)
+This also supports [**material choices**](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#material-choices)   
+ex:
+```vb
+set {_m1} to material choice of oak planks, spruce planks and acacia planks
+set {_m2} to material choice of minecraft tag "logs"
+register shaped recipe diamond sword using air, {_m1}, air, air, {_m2}, air, air, wooden sword and air...
+```
 
 ### Setting the ID:
 ```vb
