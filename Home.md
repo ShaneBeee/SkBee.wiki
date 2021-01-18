@@ -24,10 +24,10 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 ## Advanced NBT
 [**NBT Compounds**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound) (As of SkBee 1.6.0)   
 
-## Extra NBT stuff
-[**Pretty Printing**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Stuff#pretty-printing) (As of SkBee 1.6.0)   
+## Extra NBT stuff  
 [**Item From NBT**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Stuff#item-from-nbt)   
-[**Custom NBT for Entities/Blocks(TileEntities)**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound#entityblocktileentity-custom-tags) (As of SkBee 1.7.1)   
+[**Custom NBT for Entities/Blocks**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound#entityblocktileentity-custom-tags)   
+[**Pretty Printing**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Stuff#pretty-printing)    
 [**Attribute Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/Attribute-Modifiers)    
 [**NBT Heads**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Heads)
    
