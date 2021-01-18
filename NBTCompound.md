@@ -66,12 +66,10 @@ delete tag "SomeTag" of {_nbt}
 ```
 Be careful when deleting tags from entities/blocks as it may screw them up. In most cases, Minecraft should default the value, but you never know.
 
-# Entity/Block(TileEntity) Custom Tags
-**NOTE**: This is only supported on Minecraft 1.14+    
+# Entity/Block Custom Tags
+**NOTE**: This is only supported on Minecraft 1.14+ for entities and tile entities, and Minecraft 1.16.4+ for every other block.    
 
 Vanilla Minecraft does not natively support custom NBT on blocks and entities. With some hacky methods I was able to make this work. That said, this system is a little more confusing that other methods. You will not be able to put your custom tags wherever you want all willy nilly, they will need to hang out in the `custom` tag. This tag is specific to SkBee.   
-
-Setting nested tags is currently not supported but getting them is. 
 
 ## Get
 Like the rest of NBT you can simply get the custom NBT compound, which will store all of your custom tags.
@@ -87,17 +85,12 @@ set {_p} to tag "custom;points" of {_nbt}
 ```
 
 ## Set
-You won't be able to set nested custom tags, ex:
+To set custom NBT in a block/entity, use the "custom" tag. Everything you add needs to go in this tag.   
+
 ```vb
-set tag "custom;points" of {_nbt}
-```
-Due to the hacky methods for using custom tags, this is just not supported right now.    
-You will need to retrieve the custom compound, and then add to it as you see fit, then you will set that compound back to your main compound.   
-```vb
-set {_custom} to tag "custom" of {_nbt}
+set {_custom} to tag "custom" of nbt compound of player
 set tag "points" of {_custom} to 10
 set tag "game" of {_custom} to "MyGame"
-set tag "custom" of {_nbt} to {_custom}
 ```
 
 ## Add
@@ -111,11 +104,9 @@ If you delete the custom tag:
 ```vb
 delete tag "custom" of {_nbt}
 ```
-This will just clear the tag out.
-If you wish to remove a nested part, you will need to retrieve, delete, set back:
+
+You can also delete nested tags
 ```vb
-set {_c} to tag "custom" of {_nbt}
-delete tag "points" of {_c}
-set tag "custom" of {_nbt} to {_c}
+delete tag "custom;points" of {_nbt}
 ```
 
