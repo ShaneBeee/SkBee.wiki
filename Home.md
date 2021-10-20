@@ -26,7 +26,7 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 
 ## Extra NBT stuff  
 [**Item From NBT**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Stuff#item-from-nbt)   
-[**Custom NBT for Entities/Blocks**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound#entityblocktileentity-custom-tags)   
+[**Custom NBT for Entities/Blocks**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound#entityblock-custom-tags)   
 [**Pretty Printing**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Stuff#pretty-printing)    
 [**Attribute Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/Attribute-Modifiers)    
 [**NBT Heads**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Heads)
