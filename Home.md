@@ -59,6 +59,9 @@ Create your own custom worlds.
 [**Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#furnace-recipes)   
 [**Items**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#creating-items)   
 
+# ==Structure==
+[**Structure System**](https://github.com/ShaneBeee/SkBee/wiki/Structure)
+
 # ==Config==
 The [**config**](https://github.com/ShaneBeee/SkBee/wiki/Config) for this addon is quite small and straight forward
 
