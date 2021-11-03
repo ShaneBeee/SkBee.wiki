@@ -60,7 +60,7 @@ Create your own custom worlds.
 [**Items**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#creating-items)   
 
 # ==Structure==
-Create, load, fill, manipulate, place and save [**structures**]((https://github.com/ShaneBeee/SkBee/wiki/Structure))    
+Create, load, fill, manipulate, place and save [**structures**](https://github.com/ShaneBeee/SkBee/wiki/Structure)      
 [**Structure Object**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-object)    
 [**Structure Fill**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-filling)    
 [**Structure Properties**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-properties)    
