@@ -65,7 +65,8 @@ Create, load, fill, manipulate, place and save [**structures**](https://github.c
 [**Structure Fill**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-filling)    
 [**Structure Properties**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-properties)    
 [**Structure Save**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-save)    
-[**Structure Place**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-place)    
+[**Structure Place**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-place)   
+[**Structure BlockStates**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-blockstates)      
 
 # ==Config==
 The [**config**](https://github.com/ShaneBeee/SkBee/wiki/Config) for this addon is quite small and straight forward
