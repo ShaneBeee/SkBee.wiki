@@ -94,3 +94,51 @@ place [structure] %structure% at %location%
 place structure {_s} at target block of player
 ```
 Well... that was also really easy!
+
+# Structure BlockStates
+Once we have a structure defined, we can get a list of blockstates. These are captured states of the blocks in the structure.   
+Very simple syntax:
+```vb
+blockstates of [structure] %structure%
+```
+### Example:
+```vb
+set {_blocks::*} to blockstates of structure {_s}
+```
+
+These blockstates hold a few pieces of info. Let's look at them all separately.   
+
+## Offset
+Offset is a vector, that means how far from the starting/corner block of a structure that this block is located.     
+For example, a vector of 2,2,2, means the x, y and z coords of the block are each 2 blocks away from the x, y and z coords of the starting block.
+Simple syntaxes:
+```vb
+offset of [blockstate[s]] %blockstates%
+```
+### Example:
+```vb
+set {_offset} to offset of blockstate {_blocks::1}
+```
+
+## BlockData
+This represents the block data of a specific blockstate, ie: `Minecraft:stone[]` or `minecraft:furnace[facing=east]`.  
+Simple syntax:
+```vb
+block[ ]data of [blockstate[s]] %blockstates%
+```
+### Example:
+```vb
+set {_data} to block data of blockstate {_blocks::1}
+```
+Easy peasy right?
+
+## ItemType
+This simply returns the item type of a blockstate in a structure.    
+Simple syntax:
+```vb
+[item[ ]]type of [blockstate[s]] %blockstates%
+```
+### Example:
+```vb
+set {_type} to item type of blockstate {_blocks::1}
+```
