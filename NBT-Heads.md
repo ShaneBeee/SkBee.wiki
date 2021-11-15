@@ -1,7 +1,7 @@
 So you're looking to use some custom heads in your script?   
 Cool, well looks look at how you do that.
 
-1) First step is to find a head from a database, like Minecraft-heads.com
+1) First step is to find a head from a database, like [Minecraft-heads.com](https://Minecraft-heads.com)     
 2) Copy the nbt portion of the command it gives into a text editor of your choice, should look like this
 ```
 {display:{Name:"{\"text\":\"Lightly Weathered Copper Block\"}"},SkullOwner:{Id:[I;560730361,-2039592014,-1344041958,
