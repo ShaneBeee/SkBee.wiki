@@ -110,3 +110,13 @@ You can also delete nested tags
 delete tag "custom;points" of {_nbt}
 ```
 
+# File
+When getting the NBT compound of a file, if the file isn't already created, SkBee will create it.   
+Any changes made to the compound will need to be saved using the save NBT file effect.
+
+```vb
+set {_n} to nbt compound from file "plugins/myplugin/test.nbt"
+set tag "my-tag" of {_n} to "my value"
+
+save nbt file of {_n} #this will save all changes to file
+```
