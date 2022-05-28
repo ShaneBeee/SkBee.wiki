@@ -50,11 +50,12 @@ ex:
 ```vb
 set tag "name" of {_nbt} to "Bob"
 ```
-If the NBT compound is from an entity/block, it will update it directly. Items on the other hand will not update (silly NBT), you will need to replace the item.   
+If the NBT compound is from an entity/block, it will update it directly. Items on the other hand will not update automatically (silly NBT), you will need to replace the item.  
+When setting custom data in items, everything needs to be within the "tag" tag. This is just how Minecraft stores data on items (see example).      
 ex:
 ```vb
 set {_nbt} to nbt compound of player's tool
-set tag "SomeTag" of {_nbt} to 10
+set tag "tag;SomeTag" of {_nbt} to 10
 set player's tool to item from nbt {_nbt}
 ```
 
