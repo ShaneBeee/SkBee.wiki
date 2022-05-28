@@ -50,8 +50,8 @@ Notice the "id", "tag" and "Count" tags? These are used to create the item stack
 We can also just use an NBT compound.   
 Syntaxes:
 ```vb
-item[s] from nbt[s] %strings/nbtcompounds%
-nbt item[s] from %strings/nbtcompounds%
+item[s] (from|of) nbt[s] %strings/nbtcompounds% 
+nbt item[s] (from|of) %strings/nbtcompounds% 
 ```
 Examples:
 ```vb
