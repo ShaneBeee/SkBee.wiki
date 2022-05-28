@@ -65,7 +65,37 @@ ex:
 ```vb
 delete tag "SomeTag" of {_nbt}
 ```
-Be careful when deleting tags from entities/blocks as it may screw them up. In most cases, Minecraft should default the value, but you never know.
+Be careful when deleting tags from entities/blocks as it may screw them up. In most cases, Minecraft should default the value, but you never know.   
+
+# Tag Types
+Each part of an NBT compound will have a different type. When getting a tag, this will automatically return the correct type. When setting a tag that is already set previously, Minecraft will keep the same tag type. When setting a new tag SkBee will try its best to match the correct type. Sometimes, it won't set exactly how you want it to set. For example, you may be trying to set an integer tag, but SkBee will try to set it as a byte tag (which will have a max of 127). In these cases, you can specially pick which tag type you want.   
+The expression is as follows:
+```vb
+tag %string% of %string/nbtcompound% 
+%string% tag of %string/nbtcompound% 
+%nbttype% %string% of %nbtcompound% 
+%string% %nbttype% of %nbtcompound% 
+```
+
+The tag types are:
+```
+byte array tag, byte tag, compound list tag, compound tag, double list tag, double tag, 
+float list tag, float tag, int array tag, int list tag, int tag, long list tag, long tag, 
+short tag, string list tag, string tag
+```
+
+Here is an example of setting a tag type:
+```vb
+set {_n} to nbt compound of player's tool
+set int tag of {_n} to 10
+set {_i} to nbt item from {_n}
+```
+
+You can also find out the type of tag:
+```vb
+[nbt[ ]]tag[ ]type of tag %string% of %nbtcompound%
+```
+This will tell you exactly what the tag type is if it's already set.
 
 # Entity/Block Custom Tags
 **NOTE**: This is only supported on Minecraft 1.14+ for entities and tile entities (blocks such as chests and furnaces), and Minecraft 1.16.4+ for every other block.    
