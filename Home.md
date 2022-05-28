@@ -23,6 +23,7 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 # ==NBT==
 ## Advanced NBT
 [**NBT Compounds**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound)  
+[**NBT Compound Tags**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound#tags)   
 [**NBT Files**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound#file)     
 
 ## Extra NBT stuff  
