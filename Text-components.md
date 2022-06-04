@@ -223,3 +223,36 @@ Books have a fancy click event too:
 [a] [new] click event to change to page %number%
 ```
 This allows a click to change pages... neat right?!?!
+
+## ITEM CHAT
+I get asked this so many times, so I'm sharing a quick little chat event, that will show the player's item when they type any message that includes '[item]'
+
+**Code:**
+```vb
+on chat:
+	set chat format to "&7[&b%world of player%&7] &a%player% &7>> &r%uncolored message%"
+	if message contains "[item]":
+		cancel event
+		set {_m::*} to message split at "[item]"
+		set {_t::1} to text component from "&7[&b%world of player%&7] &a%player% &7>> "
+		set {_t::2} to text component from {_m::1}
+		set {_t::3} to text component from "&7["
+		if name of player's tool is set:
+			set {_t::4} to text component from name of player's tool
+		else:
+			set {_t::4} to translate component from player's tool
+		set hover event of {_t::4} to hover event showing player's tool
+		set color format of {_t::4} to light blue
+		set {_t::5} to text component from "&7]&r"
+		set {_t::6} to text component from {_m::2}
+
+		# SkBee 1.16.0+
+		broadcast components {_t::*}
+
+		# Below
+		send components {_t::*} to all players and console
+```
+
+
+**Example:**
+![](https://i.imgur.com/iq8MPBV.png)
