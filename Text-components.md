@@ -249,7 +249,7 @@ on chat:
 		# SkBee 1.16.0+
 		broadcast components {_t::*}
 
-		# Below
+		# SkBee 1.15.3-
 		send components {_t::*} to all players and console
 ```
 
