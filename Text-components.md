@@ -211,7 +211,7 @@ set {_item} to a written book
 set {_a} to text component of "RULES"
 set hover event of {_a} to hover event showing "make sure to read our rules"
 set click event of {_a} to click event to run command "/rules"
-set page 1 of {_item} to {_a}
+set page 1 of book {_item} to {_a}
 set book author of {_item} to "Bob"
 set book title of {_item} to "MyBook"
 give player 1 of {_item}
