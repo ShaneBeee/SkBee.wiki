@@ -1,3 +1,9 @@
+**SkBee** includes some easy to use, non-flickering, packet based scoreboards. Because these scoreboards are packet based, they will not interfere anyway with vanilla Minecraft scoreboards or teams.   
+
+With some simples syntaxes, you can bring your server to life with a nice fancy scoreboard/sidebar.
+
+Let's go over everything:
+
 # Expressions
 ## Title
 You can set the title of a scoreboard.   
@@ -61,9 +67,14 @@ toggle scoreboard of all players' off
 
 # Conditions
 ## Scoreboard is on
-Check if a player's scoreboard is currently toggled on or not
-- scoreboard of %player% is on
-- scoreboard of %player% is(n't| not) on   
+Check if a player's scoreboard is currently toggled on or not.   
+Syntaxes:
+```
+[score]board of %player% is (on|true)
+[score]board of %player% is(n't| not) on
+[score]board of %player% is (off|false)
+```
+Examples:
 ```vb
 if scoreboard of player is on:
     toggle scoreboard of player off
