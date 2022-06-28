@@ -33,8 +33,7 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 [**Attribute Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/Attribute-Modifiers)    
 [**NBT Heads**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Heads)    
    
-# ==Boards==
-## Scoreboard Stuff:
+# ==Scoreboards==
 [**Scoreboards**](https://github.com/ShaneBeee/SkBee/wiki/Scoreboards)
 
 # ==Text Component==
