@@ -12,7 +12,7 @@ The most basic uses of the syntax are spawning particles without any extra infor
 draw 1 happy_villager at player
 ```
 
-[insert image of result here]
+![](https://i.imgur.com/D5RSKR7.png)
 
 And of course you can change the count and location to whatever you feel like
 
