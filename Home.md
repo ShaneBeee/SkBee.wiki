@@ -55,7 +55,8 @@ Tab completion allows you to manipulate the completion lists in a tab complete e
 
 # ==World Creator==
 Create your own custom worlds.   
-[**World Creator**](https://github.com/ShaneBeee/SkBee/wiki/World-Creator)
+[**World Creator**](https://github.com/ShaneBeee/SkBee/wiki/World-Creator)    
+[**Void World**](https://github.com/ShaneBeee/SkBee/wiki/World-Creator#void-world)    
 
 # ==Virtual Furnace==
 [**Fuels**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#fuels)   
