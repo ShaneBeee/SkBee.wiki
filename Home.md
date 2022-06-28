@@ -36,6 +36,9 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 # ==Scoreboards==
 [**Scoreboards**](https://github.com/ShaneBeee/SkBee/wiki/Scoreboards)
 
+# ==Particles==
+[**Particles**[(https://github.com/ShaneBeee/SkBee/wiki/Particles)
+
 # ==Text Component==
 Check out all the cool things you can do with [**Text Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components)   
 [**Creating Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components#creating)   
