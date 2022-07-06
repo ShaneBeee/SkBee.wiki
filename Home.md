@@ -3,23 +3,6 @@ This is an addon for [**Skript**](https://github.com/SkriptLang/Skript) which al
 
 You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/skbee-skript-addon.75839/)
 
-# ==Recipes==
-
-## Custom Recipes:
-[**Shaped Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Shaped-Recipe)   
-[**Shapeless Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Shapeless-Recipe)   
-[**Cooking Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Cooking-Recipes)   
-[**Stonecutting Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Stonecutting-Recipe)   
-
-## Recipe Handling:
-[**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Locking-Unlocking-Recipes)  
-[**Removing Minecraft Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Remove-Minecraft-Recipes)    
-[**Knowledge Book**](https://github.com/ShaneBeee/SkBee/wiki/Knowledge-Book)  
-
-## Minecraft Tags and Material Choices
-[**Minecraft Tags**](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#minecraft-tags)    
-[**Material Choices**](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#material-choices)
-
 # ==NEW NBT== 
 (these pages are a work in progress)    
 
@@ -77,7 +60,24 @@ Create, load, fill, manipulate, place and save [**structures**](https://github.c
 [**Structure Properties**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-properties)    
 [**Structure Save**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-save)    
 [**Structure Place**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-place)   
-[**Structure BlockStates**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-blockstates)      
+[**Structure BlockStates**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-blockstates)   
+
+# ==Recipes==
+
+## Custom Recipes:
+[**Shaped Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Shaped-Recipe)   
+[**Shapeless Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Shapeless-Recipe)   
+[**Cooking Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Cooking-Recipes)   
+[**Stonecutting Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Stonecutting-Recipe)   
+
+## Recipe Handling:
+[**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Locking-Unlocking-Recipes)  
+[**Removing Minecraft Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Remove-Minecraft-Recipes)    
+[**Knowledge Book**](https://github.com/ShaneBeee/SkBee/wiki/Knowledge-Book)  
+
+## Minecraft Tags and Material Choices
+[**Minecraft Tags**](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#minecraft-tags)    
+[**Material Choices**](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#material-choices)   
 
 # ==Config==
 The [**config**](https://github.com/ShaneBeee/SkBee/wiki/Config) for this addon is quite small and straight forward
