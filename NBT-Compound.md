@@ -42,15 +42,49 @@ Here is an example of what the item NBT of a diamond sword enchanted with sharpn
 Anytime you want to add custom NBT to an item, it will need to be within the "tag" tag.    
 If you are using `nbt item compound` just plop your custom NBT anywhere. But if you are using the `nbt compound` expression, make sure to store all custom data within the "tag" tag.
 
-Same goes for blocks and entities:
-
-```vb
-set {_nbt} to nbt compound of target block
+## Entities
+You can easily get the NBT compound from an entity
 ```
-
-```vb
-set {_nbt} to nbt compound of target entity
+nbt compound of %entity%
 ```
+EX:
+```vb
+set {_nbt} to nbt compound of event-entity
+```
+Any changes you apply to this compound, will automatically update the entity.    
+
+### Custom Entity NBT
+Minecraft does not natively support custom NBT on entities.    
+Luckily SkBee has a hacky method to allow this.   
+All custom NBT on an entity will need to be store within the "custom" tag.
+
+## Blocks
+You can easily get the NBT compound from a block.
+```
+nbt compound of %block%
+```
+EX:
+```vb
+set {_n} to nbt compound of target block of player
+```
+Any changes you apply to this compound, will automatically update the entity.    
+
+### Custom Block NBT
+Minecraft does not natively support custom NBT on blocks.    
+Luckily SkBee has a hacky method to allow this.   
+All custom NBT on a block will need to be store within the "custom" tag.
+
+## Chunks
+You can easily get the NBT compound of a chunk.
+```
+nbt compound of %chunk%
+```
+EX:
+```vb
+set {_nbt} to nbt compound of chunk at player
+```
+This allows you to store whatever data you want in a specific chunk.   
+Chunk must be loaded for this to work.   
 
 Common practice for not only playing around, but for normal NBT things, you may want to create a compound from a string of NBT, which can be done in the same way, make sure you escape your quotes if there are any!
 
