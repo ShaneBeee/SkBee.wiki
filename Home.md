@@ -9,7 +9,7 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 [**NBT INTRO**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Intro) - Learn what NBT is all about.   
 [**NBT COMPOUND**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound) - Learn how to get an NBT compound from an item, entity, block, file, string or chunk.   
 [**NBT COMPOUND TAGS**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound-Tags) - Learn how to get/set/modify NBT compound tags.     
-[**NBT COMPOUND MANIPULATION**]()
+[**NBT COMPOUND MANIPULATION**]()     
 [**NBT EFFECTS**]() - Learn how to spawn an entity with NBT, set a block with NBT and some other fun stuff.
 
 # ==NBT==
