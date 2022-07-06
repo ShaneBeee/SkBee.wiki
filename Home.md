@@ -20,6 +20,11 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 [**Minecraft Tags**](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#minecraft-tags)    
 [**Material Choices**](https://github.com/ShaneBeee/SkBee/wiki/Material-Choices#material-choices)
 
+# ==NEW NBT== 
+(these pages are a work in progress)    
+
+[**NBT INTRO**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Intro) - Learn what NBT is all about.
+
 # ==NBT==
 ## Advanced NBT
 [**NBT Compounds**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound)  
