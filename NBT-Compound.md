@@ -38,7 +38,7 @@ Here is an example of what the item NBT of a diamond sword enchanted with sharpn
 {Enchantments: [{id: "minecraft:sharpness", lvl: 5s}], Damage: 0}
 ```
 
-### Custom NBT
+### Custom Item NBT
 Anytime you want to add custom NBT to an item, it will need to be within the "tag" tag.    
 If you are using `nbt item compound` just plop your custom NBT anywhere. But if you are using the `nbt compound` expression, make sure to store all custom data within the "tag" tag.
 
