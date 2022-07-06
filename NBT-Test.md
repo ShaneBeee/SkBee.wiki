@@ -17,13 +17,13 @@ The way you read NBT is very simple, a basic example is:
 Now, this is referred to as a compound, in the example it only has one key which is `MyKey` and the value of that is `5`. Now of course you can add as many other keys and values as you want:
 
 ```vb
-{MyKey:5, MyOtherKey:"Hello World!"}
+{MyKey:5,MyOtherKey:"Hello World!"}
 ```
 
 The neat part about nbt is that you can put compounds within compounds, literally adding another layer onto what you have already:
 
 ```vb
-{MyKey:5, MyOtherKey:"Hello World!", AnotherKey:{WowLook:"I'm inside a tag!"}}
+{MyKey:5,MyOtherKey:"Hello World!",AnotherKey:{WowLook:"I'm inside a tag!"}}
 ```
 
 ## Datatypes in NBT
@@ -314,9 +314,166 @@ send pretty nbt of {_nbt}
 set {_nbt} to nbt compound of "{}"
 set {_nbt2} to nbt compound of "{Yay:1b}"
 
-set compound tag "MyKey" of {_nbt} to{_nbt2}
+set compound tag "MyKey" of {_nbt} to {_nbt2}
 
 send pretty nbt of {_nbt}
 ```
 
 And the output should look like `{MyKey:{Yay:1b}}`
+
+# Miscellaneous
+
+## Item From NBT
+
+Just like how you can use `nbt compound of` to get the compound of an item, you can use `item from nbt` to do the opposite, get an item from a compound.
+
+Only requirements are that the `id` tag and the `Count` tag are present and their valus are valid, for example:
+
+```vb
+{id:"minecraft:stone",Count:5b}
+```
+
+Therefor, you can do something like:
+
+```vb
+set {_stone} to nbt compound of "{id:""minecraft:stone"",Count:32b}"
+
+give item from nbt {_stone} to player
+```
+
+To get `32` stone using nbt
+
+## Spawning Entities
+
+You can easily spawn entities with NBT by using the `spawn with nbt` effect:
+
+```vb
+spawn vindicator at player with nbt "{Johnny:1b}"
+```
+
+## Setting blocks
+
+Setting blocks with NBT are equally as easy:
+
+```vb
+set nbt block at player to furnace with nbt "{Items:[{id:""minecraft:grass_block"",Count:3b,Slot:0b}]}"
+```
+
+## UUID
+
+UUID stands for universally unique identifier and it's the way Minecraft uniquely identifies things like entities (including players). Now the way the game stores them within NBT is not what you may think, they are not stored as the hexidecimal form you are used to seeing, ie `a6e9094e-2540-4931-9123-c27003c487b1`. The way they are stored generally depends on the version of the game.
+
+Prior to update 1.16, they were stored as the most and least significant bits (don't worry about what it means, just know it's different):
+
+```vb
+{UUIDMost:-568210367123287600,UUIDLeast:-6384696206158828554}
+```
+
+Version 1.16 and up changed the representation to integer arrays (again, you don't need to know what it means, just know it's different):
+
+```vb
+{UUID:[I;-132296786,2112623056,-1486552928,-920753162]}
+```
+
+Luckily SkBee offers expressions to take the UUID from an entity and give you the forms you may need:
+
+```vb
+uuid (int array[( as string)]|most[ bits]|least[ bits]) [(from|of) %offlineplayer/entity%]
+```
+
+And of course the usage is straight forward:
+
+```vb
+set int list tag "UUID" of {_compound} to uuid int array of player
+```
+
+```vb
+set int tag "UUIDMost" of {_compound} to uuid most of event-entity
+```
+
+# Notes
+
+** Custom NBT refers to NBT applied to said object that is not from the Vanilla game
+
+## Items
+
+Items that you want to have custom NBT applied to, **must** have the custom tags inside the `tag` tag of the compound, for example `set tag "tag;MyTag" of {_nbt} to 50`
+
+When modifying the NBT of an item, you must set a variable to the compound, perform the changes to the variable and then set the item to the `item from nbt` of that variable. This requirement will be removed shortly and only applies to items.
+
+## Blocks
+
+Blocks that you want to have custom NBT applied to, **must** have the custom tags inside the `custom` tag if you want them to be persistent (existing over restarts), if not then you can put them wherever you want.
+
+## Entities
+
+Entities that you want to have custom NBT applied to, **must** have the custom tags inside the `custom` tag
+
+# Popular Use Cases
+
+Now that we know how NBT looks, what it supports and how to get and set tags, it's time to look at what uses this magical thing can have. The concepts listed were not optimized, they were written purely to be shown as clear examples.
+
+## Accessing Items Within Item Containers
+
+If you want to access the items inside of an item such as a shulker box or bundle, then it's pretty straightforward given all the stuff you just learned. Let's first outline how you would go about figuring it out by yourself before I show the code.
+
+First you will need to figure out how exactly the items are being stored, you can do so by looking at the NBT compound of the item and ignore everything that's not within the `tag` tag:
+
+```vb
+{Items:[{Count:32b,id:"minecraft:grass_block"},{Count:16b,id:"minecraft:stone"}]}
+```
+
+So upon observation, we can see that the items are held inside the `Items` tag, which we know it's an array because the contents are surrounded in `[ ]`, and we know it's an array of compounds because the elements... are compounds.
+
+Now, we want to actually access the array and get the compounds as a list, luckily the stuff we discussed earlier comes in handy:
+
+```vb
+set {_items::*} to compound list tag "tag;Items" of {_bundle}
+```
+
+We are almost done already! Since we likely want the items as actual items and not... NBT compounds, we can again use the stuff described earlier to our advantage:
+
+```vb
+set {_items::*} to compound list tag "tag;Items" of {_bundle}
+
+loop {_items::*}:
+    set {_item} to item from nbt loop-value
+```
+
+Now that we actually have the item as a Skript item type, we can use it however we want.
+
+```vb
+set {_items::*} to compound list tag "tag;Items" of {_bundle}
+
+loop {_items::*}:
+    set {_item} to item from nbt loop-value
+    drop {_item} at player
+```
+
+See how all the concepts described at earlier points come together to seamlessly help us achieve our goal?
+
+## Storing Stuff Within Items
+
+Commonly players want to utilize the lore and/or name of an item to store information about it, such as custom enchantments. This seems fine at first until you realize how messy it gets the more stuff you add and the fact that you have to parse every time you want to use numbers.
+
+The premise of this with NBT is pretty simple, I suggest thinking of a standard structure for your data and sticking to it.
+
+For example, a primitive custom enchantment system could look like:
+
+```vb
+set {_myCoolSword} to stone sword
+
+set tag "tag;CustomStuff;ToTheMoon" of {_myCoolSword} to 5
+
+give item from nbt {_myCoolSword} to player
+```
+
+Then you can handle the ability itself within the damage event:
+
+```vb
+on damage:
+    set {_moonLevel} to tag "tag;CustomStuff;ToTheMoon" of attacker's tool
+    push victim upwards at speed {_moonLevel}
+```
+
+See how clean that is? No need for parsing or messy string splitting!
