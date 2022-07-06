@@ -77,7 +77,13 @@ delete tag "SomeTag" of {_nbt}
 Be careful when deleting tags from entities/blocks as it may screw them up. In most cases, Minecraft should default the value, but you never know. (Don't say I didn't warn you).   
 
 # Tag Types
-Each part of an NBT compound will have a different type. When getting a tag, this will automatically return the correct type (I HOPE). When setting a tag that is already set previously, Minecraft will keep the same tag type. When setting a new tag SkBee will try its best to match the correct type. Sometimes, it won't set exactly how you want it to set. For example, you may be trying to set an integer tag, but SkBee will try to set it as a byte tag (which is a value between -128 and 127). In these cases, you can specifically pick which tag type you want.   
+Each part of an NBT compound will have a different type.     
+When getting a tag, this will automatically return the correct type (I HOPE).      
+When setting a tag that is already set previously, Minecraft will keep the same tag type.      
+When setting a new tag SkBee will try its best to match the correct type.      
+Sometimes, it won't set exactly how you want it to set. For example, you may be trying to set an integer tag, but SkBee will try to set it as a byte tag (which is a value between -128 and 127).      
+In these cases, you can specifically pick which tag type you want.   
+
 The expression is as follows:
 ```vb
 %nbttype% %string% of %nbtcompound% 
@@ -101,12 +107,15 @@ You can also find out the type of tag:
 ```vb
 [nbt[ ]]tag[ ]type of tag %string% of %nbtcompound%
 ```
-This will tell you exactly what the tag type is if it's already set.
+This will tell you exactly what the tag type is if it's already set.   
+This is generally for debugging purposes.
 
-# Entity/Block Custom Tags
-**NOTE**: This is only supported on Minecraft 1.14+ for entities and tile entities (blocks such as chests and furnaces), and Minecraft 1.16.4+ for every other block.    
-
-Vanilla Minecraft does not natively support custom NBT on blocks and entities. With some hacky methods I was able to make this work. That said, this system is a little more confusing that other methods. You will not be able to put your custom tags wherever you want all willy nilly, they will need to hang out in the `custom` tag. This tag is specific to SkBee.   
+# Entity/Block Custom Tags  
+Vanilla Minecraft does not natively support custom NBT on blocks and entities.     
+With some hacky methods I was able to make this work.     
+That said, this system is a little more confusing that other methods.     
+You will not be able to put your custom tags wherever you want all willy nilly, they will need to hang out in the "custom" tag of the compound.     
+The "custom" tag is specific to SkBee.   
 
 ## Get
 Like the rest of NBT you can simply get the custom NBT compound, which will store all of your custom tags.
@@ -130,14 +139,9 @@ set tag "points" of {_custom} to 10
 set tag "game" of {_custom} to "MyGame"
 ```
 
-## Add
-You can add to the custom tag if you'd like
-```vb
-add "{custom:{points:10,game:""MyGame""}}" to nbt of target entity
-```
-
 ## Delete
-If you delete the custom tag:
+You can also delete the "custom" tag.   
+**NOTE**: This will not actually delete the compound itself, but the values inside the compound.
 ```vb
 delete tag "custom" of {_nbt}
 ```
