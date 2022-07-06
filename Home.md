@@ -6,7 +6,7 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 # ==NEW NBT== 
 (these pages are a work in progress)    
 
-[**NBT INTRO**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Intro) - Learn what NBT is all about.
+[**NBT INTRO**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Intro) - Learn what NBT is all about.   
 [**NBT COMPOUND**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound) - Learn how to get an NBT compound from an item, entity, block.
 
 # ==NBT==
