@@ -2,6 +2,8 @@
 
 NBT actually stands for Named Binary Tag, it's the standard Notch developed for the game long ago. The main use of NBT is to store information on blocks, entities and items, for example; entities use NBT to store their equipment, blocks use it to store the items in their inventory and items use it to store things like name and lore.
 
+For more background information on NBT check out the [**NBT Format**](https://minecraft.fandom.com/wiki/NBT_format) page on McWiki
+
 ## What Does NBT Look Like?
 
 NBT is known as a key-value system, which means the way it stores things is as a key-value pair, you access information via its key and you get the value in return.
