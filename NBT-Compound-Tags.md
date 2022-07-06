@@ -1,10 +1,13 @@
 # Tags
+As you may have learned before, NBT works with a key/value system. We refer to these keys as "tags".   
 Tags allow us to get/set/delete different parts of the NBT compound.   
 ## Get
 If we need to get the specific element of an NBT compound, we simply grab its tag.   
+Here are the syntaxes:
 Syntax:
 ```vb
-tag %string% of %nbtcompound%
+tag %string% of %nbtcompound%"
+%string% tag of %nbtcompound%"
 ```
 For the sake of this tutorial, we're going to use a made up NBT compound:
 ```
@@ -14,7 +17,8 @@ So let's say you wanna get the name from the compound:
 ```vb
 set {_name} to tag "name" of {_nbt}
 ```
-This will return the string "ShaneBee". This getter will return the correct type, if its a list, use a list variable.
+This will return the string "ShaneBee".    
+This getter will return the correct type, if its a list, use a list variable.
 ```vb
 set {_pos::*} to tag "pos" of {_nbt}
 ```
@@ -26,8 +30,19 @@ ex:
 ```vb
 set tag "name" of {_nbt} to "Bob"
 ```
-If the NBT compound is from an entity/block, it will update it directly. Items on the other hand will not update automatically (silly NBT), you will need to replace the item.  
-When setting custom data in items, everything needs to be within the "tag" tag. This is just how Minecraft stores data on items (see example).      
+If the NBT compound is from an entity/block, it will update it directly.    
+Items on the other hand work a little different.    
+As we learned in the NBT COMPOUND wiki, there are two different ways to get NBT of an item, see [**HERE**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound#itemstacks)    
+Let's look at both ways.   
+### NBT compound
+When using this method, the original item will not be changed. This can have some benefits, for example if you want to save the item for use later, such as in a file/yaml/variable/etc. It's a great way for serialization.   
+When setting custom data in items, everything needs to be within the "tag" tag.     
+This is just how Minecraft stores data on items (see example).      
+Once we do this, we will use another expression to get the Item from the NBT compound:
+```
+item[s] (from|of) nbt[s] %nbtcompounds%
+nbt item[s] (from|of) %nbtcompounds%
+```     
 ex:
 ```vb
 set {_nbt} to nbt compound of player's tool
@@ -35,24 +50,39 @@ set tag "tag;SomeTag" of {_nbt} to 10
 set player's tool to item from nbt {_nbt}
 ```
 
+### NBT Item Compound
+This method will return to us all the data within the "tag" compound.   
+Since we are already within the "tag" compound, we don't need to type that again.    
+When manipulating NBT in this compound, it will directly be applied to the item.   
+EX:
+```vb
+set tag "PlayerPoints" of nbt compound of player's tool to 10
+# OR
+set {_n} to nbt compound of player's tool
+set tag "PlayerPoints" of {_n} to 10
+# OR
+set {_i} to diamond sword named "BOB" with lore "OOO LOOK... LORE"
+set {_n} to nbt compound of {_i}
+set tag "PlayerPoints" of {_n} to 10
+give player 1 of {_i}
+```
+Easy peasy right? RIGHT? **RIGHT?**   
+
 ## Delete
 Need to delete a tag? Yeah, we can do that too. 
 ex:
 ```vb
 delete tag "SomeTag" of {_nbt}
 ```
-Be careful when deleting tags from entities/blocks as it may screw them up. In most cases, Minecraft should default the value, but you never know.   
+Be careful when deleting tags from entities/blocks as it may screw them up. In most cases, Minecraft should default the value, but you never know. (Don't say I didn't warn you).   
 
 # Tag Types
-Each part of an NBT compound will have a different type. When getting a tag, this will automatically return the correct type. When setting a tag that is already set previously, Minecraft will keep the same tag type. When setting a new tag SkBee will try its best to match the correct type. Sometimes, it won't set exactly how you want it to set. For example, you may be trying to set an integer tag, but SkBee will try to set it as a byte tag (which will have a max of 127). In these cases, you can specially pick which tag type you want.   
+Each part of an NBT compound will have a different type. When getting a tag, this will automatically return the correct type (I HOPE). When setting a tag that is already set previously, Minecraft will keep the same tag type. When setting a new tag SkBee will try its best to match the correct type. Sometimes, it won't set exactly how you want it to set. For example, you may be trying to set an integer tag, but SkBee will try to set it as a byte tag (which is a value between -128 and 127). In these cases, you can specifically pick which tag type you want.   
 The expression is as follows:
 ```vb
-tag %string% of %string/nbtcompound% 
-%string% tag of %string/nbtcompound% 
 %nbttype% %string% of %nbtcompound% 
 %string% %nbttype% of %nbtcompound% 
 ```
-
 The tag types are:
 ```
 byte array tag, byte tag, compound list tag, compound tag, double list tag, double tag, 
