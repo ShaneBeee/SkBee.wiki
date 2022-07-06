@@ -40,7 +40,11 @@ The first option here will return the FULL NBT of an ItemStack.
 This includes "id" (which item it is), "Count" (how many in the stack) and "tag" (this is where MC stores all info on an item stack).   
 **NOTE**: When getting NBT for an ItemStack this way, it will be a copy of the NBT. This means any changes will not apply directly to the ItemStack, you will have to create a new item from this compound (luckily we have an expression for that).   
  
-Here is an example of what the FULL NBT of a diamond sword enchanted with sharpness looks like.
+Here is an example of getting the FULL NBT of an item looks like.
+```vb
+set {_n} to nbt compound of diamond sword of sharpness 5
+```
+This is what the compound would visually look like:
 ```
 {id: "minecraft:diamond_sword", Count: 1b, tag: {Enchantments: [{id: "minecraft:sharpness", lvl: 5s}], Damage: 0}}
 ```
@@ -49,7 +53,11 @@ Here is an example of what the FULL NBT of a diamond sword enchanted with sharpn
 The second option will return everything that is within the "tag" compound of an ItemStack.   
 **NOTE**: When getting NBT for an ItemStack this way, any changes you make to this compound will directly apply to the ItemStack.
 
-Here is an example of what the item NBT of a diamond sword enchanted with sharpness looks like.
+Here is an example of getting the item NBT of an item looks like.
+```vb
+set {_n} to nbt item compound of diamond sword of sharpness 5
+```
+This is what the compound would visually look like:
 ```
 {Enchantments: [{id: "minecraft:sharpness", lvl: 5s}], Damage: 0}
 ```
@@ -122,10 +130,4 @@ save nbt file of %nbtcompounds%
 EX:
 ```vb
 save nbt file of {_nbt}
-```
-
-Common practice for not only playing around, but for normal NBT things, you may want to create a compound from a string of NBT, which can be done in the same way, make sure you escape your quotes if there are any!
-
-```vb
-set {_nbt} to nbt compound of "{SomeKey:5b,SomeOtherKey:""Look! I escaped the quotes!""}"
 ```
