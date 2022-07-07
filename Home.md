@@ -34,10 +34,10 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 [**Scoreboards**](https://github.com/ShaneBeee/SkBee/wiki/Scoreboards) - Learn how to add spice to your server with a sexy scoreboard. 
 
 # ==BossBars==
-[**BossBars**](https://github.com/ShaneBeee/SkBee/wiki/Bossbars) - Learn how to make some simple yet fancy boss bars for your server.
+[**BossBars**](https://github.com/ShaneBeee/SkBee/wiki/Bossbars) - Learn how to make some simple yet bitchin boss bars for your server.
 
 # ==Particles==
-[**Particles**](https://github.com/ShaneBeee/SkBee/wiki/Particles) - Learn how to add some flare to your server with some lively particles.
+[**Particles**](https://github.com/ShaneBeee/SkBee/wiki/Particles) - Learn how to add some flare to your server with some partyin particles.
 
 # ==Text Component==
 Check out all the cool things you can do with [**Text Components**](https://github.com/ShaneBeee/SkBee/wiki/Text-components)   
