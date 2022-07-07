@@ -5,11 +5,11 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 
 # ==NEW NBT== 
 (these pages are a work in progress)    
+[**NBT Intro**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Intro) - Learn what NBT is all about.
 
-## NBT Compounds
-[**NBT INTRO**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Intro) - Learn what NBT is all about.   
-[**NBT COMPOUND**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound) - Learn how to get an NBT compound from an item, entity, block, file, string or chunk.   
-[**NBT COMPOUND TAGS**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound-Tags) - Learn how to get/set/modify NBT compound tags.  
+## NBT Compounds   
+[**NBT Compound**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound) - Learn how to get an NBT compound from an item, entity, block, file, string or chunk.   
+[**NBT Compound Tags**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound-Tags) - Learn how to get/set/modify NBT compound tags.  
 
 ## NBT Extras     
 [**NBT Effects**]() - Learn how to spawn an entity with NBT, set a block with NBT and some other fun stuff.    
