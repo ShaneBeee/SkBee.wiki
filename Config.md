@@ -8,6 +8,10 @@ settings:
   # Enable this if you would like to see more verbose debug messages
   debug: false
 
+  # Enable this to automatically check for SkBee updates
+  # Disable this if you do not want to check for updates, or it takes too long/has issues checking
+  update-checker: true
+
 # Disable elements you do not plan to use.
 elements:
   # Enable NBT elements
@@ -16,8 +20,10 @@ elements:
   # Enable Scoreboard elements
   scoreboard: true
 
+  # Enable Team elements
+  team: true
+
   # Enable custom recipe elements
-  # Note: Only available on 1.13+
   recipe: true
 
   # Enable bound elements
@@ -25,18 +31,17 @@ elements:
   bound: true
 
   # Enable structure elements
-  # Note: Only available on 1.9.4+
   structure: true
 
   # Enable VirtualFurnace elements
-  # Note: Only available on 1.13+
-  virtual-furnace: true
+  # This feature is semi-experimental, please use with caution
+  virtual-furnace: false
 
   # Enable Text Component elements
   text-component: true
 
   # Enable pathfinding elements
-  # Note: Only available on Paper 1.13+
+  # Note: Only available on Paper
   pathfinding: true
 
   # Enable world creator elements
@@ -45,10 +50,27 @@ elements:
   # If disabled, you will need to load worlds with the load world effect
   auto-load-custom-worlds: true
 
+  # Enable Minecraft GameEvent elements
+  game-event: true
+
+  # Enable boss bar elements
+  boss-bar: true
+
+  # Enable statistic elements
+  statistic: true
+
+  # Enable villager/merchant elements
+  villager: true
+
+  # Enable advancement elements
+  advancement: true
+
+  # Enable world border elements
+  world-border: true
+
 recipe:
-  # This is the namespace all recipes will be saved under, you can choose whatever you wish
-  # Example, when using the minecraft recipe command `/minecraft:recipe give playerName skrecipe:my_custom_recipe
-  # If upgrading to this plugin from SkRecipe, keep this namespace as `skrecipe` to ensure previous recipes
-  # loaded to players will continue to work
-  namespace: "skrecipe"
+  # This is the namespace all recipes will be saved under
+  # You can choose whatever you wish
+  # Example, when using the minecraft recipe command `/minecraft:recipe give playerName skbee:my_custom_recipe`
+  namespace: "skbee"
 ```
