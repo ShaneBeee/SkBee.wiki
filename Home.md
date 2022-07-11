@@ -4,7 +4,7 @@ This is an addon for [**Skript**](https://github.com/SkriptLang/Skript) which al
 You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/skbee-skript-addon.75839/)
 
 # ==NEW NBT== 
-(these pages are a work in progress)    
+(these pages are a work in progress for a future release of SkBee)    
 [**NBT Intro**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Intro) - Learn what NBT is all about.
 
 ## NBT Compounds   
