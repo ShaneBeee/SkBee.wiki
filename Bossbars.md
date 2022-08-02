@@ -126,7 +126,7 @@ So you want to add a bossbar and have the progress linked to the health of somet
 If we know that the range of a bossbar is from 0 to 100, and that the health of the entity we want is, lets say, 0 to 10 (as in 10 hearts), then we need a way to convert the range of the entity to the range of the bossbar, in this case it's very simple, we just need to multiply the health of the entity by `10`, but what if we dont want to hardcode that? Then we can write a very simple equation, `100 / maxHealth * currentHealth` which will spit out the value we need for the progression.
 
 ```vb
-set bossbar progression of {_myBar} to 100 / max health of {_entity} * health of {_entity}
+set bossbar progress of {_myBar} to 100 / max health of {_entity} * health of {_entity}
 ```
 
 Now, if you wanted to make the code more efficient you would add it in the damage and heal event, but that's out of scope for this wiki.
