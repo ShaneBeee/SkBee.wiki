@@ -17,7 +17,8 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 [**NBT Attribute Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/Attribute-Modifiers) - Learn how to use NBT to apply attribute modifiers to items.    
 [**NBT Heads**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Heads) - Learn how to create custom heads.    
 
-# ==NBT==
+# ==OLD NBT==
+(this refers to NBT syntaxes in version of SkBee before 2.0.0)
 ## Advanced NBT
 [**NBT Compounds**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound)  
 [**NBT Compound Tags**](https://github.com/ShaneBeee/SkBee/wiki/NBTCompound#tags)   
