@@ -1,6 +1,9 @@
 Attribute modifiers allow you to add instructions to an item, which will modify the attributes of a player.   
 You can read more about attributes and modifiers on [**McWiki**](https://minecraft.gamepedia.com/Attribute)   
 
+If you need help making attribute modifiers check out [**THIS PAGE**](https://www.gamergeeks.nz/apps/minecraft/give-command-generator)     
+(click "show advanced options" then "attributes")
+
 In this tutorial, we will modify the player's max health for example.    
 I will provide both a [**Simple Method**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Attribute-Modifiers#simple-method) and [**Advanced Method**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Attribute-Modifiers#advanced-method), depending on what you are more comfortable with.
 
