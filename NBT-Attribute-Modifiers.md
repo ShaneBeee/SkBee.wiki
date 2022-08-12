@@ -2,14 +2,14 @@ Attribute modifiers allow you to add instructions to an item, which will modify 
 You can read more about attributes and modifiers on [**McWiki**](https://minecraft.gamepedia.com/Attribute)   
 
 In this tutorial, we will modify the player's max health for example.    
-I will provide both a [**Simple Method**](https://github.com/ShaneBeee/SkBee/wiki/Attribute-Modifiers#simple-method) and [**Advanced Method**](https://github.com/ShaneBeee/SkBee/wiki/Attribute-Modifiers#advanced-method), depending on what you are more comfortable with.
+I will provide both a [**Simple Method**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Attribute-Modifiers#simple-method) and [**Advanced Method**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Attribute-Modifiers#advanced-method), depending on what you are more comfortable with.
 
 ## Simple Method ##
 
 This is a super simple way of adding a modifier (or 2 or 3) to an item
 ```vb
 set {_i} to iron chestplate
-add "{AttributeModifiers:[{AttributeName:""generic.max_health"",Amount:10,Operation:0,Slot:chest,UUID:[I;-1201124,10148,125632,-20296],Name:""generic.max_health""}]}" to nbt of {_i}
+add nbt compound of "{AttributeModifiers:[{AttributeName:""generic.max_health"",Amount:10,Operation:0,Slot:chest,UUID:[I;-1201124,10148,125632,-20296],Name:""generic.max_health""}]}" to nbt item compound of {_i}
 give player 1 of {_i} 
 ```
 
@@ -23,7 +23,7 @@ I hope for your sake you know what this means.
 
 Now we add the attribute modifiers to our NBT:
 ```vb
-add "{AttributeModifiers:[{AttributeName:""generic.max_health"",Amount:10,Operation:0,Slot:chest,UUID:[I;-1201124,10148,125632,-20296],Name:""generic.max_health""}]}" to nbt of {_i}
+add nbt compound of "{AttributeModifiers:[{AttributeName:""generic.max_health"",Amount:10,Operation:0,Slot:chest,UUID:[I;-1201124,10148,125632,-20296],Name:""generic.max_health""}]}" to nbt item compound of {_i}
 ```
 If the item already has some attribute modifiers, this I believe will override, and you will most likely want to see the advanced method below for adding.   
 This may seem daunting but it's actually easy, you can use a website like [**This one**](https://www.gamergeeks.nz/apps/minecraft/give-command-generator) to create your attribute modifiers. 
@@ -40,12 +40,11 @@ This is a simple function which will give us an iron chest plate, which will add
 ```vb
 function healthPlate() :: itemtype:
 	set {_i} to iron chestplate
-	set {_n} to nbt compound of {_i}
-	set {_a::*} to tag "tag;AttributeModifiers" of {_n}
+	set {_n} to nbt item compound of {_i}
+	set {_a::*} to compound list tag "AttributeModifiers" of {_n}
 	add nbt compound of "{AttributeName:""generic.max_health"",Amount:10,Operation:0,Slot:chest,UUID:[I;-1201124,10148,125632,-20296],Name:""generic.max_health""}" to {_a::*}
-	add nbt compound of "{}" to {_a::*}
-	set tag "tag;AttributeModifiers" of {_n} to {_a::*}
-	return nbt item from {_n}
+	set compound list tag "AttributeModifiers" of {_n} to {_a::*}
+	return {_i}
 ```
 
 Let's break it down.
@@ -57,14 +56,14 @@ set {_i} to iron chestplate
 
 Now we need to get the NBT of that item:
 ```vb
-set {_n} to nbt compound of {_i}
+set {_n} to nbt item compound of {_i}
 ```
 
 With me so far? Good!
 
 Let's get our attributes
 ```vb
-set {_a::*} to tag "tag;AttributeModifiers" of {_n}
+set {_a::*} to compound list tag "AttributeModifiers" of {_n}
 ```
 Here we're just creating a list of the attribute modifiers currently on the tool. Since this is a new tool, its actually just going to be an empty list, but in case you are adding to an already defined tool, let's just grab it.
 
@@ -76,23 +75,17 @@ add nbt compound of "{AttributeName:""generic.max_health"",Amount:10,Operation:0
 This may seem daunting but it's actually easy, you can use a website like [**This one**](https://www.gamergeeks.nz/apps/minecraft/give-command-generator) to create your attribute modifiers.    
 Now all we are doing is adding this modifier to our list.
 
-Now this part (which may be confusing):
-```vb
-add nbt compound of "{}" to {_a::*}
-```
-Here we are just adding an empty compound to the list. In the event the list is empty, and we only add 1 compound, the NBT will not treat it as a list, but as a single compound, which won't work. This empty compound just forces it to be a list, just in case.
-
 Now we just want to set that list back to our NBT:
 ```vb
-set tag "tag;AttributeModifiers" of {_n} to {_a::*}
+set compound list tag "AttributeModifiers" of {_n} to {_a::*}
 ```
 This just set the attribute modifiers tag in our NBT to the list we created.
 
 
 Last but not least:
 ```vb
-return nbt item from {_n}
+return {_i}
 ```
-We're just returning an nbt item from the nbt.
+We're just returning the item with the modified NBT.
 
 Give this item to the player, and while the player is wearing this chest plate, their max health will go up a bit, and when they remove it, their max health will go back to default.
