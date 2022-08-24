@@ -56,13 +56,13 @@ Since we are already within the "tag" compound, we don't need to type that again
 When manipulating NBT in this compound, it will directly be applied to the item.   
 EX:
 ```vb
-set tag "PlayerPoints" of nbt compound of player's tool to 10
+set tag "PlayerPoints" of nbt item compound of player's tool to 10
 # OR
-set {_n} to nbt compound of player's tool
+set {_n} to nbt item compound of player's tool
 set tag "PlayerPoints" of {_n} to 10
 # OR
 set {_i} to diamond sword named "BOB" with lore "OOO LOOK... LORE"
-set {_n} to nbt compound of {_i}
+set {_n} to nbt item compound of {_i}
 set tag "PlayerPoints" of {_n} to 10
 give player 1 of {_i}
 ```
