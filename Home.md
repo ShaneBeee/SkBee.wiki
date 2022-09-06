@@ -67,13 +67,13 @@ Create, load, fill, manipulate, place and save [**structures**](https://github.c
 
 # ==Recipes==
 
-## Custom Recipes:
+## Custom Recipes
 [**Shaped Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Shaped-Recipe)   
 [**Shapeless Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Shapeless-Recipe)   
 [**Cooking Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Cooking-Recipes)   
 [**Stonecutting Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Stonecutting-Recipe)   
 
-## Recipe Handling:
+## Recipe Handling
 [**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Locking-Unlocking-Recipes)  
 [**Removing Minecraft Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Remove-Minecraft-Recipes)    
 [**Knowledge Book**](https://github.com/ShaneBeee/SkBee/wiki/Knowledge-Book)  
