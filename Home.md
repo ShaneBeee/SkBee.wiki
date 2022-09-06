@@ -18,7 +18,7 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 [**NBT Heads**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Heads-New) - Learn how to create custom heads.    
 
 # ==OLD NBT==
-(this refers to NBT syntaxes in version of SkBee before 2.0.0)
+(this refers to NBT syntaxes in version of SkBee before 2.0.0)    
 Check out [**THIS PAGE**](https://github.com/ShaneBeee/SkBee/wiki/OLD-NBT) for wikis regarding the old version of NBT   
    
 # ==Scoreboards==
