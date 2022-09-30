@@ -9,14 +9,14 @@ structure[s] named %strings%
 ```
 If the structure is current saved to file, it will load that structure, if no file exists, it will create a blank one.    
 The name can be whatever you want, but you have 2 main options, you can either use the default Minecraft namespace, or your own.    
-If you do not specify a namespace, it will load from the Minecraft namespace in your main world folder.    
+If you do not specify a namespace, it will load from the SkBee namespace in your main world folder.    
 ### Example Code:
 ```vb
 set {_s} to structure named "mystructure"
 ```
 ### Where it loads from/saves to:
 ```
-(main world folder)/generated/minecraft/structures/mystructure.nbt
+(main world folder)/generated/skbee/structures/mystructure.nbt
 ```
 If you do specify a namespace, it will load/save from/to that folder.   
 ### Example Code:
