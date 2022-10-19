@@ -66,8 +66,7 @@ Create, load, fill, manipulate, place and save [**structures**](https://github.c
 [**Structure BlockStates**](https://github.com/ShaneBeee/SkBee/wiki/Structure#structure-blockstates)   
 
 # ==Bounds==
-Learn how to create and manipulate SkBee bounds - simple yet powerful
-[**Bounds**](https://github.com/ShaneBeee/SkBee/wiki/Bounds)
+[**Bounds**](https://github.com/ShaneBeee/SkBee/wiki/Bounds) - Learn how to create and manipulate SkBee bounds - simple yet powerful
 
 # ==Recipes==
 
