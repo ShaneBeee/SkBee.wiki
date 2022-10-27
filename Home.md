@@ -12,7 +12,7 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 [**NBT Compound Tags**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound-Tags) - Learn how to get/set/modify NBT compound tags.  
 
 ## NBT Extras     
-[**NBT Effects**]() - Learn how to spawn an entity with NBT, set a block with NBT and some other fun stuff **(coming soon)**.    
+**NBT Effects** **(coming soon)** - Learn how to spawn an entity with NBT, set a block with NBT and some other fun stuff.    
 [**NBT Pretty Printing**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Pretty-Printing) - Learn how to send nicer looking NBT strings to players/console.   
 [**NBT Attribute Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Attribute-Modifiers) - Learn how to use NBT to apply attribute modifiers to items.    
 [**NBT Heads**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Heads-New) - Learn how to create custom heads.    
