@@ -3,7 +3,7 @@ This is an addon for [**Skript**](https://github.com/SkriptLang/Skript) which al
 
 You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/skbee-skript-addon.75839/)
 
-# ==NEW NBT== 
+# ==NBT== 
 (This refers to NBT syntaxes in SkBee 2.0.0+)    
 [**NBT Intro**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Intro) - Learn what NBT is all about.
 
@@ -12,7 +12,7 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 [**NBT Compound Tags**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound-Tags) - Learn how to get/set/modify NBT compound tags.  
 
 ## NBT Extras     
-[**NBT Effects**]() - Learn how to spawn an entity with NBT, set a block with NBT and some other fun stuff.    
+[**NBT Effects**]() - Learn how to spawn an entity with NBT, set a block with NBT and some other fun stuff **(coming soon)**.    
 [**NBT Pretty Printing**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Pretty-Printing) - Learn how to send nicer looking NBT strings to players/console.   
 [**NBT Attribute Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Attribute-Modifiers) - Learn how to use NBT to apply attribute modifiers to items.    
 [**NBT Heads**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Heads-New) - Learn how to create custom heads.    
