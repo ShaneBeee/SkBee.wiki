@@ -31,31 +31,31 @@ There are a couple different methods for getting NBT compounds for items.
 Let's look at the syntaxes, then look and what they do.
 
 ```
+full nbt compound of %itemtype%
 nbt compound of %itemtype%
-nbt item compound of %itemtype%
 ```
 
-### NBT Compound
+### Full NBT Compound
 The first option here will return the FULL NBT of an ItemStack.    
 This includes "id" (which item it is), "Count" (how many in the stack) and "tag" (this is where MC stores all info on an item stack).   
-**NOTE**: When getting NBT for an ItemStack this way, it will be a copy of the NBT. This means any changes will not apply directly to the ItemStack, you will have to create a new item from this compound (luckily we have an expression for that).   
+**NOTE**: When getting NBT for an ItemStack this way, it will be a copy of the NBT. This means any changes will **NOT** apply directly to the ItemStack, you will have to create a new item from this compound (luckily we have an expression for that).   
  
 Here is an example of getting the FULL NBT of an item looks like.
 ```vb
-set {_n} to nbt compound of diamond sword of sharpness 5
+set {_n} to full nbt compound of diamond sword of sharpness 5
 ```
 This is what the compound would visually look like:
 ```
 {id: "minecraft:diamond_sword", Count: 1b, tag: {Enchantments: [{id: "minecraft:sharpness", lvl: 5s}], Damage: 0}}
 ```
 
-### NBT Item Compound
+### NBT Compound
 The second option will return everything that is within the "tag" compound of an ItemStack.   
 **NOTE**: When getting NBT for an ItemStack this way, any changes you make to this compound will directly apply to the ItemStack.
 
 Here is an example of getting the item NBT of an item looks like.
 ```vb
-set {_n} to nbt item compound of diamond sword of sharpness 5
+set {_n} to nbt compound of diamond sword of sharpness 5
 ```
 This is what the compound would visually look like:
 ```
@@ -64,7 +64,7 @@ This is what the compound would visually look like:
 
 ### Custom Item NBT
 Anytime you want to add custom NBT to an item, it will need to be within the "tag" tag.    
-If you are using `nbt item compound` just plop your custom NBT anywhere. But if you are using the `nbt compound` expression, make sure to store all custom data within the "tag" tag.
+If you are using `nbt compound` just plop your custom NBT anywhere. But if you are using the `full nbt compound` expression, make sure to store all custom data within the "tag" tag.
 
 ## Entities
 You can easily get the NBT compound from an entity
