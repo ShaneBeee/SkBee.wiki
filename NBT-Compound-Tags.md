@@ -76,6 +76,23 @@ delete tag "SomeTag" of {_nbt}
 ```
 Be careful when deleting tags from entities/blocks as it may screw them up. In most cases, Minecraft should default the value, but you never know. (Don't say I didn't warn you).   
 
+# Nested Tags
+NBT compounds may contain compounds within compounds.    
+If you want to retrieve an inner compound you can use a nested tag.    
+Let's use this compound as an example:   
+`{a:{b:{c:1}}}`    
+As you can see, we have the "c" compound within the "b" compound within the "a" compound.   
+ 
+If we want to get the value of "c" we simple use a nested tag, which is just each tag separated by the delimiter `;`:
+```vb
+set {_c} to tag "a;b;c;" of {_nbt}
+```
+We can do the same with setting:
+```vb
+set tag "custom;points" of nbt of player to 10
+set tag "abilities;walkSpeed" of nbt of player to 0.2
+```
+
 # Tag Types
 Each part of an NBT compound will have a different type.     
 When getting a tag, this will automatically return the correct type (I HOPE).      
