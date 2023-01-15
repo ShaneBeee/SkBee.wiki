@@ -24,7 +24,7 @@ set {_i} to a player head with nbt {_n}
 4b) Alternatively:
 ```vb
 set {_i} to a player head
-set {_n} to nbt item compound of {_i}
+set {_n} to nbt compound of {_i}
 add nbt compound of "{display:{Name:""{\""text\"":\""Lightly Weathered Copper Block\""}""},SkullOwner:{Id:[I;560730361,-2039592014,-1344041958,-1058039007],Properties:{textures:[{Value:""eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDc1MzA1NmVjYzEyYjY0MWJhNmE1Y2JkZjUwMzlkZWRlYzQ5MmFjNGZiNTgzNTQ1N2QzYTRlNDMyMmJkYjNkIn19fQ==""}]}}}" to {_n}
 give player 1 of {_i}
 ```
@@ -34,7 +34,7 @@ give player 1 of {_i}
 command /test:
 	trigger:
 		set {_i} to a player head
-		set {_n} to nbt item compound of {_i}
+		set {_n} to nbt compound of {_i}
 		add nbt compound of "{display:{Name:""{\""text\"":\""Lightly Weathered Copper Block\""}""},SkullOwner:{Id:[I;560730361,-2039592014,-1344041958,-1058039007],Properties:{textures:[{Value:""eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDc1MzA1NmVjYzEyYjY0MWJhNmE1Y2JkZjUwMzlkZWRlYzQ5MmFjNGZiNTgzNTQ1N2QzYTRlNDMyMmJkYjNkIn19fQ==""}]}}}" to {_n}
 		
 		open chest inventory with 1 rows named "Le Test" to player
