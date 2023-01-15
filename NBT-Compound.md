@@ -4,9 +4,9 @@ NBT Compounds are the base of how NBT works in SkBee. Let's break down the diffe
 
 So now that you know what NBT looks like and a bit of how it works, now it's time to get into getting the values of a key (aka tag) and entire compounds of things, which is actually very simple to do.
 
-## Getting The Compound of Something
+## Getting The Compound of an Object
 
-Commonly when dealing with NBT compounds, you will want to get the compound of something to then manipulate it later on, luckily thats very easy to do with the `nbt compound` expression.
+Commonly when dealing with NBT compounds, you will want to get the compound of the object to then manipulate it later on, luckily that's very easy to do with the `nbt compound` expression.
 
 The expression allows you to get the compound of many things, including entities, blocks, items, chunks, files and strings.
 
