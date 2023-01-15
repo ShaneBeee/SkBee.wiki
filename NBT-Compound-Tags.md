@@ -31,10 +31,27 @@ ex:
 set tag "name" of {_nbt} to "Bob"
 ```
 If the NBT compound is from an entity/block, it will update it directly.    
+
 Items on the other hand work a little different.    
 As we learned in the NBT COMPOUND wiki, there are two different ways to get NBT of an item, see [**HERE**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound#itemstacks)    
-Let's look at both ways.   
-### NBT compound
+Let's look at both ways.  
+### NBT Compound
+This method will return to us all the data within the "tag" compound.   
+Since we are already within the "tag" compound, we don't need to type that again.    
+When manipulating NBT in this compound, it will directly be applied to the item.   
+EX:
+```vb
+set tag "PlayerPoints" of nbt compound of player's tool to 10
+# OR
+set {_n} to nbt compound of player's tool
+set tag "PlayerPoints" of {_n} to 10
+# OR
+set {_i} to diamond sword named "BOB" with lore "OOO LOOK... LORE"
+set {_n} to nbt compound of {_i}
+set tag "PlayerPoints" of {_n} to 10
+give player 1 of {_i}
+``` 
+### Full NBT compound
 When using this method, the original item will not be changed. This can have some benefits, for example if you want to save the item for use later, such as in a file/yaml/variable/etc. It's a great way for serialization.   
 When setting custom data in items, everything needs to be within the "tag" tag.     
 This is just how Minecraft stores data on items (see example).      
@@ -45,26 +62,9 @@ nbt item[s] (from|of) %nbtcompounds%
 ```     
 ex:
 ```vb
-set {_nbt} to nbt compound of player's tool
+set {_nbt} to full nbt compound of player's tool
 set tag "tag;SomeTag" of {_nbt} to 10
 set player's tool to item from nbt {_nbt}
-```
-
-### NBT Item Compound
-This method will return to us all the data within the "tag" compound.   
-Since we are already within the "tag" compound, we don't need to type that again.    
-When manipulating NBT in this compound, it will directly be applied to the item.   
-EX:
-```vb
-set tag "PlayerPoints" of nbt item compound of player's tool to 10
-# OR
-set {_n} to nbt item compound of player's tool
-set tag "PlayerPoints" of {_n} to 10
-# OR
-set {_i} to diamond sword named "BOB" with lore "OOO LOOK... LORE"
-set {_n} to nbt item compound of {_i}
-set tag "PlayerPoints" of {_n} to 10
-give player 1 of {_i}
 ```
 Easy peasy right? RIGHT? **RIGHT?**   
 
@@ -95,6 +95,7 @@ byte array tag, byte tag, compound list tag, compound tag, double list tag, doub
 float list tag, float tag, int array tag, int list tag, int tag, long list tag, long tag, 
 short tag, string list tag, string tag
 ```
+If you want to read more about the tag types, check out [**McWiki**](https://minecraft.fandom.com/wiki/NBT_format#TAG_definition)
 
 Here is an example of setting a tag type:
 ```vb
