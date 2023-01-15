@@ -80,7 +80,7 @@ Any changes you apply to this compound, will automatically update the entity.
 ### Custom Entity NBT
 Minecraft does not natively support custom NBT on entities.    
 Luckily SkBee has a hacky method to allow this.   
-All custom NBT on an entity will need to be store within the "custom" tag.
+All custom NBT on an entity will need to be stored within the "custom" tag.
 
 ## Blocks
 You can easily get the NBT compound from a block.
@@ -91,12 +91,12 @@ EX:
 ```vb
 set {_n} to nbt compound of target block of player
 ```
-Any changes you apply to this compound, will automatically update the entity.    
+Any changes you apply to this compound, will automatically update the block.    
 
 ### Custom Block NBT
 Minecraft does not natively support custom NBT on blocks.    
 Luckily SkBee has a hacky method to allow this.   
-All custom NBT on a block will need to be store within the "custom" tag.
+All custom NBT on a block will need to be stored within the "custom" tag.
 
 ## Chunks
 You can easily get the NBT compound of a chunk.
@@ -117,7 +117,7 @@ nbt compound of file %string%
 ```
 EX:
 ```vb
-set {_n} to nbt compound of file "world/playerdata/someuuid.dat"
+set {_nbt} to nbt compound of file "world/playerdata/someuuid.dat"
 ```
 This example would return the NBT compound of an offline player.   
 If the file isn't found, SkBee will create a new file for you.   
