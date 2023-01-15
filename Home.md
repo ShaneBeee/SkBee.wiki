@@ -15,11 +15,7 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 **NBT Effects** **(coming soon)** - Learn how to spawn an entity with NBT, set a block with NBT and some other fun stuff.    
 [**NBT Pretty Printing**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Pretty-Printing) - Learn how to send nicer looking NBT strings to players/console.   
 [**NBT Attribute Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Attribute-Modifiers) - Learn how to use NBT to apply attribute modifiers to items.    
-[**NBT Heads**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Heads-New) - Learn how to create custom heads.    
-
-# ==OLD NBT==
-(this refers to NBT syntaxes in version of SkBee before 2.0.0)    
-Check out [**THIS PAGE**](https://github.com/ShaneBeee/SkBee/wiki/OLD-NBT) for wikis regarding the old version of NBT   
+[**NBT Heads**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Heads) - Learn how to create custom heads.      
    
 # ==Scoreboards==
 [**Scoreboards**](https://github.com/ShaneBeee/SkBee/wiki/Scoreboards) - Learn how to add spice to your server with a sexy scoreboard. 
