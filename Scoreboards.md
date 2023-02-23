@@ -81,6 +81,11 @@ if scoreboard of player is on:
 ```
 
 # Sample
+Here is an example of a simple scoreboard.   
+Some things to keep in mind:
+- Don't include things in the loop that don't ever change (ex: title, static messages) there's no need to update a line that never changes
+- Include things in the loop that you want to update periodically (ie: points, variables, money, stats)
+- Make sure to include a wait in your while loop, or your server will crash
 ```vb
 on join:
 	# set things here that don't change (no need to include them in the loop)
