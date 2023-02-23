@@ -79,3 +79,21 @@ Examples:
 if scoreboard of player is on:
     toggle scoreboard of player off
 ```
+
+# Sample
+```vb
+on join:
+	# set things here that don't change (no need to include them in the loop)
+	set title of player's scoreboard to "&bLe &3Title"
+	set line 15 of player's scoreboard to "&aPlayers:"
+	set line 13 of player's scoreboard to "&aMoney:"
+	set line 11 of player's scoreboard to "&aKills:"
+	set line 9 of player's scoreboard to "&aDeaths:"
+	while player is online:
+		# set things here that need to update periodically
+		set line 14 of player's scoreboard to "&7 - &b%size of all players%"
+		set line 12 of player's scoreboard to "&7 - &b%balance of player%"
+		set line 10 of player's scoreboard to "&7 - &b%kill entity stat using player of player%"
+		set line 8 of player's scoreboard to "&7 - &b%deaths stat of player%"
+		wait 1 second
+```
