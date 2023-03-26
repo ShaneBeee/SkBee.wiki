@@ -4,7 +4,7 @@ Bossbars are a way to add a bit more pizzazz to your server by providing a diffe
 
 Bossbars can be created using a relatively short expression, each component will be explained below:
 ```vb
-[new] boss[ ]bar named %string% [with title %string%] [with color %bossbarcolor%] [with style %bossbarstyle%] [with progress %number%]
+[new] boss[ ]bar named %string% [with title %string%] [with color %color%] [with style %bossbarstyle%] [with progress %number%]
 ```
 
 ## Bossbar Name
@@ -28,7 +28,7 @@ set {_myBar} to bossbar named "myCoolBar" with title "&aHello &bWorld!"
 The color defines the color of the bar, Minecraft only offers a few colors to choose from so don't be picky:
 
 ```vb
-set {_myBar} to bossbar named "myCoolBar" with title "&aHello &bWorld!" with color bar blue
+set {_myBar} to bossbar named "myCoolBar" with title "&aHello &bWorld!" with color blue
 ```
 
 The colors offered are:
@@ -39,8 +39,6 @@ The colors offered are:
 - `red`
 - `white`
 - `yellow`
-
-Keep in mind that you need to prefix the color with `bar`, this was intentionally done so the colors do not interfere with the color type from Skript.
 
 ## Bossbar Style
 
