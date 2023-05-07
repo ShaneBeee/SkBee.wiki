@@ -178,12 +178,13 @@ command /item [<player>]:
 	trigger:
 		if arg-1 is not set:
 			set {item::%player%} to 1 of player's tool
-			set {_a} to a new text component from "Hey guys check out my cool "
-			set {_b} to a new text component from "&7[&bITEM&7] &r"
-			set {_c} to a new text component from "ain't she a beauty?"
-			set hover event of {_b} to hover event showing player's tool
-			set click event of {_b} to click event to run command "/item %player%"
-			send component {_a}, {_b} and {_c} to player
+			set {_c::1} to a new text component from "Hey guys check out my cool "
+			set {_c::2} to a new text component from "&7[&bITEM&7] &r"
+			set {_c::3} to a new text component from "ain't she a beauty?"
+			set hover event of {_c::2} to hover event showing player's tool
+			set click event of {_c::2} to click event to run command "/item %player%"
+			set {_c} to merge components {_c::*}
+			send component {_c} to player all players
 		else:
 			give player 1 of {item::%arg-1%}
 ```
@@ -192,14 +193,15 @@ Here is an example showing some translations in a simple "showoff" command
 ```vb
 command /showoff:
 	trigger:
-		set {_a} to text component from "&7[&a&lShowOff&7 - &b&l%player%&7] &rCheck out my &7&l["
-		set {_b} to translate component from player's tool
-		set color format of {_b} to rgb(100, 150, 100)
-		set bold format of {_b} to true
-		set hover event of {_b} to hover event showing player's tool
-		set {_c} to text component from "&7&l] &raint she a beaut?"
+		set {_c::1} to text component from "&7[&a&lShowOff&7 - &b&l%player%&7] &rCheck out my &7&l["
+		set {_c::2} to translate component from player's tool
+		set color format of {_c::2} to rgb(100, 150, 100)
+		set bold format of {_c::2} to true
+		set hover event of {_c::2} to hover event showing player's tool
+		set {_c::3} to text component from "&7&l] &raint she a beaut?"
 
-		send components {_a}, {_b} and {_c}
+		set {_c} to merge components {_c::*}
+		send components {_c} to all players
 ```
 
 ## BOOK PAGES:
