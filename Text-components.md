@@ -241,10 +241,14 @@ on chat:
 			set {_t::4} to text component from name of player's tool
 		else:
 			set {_t::4} to translate component from player's tool
+			set color format of {_t::4} to light blue
 		set hover event of {_t::4} to hover event showing player's tool
-		set color format of {_t::4} to light blue
 		set {_t::5} to text component from "&7]&r"
 		set {_t::6} to text component from {_m::2}
+
+		# SkBee 2.8.3+
+		set {_t} to merge components {_t::*}
+		broadcast component {_t}
 
 		# SkBee 1.16.0+
 		broadcast components {_t::*}
