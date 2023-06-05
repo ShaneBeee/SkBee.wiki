@@ -55,20 +55,20 @@ Include entities determines if saved entities should be spawned into the structu
 Size returns a vector offset from the starting point of the structure. This cannot be changed.   
 ### Syntax
 ```vb
-mirror of [structure] %structures% 
-rotation of [structure] %structures% 
-integrity of [structure] %structures% 
-include entities of [structure] %structures% 
-size of [structure] %structures% 
+structure mirror of %structures%
+structure rotation of %structures%
+structure integrity of %structures%
+structure include entities of %structures%
+structure size of %structures%
 ```
 ### Examples
 ```vb
-set {_a} to mirror of structure {_s}
-set mirror of structure {_s} to front back
-set rotation of structure {_s} to clockwise 90
-set integrity of structure {_s} to 0.75
-set include entities of structure {_s} to false
-set {_v} to size of structure {_s}
+set {_a} to structure mirror of {_s}
+set structure mirror of {_s} to front back
+set structure rotation of {_s} to clockwise 90
+set structure integrity of {_s} to 0.75
+set structure include entities of {_s} to false
+set {_v} to structure size of {_s}
 ```
 
 # Structure Save
