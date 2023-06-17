@@ -53,9 +53,9 @@ The styles offered are:
 - `segmented 10`
 - `segmented 12`
 - `segmented 20`
-- `solid`
+- `solid bar`
 
-`Segmented` simply means that the bar has that many darkened dividers evenly placed on the bar, and of course `solid` means there are no dividers.
+`Segmented` simply means that the bar has that many darkened dividers evenly placed on the bar, and of course `solid bar` means there are no dividers.
 
 ## Bossbar Progress
 
