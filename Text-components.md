@@ -218,7 +218,7 @@ set book author of {_item} to "Bob"
 set book title of {_item} to "MyBook"
 give player 1 of {_item}
 ```
-From my testing, book author/title need to be set AFTER setting the pages. Not sure why, but thats just how it works.
+From my testing (on SOME Minecraft versions), book author/title needs to be set AFTER setting the pages. Not sure why, but thats just how it works.
 
 Books have a fancy click event too:
 ```vb
