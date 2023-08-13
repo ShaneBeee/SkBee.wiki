@@ -60,12 +60,16 @@ Here we set the ID (namespace) for the recipe. This will register the recipe to 
 ```vb
 with id "my_item"
 ```
-this will register as `SkRecipe:my_item`   
+this will register as `skbee:my_item`   
 This id can be used to unlock recipes with this addon, or via Minecraft's recipe command, ie:
 ```
-/minecraft:recipe give player_name SkRecipe:my_item
+/minecraft:recipe give player_name skbee:my_item
 ```
-When unlocking a recipe via this addon, `SkRecipe:` is not required, this only required when typing it into Minecraft's commands.
+When unlocking a recipe via this addon, `skbee:` is not required, this only required when typing it into Minecraft's commands.    
+You can also use any namespace of your choosing, ex:
+```vb
+with id "myplugin:some_cool_recipe"
+```
 
 ### Setting a group:
 ```vb
