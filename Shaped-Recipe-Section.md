@@ -25,7 +25,7 @@ Keys may only contain lowercase alphanumeric characters, periods, underscores, h
 
 # Result:
 **REQUIRED**      
-The resulting item of this recipe.
+The resulting item of this recipe. Global variables are accepted here.
 ## Example:
 `result: diamond sword of unbreaking 3 named "Mr Swordy Sword Sword"`
 
@@ -72,8 +72,8 @@ ingredients:
     set ingredient of "a" to diamond
     set ingredient of "b" to stick
 ```
-
-Yes, you CAN spawn entities in this section. I dunno why you'd want to, ask @sovdeeth about this one 
+Global variables are accepted here.      
+Yes, you CAN spawn entities in this section. I dunno why you'd want to, ask @sovdeeth about this one @ShaneBeee
 
 # Examples:
 ```vb
