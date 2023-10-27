@@ -58,7 +58,9 @@ Using a simple effect you can easily create ingredients for your recipe:
 `set ingredient (of|for) %string% to %itemstack/materialchoice%`       .      
 The first string represents the character in your shape.    
 Example, if you have an "a" in your shape, you use that in your string here.    
-The next object will be the item to be used in the recipe. You can use an ItemStack or MaterialChoice here.   
+The next object will be the item to be used in the recipe. You can use an ItemStack or MaterialChoice here.  
+
+Yes, you CAN spawn entities in this section. I dunno why you'd want to, ask @sovdeeth about this one 
 
 # Examples:
 ```vb
