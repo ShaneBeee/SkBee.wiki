@@ -68,6 +68,7 @@ Create, load, fill, manipulate, place and save [**structures**](https://github.c
 
 ## Recipe Registration Sections (coming soon)
 [**Shaped Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Shaped-Recipe-Section)
+[**Shapeless Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Shapeless-Recipe-Section)
 
 ## Recipe Registration Effects (soon to be deprecated)
 [**Shaped Recipe**](https://github.com/ShaneBeee/SkBee/wiki/Shaped-Recipe)   
