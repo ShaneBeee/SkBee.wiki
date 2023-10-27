@@ -1,4 +1,7 @@
 Registering a shaped recipe has never been so easy.     
+You may be wondering "why should I use this over the recipe effect?"     
+Simple answer is it makes your code much more readable, and helps understand errors a lot easier than dealing with everything in one extremely long line.     
+
 Typically you will want to put these recipes sections in an `on load` or `on skript load` event.
 
 # Format:
