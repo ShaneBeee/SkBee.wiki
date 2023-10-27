@@ -13,7 +13,7 @@ register shaped recipe:
 ```
 
 # ID:
-REQUIRED
+**REQUIRED**    
 The ID for your recipe. This is used for recipe discovery and Minecraft's /recipe command.     
 This needs to follow Minecraft's `namespace:key` format.     
 Namespaces may only contain lowercase alphanumeric characters, periods, underscores, and hyphens.      
@@ -21,11 +21,11 @@ Namespaces are optional, if left out it will default to the namespace in the SkB
 Keys may only contain lowercase alphanumeric characters, periods, underscores, hyphens, and forward slashes.
 
 # Result:
-REQUIRED
+**REQUIRED**      
 The resulting item of this recipe.
 
 # Shape:
-REQUIRED
+**REQUIRED**       
 A list of strings (1 to 3 strings) which each have 1-3 characters (must be the same char count per string).     
 These correspond to the ingredients set for these shapes.     
 Some examples of valid strings:
@@ -41,18 +41,18 @@ Some examples of invalid strings:
 ```
 
 # Group:
-OPTIONAL
+**OPTIONAL**      
 Define a group to group your recipes together in the recipe book.      
 (an example would be having 3 recipes with the same outcome but a variety of ingredients).
 
 # Category:
-OPTIONAL
+**OPTIONAL**      
 The recipe book category your recipe will be in (optional) [Requires MC 1.19+].  
 This is the little category boxes on the left side of the recipe book GUI.         
 Options are "building", "redstone", "equipment", "misc".
 
 # Ingredients:
-REQUIRED
+**REQUIRED**      
 This section allows you to define ingredients.     
 Using a simple effect you can easily create ingredients for your recipe:             
 `set ingredient (of|for) %string% to %itemstack/materialchoice%`       .      
