@@ -54,7 +54,7 @@ You can use an ItemStack or MaterialChoice here to define the items in your reci
 ```vb
 ingredients:
     add string to ingredients
-    add material choice of any wool to ingredients
+    add material choice of every wool to ingredients
 ```
 
 Global variables are accepted here.      
