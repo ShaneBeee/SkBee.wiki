@@ -3,12 +3,13 @@ Registering a shaped recipe has never been so easy.
 # Format:
 ```vb
 register shaped recipe:
-	id: String
-	result: ItemStack
-	shape: Strings
-	group: String
-	category: String
-	ingredients: Section
+	id: <String>
+	result: <ItemStack>
+	shape: <Strings>
+	group: [String]
+	category: [String]
+	ingredients: 
+		<Section>
 ```
 
 # ID:
