@@ -1,4 +1,5 @@
-Registering a shaped recipe has never been so easy.
+Registering a shaped recipe has never been so easy.     
+Typically you will want to put these recipes sections in an `on load` or `on skript load` event.
 
 # Format:
 ```vb
@@ -19,10 +20,14 @@ This needs to follow Minecraft's `namespace:key` format.
 Namespaces may only contain lowercase alphanumeric characters, periods, underscores, and hyphens.      
 Namespaces are optional, if left out it will default to the namespace in the SkBee config.        
 Keys may only contain lowercase alphanumeric characters, periods, underscores, hyphens, and forward slashes.
+## Example:
+`id: "custom:my_fancy_recipe"`
 
 # Result:
 **REQUIRED**      
 The resulting item of this recipe.
+## Example:
+`result: diamond sword of unbreaking 3 named "Mr Swordy Sword Sword"`
 
 # Shape:
 **REQUIRED**       
@@ -44,6 +49,8 @@ Some examples of invalid strings:
 **OPTIONAL**      
 Define a group to group your recipes together in the recipe book.      
 (an example would be having 3 recipes with the same outcome but a variety of ingredients).
+## Examples:
+`group: "my_custom_stuff"`
 
 # Category:
 **OPTIONAL**      
@@ -59,6 +66,12 @@ Using a simple effect you can easily create ingredients for your recipe:
 The first string represents the character in your shape.    
 Example, if you have an "a" in your shape, you use that in your string here.    
 The next object will be the item to be used in the recipe. You can use an ItemStack or MaterialChoice here.  
+## Examples:
+```vb
+ingredients:
+    set ingredient of "a" to diamond
+    set ingredient of "b" to stick
+```
 
 Yes, you CAN spawn entities in this section. I dunno why you'd want to, ask @sovdeeth about this one 
 
