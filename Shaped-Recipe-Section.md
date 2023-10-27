@@ -72,8 +72,9 @@ ingredients:
     set ingredient of "a" to diamond
     set ingredient of "b" to stick
 ```
+
 Global variables are accepted here.      
-Yes, you CAN spawn entities in this section. I dunno why you'd want to, ask @sovdeeth about this one @ShaneBeee
+Yes, you CAN spawn entities in this section. I dunno why you'd want to, ask @sovdeeth about this one
 
 # Examples:
 ```vb
