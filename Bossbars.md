@@ -45,7 +45,7 @@ The colors offered are:
 The style of the bar changes how it looks a bit, like colors you only have a few options.
 
 ```vb
-set {_myBar} to bossbar named "myCoolBar" with title "&aHello &bWorld!" with color bar blue with style segmented 6
+set {_myBar} to bossbar named "myCoolBar" with title "&aHello &bWorld!" with color blue with style segmented 6
 ```
 
 The styles offered are:
@@ -62,7 +62,7 @@ The styles offered are:
 With bossbars being... bossbars that also means that the progress of them can be changed (how full the bar is), in SkBee, the progression is measured from `0` to `100`.
 
 ```vb
-set {_myBar} to bossbar named "myCoolBar" with title "&aHello &bWorld!" with color bar blue with style segmented 6 with progress 50
+set {_myBar} to bossbar named "myCoolBar" with title "&aHello &bWorld!" with color blue with style segmented 6 with progress 50
 ```
 
 # Editing an existing Bossbar
