@@ -7,6 +7,13 @@ If you need help making attribute modifiers check out [**THIS PAGE**](https://ww
 In this tutorial, we will modify the player's max health for example.    
 I will provide both a [**Simple Method**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Attribute-Modifiers#simple-method) and [**Advanced Method**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Attribute-Modifiers#advanced-method), depending on what you are more comfortable with.
 
+## IMPORTANT NOTE:
+Don't forget to double up those inner quotes, ex:
+```vb
+"{someKey:""some value in double quotes""}"
+```
+(see examples)
+
 ## Simple Method ##
 
 This is a super simple way of adding a modifier (or 2 or 3) to an item
