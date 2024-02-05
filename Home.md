@@ -48,9 +48,10 @@ Create your own custom worlds.
 [**Void World**](https://github.com/ShaneBeee/SkBee/wiki/World-Creator#void-world)    
 
 # ==Virtual Furnace==
+[**Virtual Furnace Intro**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace)
 [**Fuels**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace-Fuel)   
 [**Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace-Recipe)   
-[**Items**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#creating-items)   
+[**Items**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace-Item)   
 
 # ==Structure==
 Create, load, fill, manipulate, place and save [**structures**](https://github.com/ShaneBeee/SkBee/wiki/Structure)      
