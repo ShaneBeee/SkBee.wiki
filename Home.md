@@ -49,7 +49,7 @@ Create your own custom worlds.
 
 # ==Virtual Furnace==
 [**Fuels**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace-Fuel)   
-[**Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#furnace-recipes)   
+[**Recipes**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace-Recipe)   
 [**Items**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace#creating-items)   
 
 # ==Structure==
