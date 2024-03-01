@@ -113,11 +113,11 @@ Offset is a vector, that means how far from the starting/corner block of a struc
 For example, a vector of 2,2,2, means the x, y and z coords of the block are each 2 blocks away from the x, y and z coords of the starting block.
 Simple syntaxes:
 ```vb
-offset of [blockstate[s]] %blockstates%
+block[ ]state offset[s] of %blockstates%
 ```
 ### Example:
 ```vb
-set {_offset} to offset of blockstate {_blocks::1}
+set {_offset} to blockstate offset of {_blocks::1}
 ```
 
 ## BlockData
