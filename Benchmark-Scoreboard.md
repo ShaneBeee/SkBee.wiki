@@ -1,4 +1,4 @@
-## Crappy Scoreboard
+## Periodical Scoreboard
 This scoreboard updates all players every tick.    
 This is generally not a good way to do it for multiple reasons:
 - Every tick is a bit (ok a LOT) overkill
