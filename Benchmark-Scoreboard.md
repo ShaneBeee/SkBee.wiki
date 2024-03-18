@@ -37,7 +37,7 @@ every tick:
 ```
 </details>
 
-## Spark Image:
+## Spark Profile:
 Here is how that code affects the server. Not too bad, but could be better.
 <img width="1322" alt="Screenshot 2024-03-18 at 2 15 10 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/4ff65f16-18a6-4e51-a33d-69c8d7f7d47e">
 
@@ -65,7 +65,7 @@ on join:
 ```
 </details>
 
-## Spark Image:
+## Spark Profile:
 Ouchie momma! This one is even higher than the previous one, nearly twice as stressful.      
 This would be caused due to a massive amount of waits (internally these are scheduled tasks).
 <img width="1322" alt="Screenshot 2024-03-18 at 2 55 39 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/43002250-5fd7-4935-bcb4-92bf1d132234">
