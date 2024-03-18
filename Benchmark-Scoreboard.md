@@ -5,6 +5,7 @@ This is generally not a good way to do it for multiple reasons:
 - We're setting lines of a scoreboard that aren't even changing
 <details>
   <summary>Code</summary>
+
 ```vb
 on join:
 	# this is just to setup our fake scores
@@ -38,6 +39,7 @@ every tick:
 This way to do scoreboards spreads out the work load a bit.   
 <details>
   <summary>Code</summary> 
+
 ```vb
 on join:
 	while player is online:
@@ -65,6 +67,7 @@ As you can see here, it's a smidge better than the periodical scoreboard, but no
 In this version, we have created a scoreboard function and only update it when something on the scoreboard actually needs updating.
 <details>
   <summary>Code</summary>
+
 ```vb
 function updateBoard(p: player):
 	set title of scoreboard of {_p} to "this is a title"
