@@ -4,7 +4,7 @@
 > - Only the test code shown below is used on the server, no other scripts
 > - Plugins on the server include Skript, SkBee, Spark and StressTestBots (used to create fake players to test)
 
-# Periodical Scoreboard
+# Periodical Scoreboard:
 This scoreboard updates all players every tick.    
 This is generally not a good way to do it for multiple reasons:
 - Every tick is a bit (ok a LOT) overkill
@@ -41,7 +41,7 @@ every tick:
 Here is how that code affects the server. Not too bad, but could be better.
 <img width="1322" alt="Screenshot 2024-03-18 at 2 15 10 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/4ff65f16-18a6-4e51-a33d-69c8d7f7d47e">
 
-# While Loop Scoreboard
+# While Loop Scoreboard:
 This way to do scoreboards spreads out the work load a bit.   
 <details>
   <summary>Code</summary> 
@@ -71,7 +71,7 @@ This would be caused due to a massive amount of waits (internally these are sche
 <img width="1322" alt="Screenshot 2024-03-18 at 2 55 39 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/43002250-5fd7-4935-bcb4-92bf1d132234">
 
 
-# On The Fly Scoreboard
+# On The Fly Scoreboard:
 In this version, we have created a scoreboard function and only update it when something on the scoreboard actually needs updating.
 <details>
   <summary>Code</summary>
