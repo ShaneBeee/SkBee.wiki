@@ -27,6 +27,6 @@ every tick:
 		set line 5 of scoreboard of loop-player to "IP: play.myserver.com"
 ```
 
-Spark Image:
+### Spark Image:
 50 players online, here is how it holds up.
 <img width="1322" alt="Screenshot 2024-03-18 at 2 15 10 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/4ff65f16-18a6-4e51-a33d-69c8d7f7d47e">
