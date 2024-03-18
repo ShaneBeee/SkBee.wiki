@@ -103,8 +103,10 @@ on death of player:
 
 ```
 </details>
+
 ## Spark Profile:
-As you can see in this image, there are significant performance improvements
+As you can see in this image, there are significant performance improvements.    
+(The redacted part is just spark, not significant for this benchmark)
 <img width="1322" alt="Screenshot 2024-03-18 at 2 43 20 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/cae842f3-6c84-4139-bde6-255bb7fad426">
 
 
