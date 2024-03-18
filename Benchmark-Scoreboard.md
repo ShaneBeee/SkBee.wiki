@@ -1,3 +1,9 @@
+> [!NOTE]
+> All benchmarks on this page include the following:
+> - 50 players online
+> - Only the test code shown below is used on the server, no other scripts
+> - Plugins on the server include Skript, SkBee, Spark and StressTestBots (used to create fake players to test)
+
 # Periodical Scoreboard
 This scoreboard updates all players every tick.    
 This is generally not a good way to do it for multiple reasons:
