@@ -3,6 +3,8 @@ This scoreboard updates all players every tick.
 This is generally not a good way to do it for multiple reasons:
 - Every tick is a bit (ok a LOT) overkill
 - We're setting lines of a scoreboard that aren't even changing
+<details>
+  <summary>Code</summary>
 ```vb
 on join:
 	# this is just to setup our fake scores
@@ -26,13 +28,16 @@ every tick:
 		set line 6 of scoreboard of loop-player to "&7- &b%{-var::four::%uuid of loop-player%}%"
 		set line 5 of scoreboard of loop-player to "IP: play.myserver.com"
 ```
+</details>
 
 ## Spark Image:
 50 players online, here is how it holds up.
 <img width="1322" alt="Screenshot 2024-03-18 at 2 15 10 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/4ff65f16-18a6-4e51-a33d-69c8d7f7d47e">
 
 # While Loop Scoreboard
-This way to do scoreboards spreads out the work load a bit.    
+This way to do scoreboards spreads out the work load a bit.   
+<details>
+  <summary>Code</summary> 
 ```vb
 on join:
 	while player is online:
@@ -50,6 +55,7 @@ on join:
 		set line 5 of scoreboard of player to "IP: play.myserver.com"
 		wait 1 tick
 ```
+</details>
 
 ## Spark Image:
 As you can see here, it's a smidge better than the periodical scoreboard, but not by much
@@ -57,6 +63,8 @@ As you can see here, it's a smidge better than the periodical scoreboard, but no
 
 # On The Fly Scoreboard
 In this version, we have created a scoreboard function and only update it when something on the scoreboard actually needs updating.
+<details>
+  <summary>Code</summary>
 ```vb
 function updateBoard(p: player):
 	set title of scoreboard of {_p} to "this is a title"
@@ -91,6 +99,7 @@ on death of player:
 		updateBoard(victim)
 
 ```
+</details>
 ## Spark Profile:
 As you can see in this image, there are significant performance improvements
 <img width="1322" alt="Screenshot 2024-03-18 at 2 43 20 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/cae842f3-6c84-4139-bde6-255bb7fad426">
