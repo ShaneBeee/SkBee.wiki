@@ -60,8 +60,10 @@ on join:
 </details>
 
 ## Spark Image:
-As you can see here, it's a smidge better than the periodical scoreboard, but not by much
-<img width="1322" alt="Screenshot 2024-03-18 at 2 24 16 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/19ba9423-d384-4ee5-9b01-b5204b334b74">
+Ouchie momma! This one is even higher than the previous one.    
+This would be caused due to a massive amount of waits (internally these are scheduled tasks)
+<img width="1322" alt="Screenshot 2024-03-18 at 2 55 39 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/43002250-5fd7-4935-bcb4-92bf1d132234">
+
 
 # On The Fly Scoreboard
 In this version, we have created a scoreboard function and only update it when something on the scoreboard actually needs updating.
