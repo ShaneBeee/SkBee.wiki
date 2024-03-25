@@ -1,5 +1,5 @@
 Attribute modifiers allow you to add instructions to an item, which will modify the attributes of an entity.   
-You can read more about attributes and modifiers on [**McWiki**](https://minecraft.gamepedia.com/Attribute)   
+You can read more about attributes and modifiers on [**McWiki**](https://minecraft.wiki/w/Attribute)   
 
 If you need help making attribute modifiers check out [**THIS PAGE**](https://www.gamergeeks.nz/apps/minecraft/give-command-generator)     
 (click "show advanced options" then "attributes")
