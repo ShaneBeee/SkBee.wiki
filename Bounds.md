@@ -21,7 +21,7 @@ create a bound with id "myNewBound" within player's location and player's target
 Ever want to get rid of a bound you created? Luckily you can easily, just by supplying the ID of the bound of when you created it:
 
 ```vb
-(delete|remove) bound with id %string%
+delete bound with id %string%
 ```
 
 An example being:
