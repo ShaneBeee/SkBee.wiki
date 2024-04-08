@@ -1,11 +1,16 @@
 So you wanna generate a world with Skript?    
 Well you came to the right place.    
 
-A few notes before we get started:
-- You will need to enable `chunk-generator` in the SkBee config. Because this is a complex system, it is disabled in the config by default.
-- This will not work for the main/default world. This will only work for worlds created with SkBee's world creator.
-- This will not work if your world is auto-loaded by SkBee, so either disable auto loading in the SkBee config, or make sure to disable auto-load for this specific world in the SkBee Worlds config.
-- This system is still considered highly experimental. I've done a lot of testing but small moves can crash your server.
+> [!NOTE]
+> - You will need to enable `chunk-generator` in the SkBee config. Because this is a complex system, it is disabled in the config by default.
+> - This will not work for the main/default world. This will only work for worlds created with SkBee's world creator.
+> - This will not work if your world is auto-loaded by SkBee, so either disable auto loading in the SkBee config, or make sure to disable auto-load for this specific world in the SkBee Worlds config.      
+
+> [!WARNING]
+> - This system is still considered highly experimental. I've done a lot of testing but small moves can crash your server.
+
+> [!TIP]
+> I recommend using [**SkNoise**](https://github.com/ReportCardsMC/SKNoise) to generate noise for your biomes/chunks (if you need that)
 
 # CHUNK GENERATOR REGISTRATION:
 Ok let's talk about registration. We register our chunk generator so we can later pass it over to our world creator to create a world with our new generator.    
@@ -64,3 +69,5 @@ register chunk generator with id "mars":
 		# Let's give our world a lil mars lookin biome
 		set chunkdata biome to crimson forest
 ```       
+### How It Looks:
+<img width="966" alt="Screenshot 2024-04-08 at 2 20 24 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/56a68936-9997-4c87-8bea-cdcfe3aa9452">
