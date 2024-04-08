@@ -7,7 +7,7 @@ A few notes before we get started:
 - This will not work if your world is auto-loaded by SkBee, so either disable auto loading in the SkBee config, or make sure to disable auto-load for this specific world in the SkBee Worlds config.
 - This system is still considered highly experimental. I've done a lot of testing but small moves can crash your server.
 
-# CHUNK GENERATOR REGISTRATION
+# CHUNK GENERATOR REGISTRATION:
 Ok let's talk about registration. We register our chunk generator so we can later pass it over to our world creator to create a world with our new generator.    
 This structure has a few entires which are optional as well as a few sections which are optional.    
 
@@ -29,5 +29,20 @@ Pretty straight forward here, pick an ID and register your generator, we will la
 `biome gen` = Generate the biomes to be placed in the world. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Biome-Gen-Section)     
 `chunk gen` = Generate your surface layer of your world. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Chunk-Gen-Section)     
 `height gen` = Tell Minecraft where the highest block in a chunk is for generating structures. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Heigh-Gen-Section)     
-`block pop` = Used to decorate after initial surface is generated (Structures can be placed during this stage). [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Block-Pop-Section)            
-        
+`block pop` = Used to decorate after initial surface is generated (Structures can be placed during this stage). [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Block-Pop-Section)   
+
+# WORLD CREATOR WITH GENERATOR:
+Now that we have registered our chunk generator, let's apply it to our world creator.    
+
+# Syntax:
+```vb
+set chunk generator of %worldcreator% to chunk generator with id %string%
+```
+Pretty straight forward. Let's see an example:
+```vb
+on load:
+	if world "mars" is not loaded:
+		set {_w} to world creator named "mars"
+		set chunk generator of {_w} to chunk generator with id "mars"
+		load world from creator {_w}
+```       
