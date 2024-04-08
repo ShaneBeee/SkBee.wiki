@@ -38,7 +38,7 @@ Now that we have registered our chunk generator, let's apply it to our world cre
 ```vb
 set chunk generator of %worldcreator% to chunk generator with id %string%
 ```
-Pretty straight forward. Let's see an example:
+## Example:
 ```vb
 on load:
 	if world "mars" is not loaded:
