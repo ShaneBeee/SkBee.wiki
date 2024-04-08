@@ -40,9 +40,21 @@ set chunk generator of %worldcreator% to chunk generator with id %string%
 ```
 ## Example:
 ```vb
-on load:
-	if world "mars" is not loaded:
-		set {_w} to world creator named "mars"
-		set chunk generator of {_w} to chunk generator with id "mars"
-		load world from creator {_w}
+register chunk generator with id "mars":
+	chunk gen:
+		loop 16 times:
+			loop 16 times:
+				set {_x} to (loop-number-1) - 1
+				set {_z} to (loop-number-2) - 1
+
+				# This is a custom expression I have created in my own script, this is not from SkBee
+				# This is just meant to give you an idea of how noise works
+				set {_n} to biome noise at vector({_x} + (chunkdata chunk x * 16), 1, {_z} + (chunkdata chunk z * 16))
+				# Now we set the blocks from 0 to our noise level filling in our world
+				set chunkdata block within vector({_x}, 0, {_z}) and vector({_x}, {_n}, {_z}) to red_concrete[]
+				# Now we set our surface layer
+				set chunkdata block at vector({_x}, {_n}, {_z}) to red_concrete_powder[]
+	biome gen:
+		# Let's give our world a lil mars lookin biome
+		set chunkdata biome to crimson forest
 ```       
