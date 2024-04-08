@@ -40,6 +40,12 @@ set chunk generator of %worldcreator% to chunk generator with id %string%
 ```
 ## Example:
 ```AppleScript
+on load:
+	if world "mars" is not loaded:
+		set {_w} to world creator named "mars"
+		set chunk generator of {_w} to chunk generator with id "mars"
+		load world from creator {_w}
+
 register chunk generator with id "mars":
 	chunk gen:
 		loop 16 times:
