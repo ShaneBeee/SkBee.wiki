@@ -2,6 +2,9 @@ In this section, we can determine how biomes will be laid out in our chunks.
 This section is called about 1536 times per chunk (dependant on world min/max height).    
 This step is the first step in chunk generation. When this is called, blocks have not been determined yet.
 
+> [!NOTE]
+> If this section is omitted, Minecraft will determine biome layout using both vanilla and data pack biomes.
+
 # EXPRESSIONS:
 Let's talk about some of the available expressions we have that work in this section.
 ### Location:
@@ -34,3 +37,6 @@ biome gen:
 	set {_biome} to calculated biome at vector({_x}, {_y}, {_z})
 	set chunkdata biome to {_biome} ? plains
 ```
+
+> [!TIP]
+> Due to this being called many times per chunk it's good practice to keep heavy calculations to a minimum here.
