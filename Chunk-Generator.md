@@ -34,7 +34,7 @@ Pretty straight forward here, pick an ID and register your generator, we will la
 # WORLD CREATOR WITH GENERATOR:
 Now that we have registered our chunk generator, let's apply it to our world creator.    
 
-# Syntax:
+## Syntax:
 ```vb
 set chunk generator of %worldcreator% to chunk generator with id %string%
 ```
