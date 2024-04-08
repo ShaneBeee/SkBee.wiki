@@ -1,1 +1,33 @@
-stuff to come
+So you wanna generate a world with Skript?    
+Well you came to the right place.    
+
+A few notes before we get started:
+- You will need to enable `chunk-generator` in the SkBee config. Because this is a complex system, it is disabled in the config by default.
+- This will not work for the main/default world. This will only work for worlds created with SkBee's world creator.
+- This will not work if your world is auto-loaded by SkBee, so either disable auto loading in the SkBee config, or make sure to disable auto-load for this specific world in the SkBee Worlds config.
+- This system is still considered highly experimental. I've done a lot of testing but small moves can crash your server.
+
+# CHUNK GENERATOR REGISTRATION
+Ok let's talk about registration. We register our chunk generator so we can later pass it over to our world creator to create a world with our new generator.    
+This structure has a few entires which are optional as well as a few sections which are optional.    
+
+Let's start with the structure:
+```vb
+register chunk generator with id %string%
+```
+Pretty straight forward here, pick an ID and register your generator, we will later use this with our world creator. 
+
+## ENTRIES:
+(these are all optional, and are false by default)     
+`vanilla decor` = By enabling this, Minecraft will decorate the surface and caves based on what the biome tells it to use.     
+`vanilla structures` = By enabling this, Minecraft will generate vanilla structures (vanilla decor needs to be enabled for this to work).    
+`vanilla caves` = By enabling this, Minecraft will carve caves for you.     
+`vanilla mobs` = By enabling this, Minecraft will spawn mobs in new chunks based on biome specifics.   
+
+## SECTIONS:
+(These are all optional, but some do rely on others. `height gen` and `block pop` require `chunk gen`)       
+`biome gen` = Generate the biomes to be placed in the world.      
+`chunk gen` = Generate your surface layer of your world.     
+`height gen` = Tell Minecraft where the highest block in a chunk is for generating structures.     
+`block pop` = Used to decorate after initial surface is generated (Structures can be placed during this stage).      
+        
