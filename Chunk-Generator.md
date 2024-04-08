@@ -39,7 +39,7 @@ Now that we have registered our chunk generator, let's apply it to our world cre
 set chunk generator of %worldcreator% to chunk generator with id %string%
 ```
 ## Example:
-```vb
+```AppleScript
 register chunk generator with id "mars":
 	chunk gen:
 		loop 16 times:
