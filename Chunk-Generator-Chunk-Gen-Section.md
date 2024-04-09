@@ -35,3 +35,19 @@ This can be used to help with noise generation.
 
 # EXAMPLES:
 ## Simple Example:
+In this example we're simply filling the underground layers with red concrete and setting the top surface layer to red concrete powder.
+```vb
+chunk gen:
+	loop 16 times:
+		loop 16 times:
+			set {_x} to (loop-number-1) - 1
+			set {_z} to (loop-number-2) - 1
+
+			# This is a custom expression I have created in my own script, this is not from SkBee
+			# This is just meant to give you an idea of how noise works
+			set {_n} to biome noise at vector({_x} + (chunkdata chunk x * 16), 1, {_z} + (chunkdata chunk z * 16))
+			# Now we set the blocks from 0 to our noise level filling in our world
+			set chunkdata blocks within vector({_x}, 0, {_z}) and vector({_x}, {_n}, {_z}) to red_concrete[]
+			# Now we set our surface layer
+			set chunkdata block at vector({_x}, {_n}, {_z}) to red_concrete_powder[]
+```
