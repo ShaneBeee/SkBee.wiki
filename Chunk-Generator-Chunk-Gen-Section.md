@@ -66,18 +66,18 @@ chunk gen:
 		loop 16 times:
 			set {_x} to (loop-number-1) - 1
 			set {_z} to (loop-number-2) - 1
-			set {_n} to block noise at ({_x} + (16 * chunk x)), ({_z} + (16 * chunk z))
+			set {_n} to block noise at ({_x} + (16 * chunkdata chunk x)), ({_z} + (16 * chunkdata chunk z))
 
 			set {_top} to {_n} if {_n} > 64 else 64
 
 			# Fill stone
-			set chunkdata block between vector({_x},-64,{_z}) and vector(({_x} + 1),({_n}),({_z} + 1)) to stone[]
+			set chunkdata blocks between vector({_x},-64,{_z}) and vector(({_x}),({_n}),({_z})) to stone[]
 			
 
 			# Place surface
 			loop integers between {_n} and {_top}:
 				set {_y} to loop-number-3
-				set {_biome} to calculated biome at vector({_x} + (16 * chunk x), {_y}, {_z} + (16 * chunk z))
+				set {_biome} to calculated biome at vector({_x} + (16 * chunkdata chunk x), {_y}, {_z} + (16 * chunkdata chunk z))
 				
 				# Surface
 				if {_y} = {_n}:
@@ -114,3 +114,7 @@ chunk gen:
 					delete {_data}
 					delete {_below}
 ```
+
+## Visual:
+Here is how it looks in game:
+<img width="966" alt="Screenshot 2024-04-08 at 8 53 47 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/41f07073-8072-4715-8c72-2363872821b7">
