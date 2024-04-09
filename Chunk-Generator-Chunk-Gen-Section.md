@@ -51,3 +51,66 @@ chunk gen:
 			# Now we set our surface layer
 			set chunkdata block at vector({_x}, {_n}, {_z}) to red_concrete_powder[]
 ```
+## Visual:
+Here is how it looks in the world.      
+<img width="966" alt="Screenshot 2024-04-08 at 8 47 36 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/f4cba7a2-7329-4740-92a2-85dfda494117">
+
+
+## Complex Example:
+In this example we're doing a heck of a lot more work. Again using noise maps to be able to determine where blocks are going.    
+Also used in conjunction with a biome map to determine which blocks are placed per different types of biomes.   
+We also have an ocean/water layer in this as well.
+```vb
+chunk gen:
+	loop 16 times:
+		loop 16 times:
+			set {_x} to (loop-number-1) - 1
+			set {_z} to (loop-number-2) - 1
+			set {_n} to block noise at ({_x} + (16 * chunk x)), ({_z} + (16 * chunk z))
+
+			set {_top} to {_n} if {_n} > 64 else 64
+
+			# Fill stone
+			set chunkdata block between vector({_x},-64,{_z}) and vector(({_x} + 1),({_n}),({_z} + 1)) to stone[]
+			
+
+			# Place surface
+			loop integers between {_n} and {_top}:
+				set {_y} to loop-number-3
+				set {_biome} to calculated biome at vector({_x} + (16 * chunk x), {_y}, {_z} + (16 * chunk z))
+				
+				# Surface
+				if {_y} = {_n}:
+					if {_y} > 64:
+						if {_biome} = desert, badlands or beach:
+							set {_data} to sand[]
+						else if all:
+							{_biome} = mangrove swamp
+							chance of 45%
+						then:
+							set {_data} to mud[]
+						else:
+							set {_data} to grass_block[]
+					else:
+						set {_data} to sand[]
+
+				# Water
+				else if all:
+					{_y} > {_n}
+					{_y} < 64
+				then:
+					set {_data} to water[]
+
+				if {_data} is set:
+					set chunkdata block at vector({_x}, {_y}, {_z}) to {_data}
+					if {_data} is grass_block[] or mud[]:
+						set {_below} to dirt[]
+					else if {_data} is sand[]:
+						set {_below} to sandstone[]
+					if {_below} is set:
+						loop 3 times:
+							set {_yy} to loop-number-4
+							set chunkdata block at vector({_x}, {_y} - {_yy}, {_z}) to {_below}
+					delete {_data}
+					delete {_below}
+```
