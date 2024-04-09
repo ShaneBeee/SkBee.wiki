@@ -36,7 +36,7 @@ This can be used to help with noise generation.
 # EXAMPLES:
 ## Simple Example:
 In this example we're simply filling the underground layers with red concrete and setting the top surface layer to red concrete powder.
-```vb
+```AppleScript
 chunk gen:
 	loop 16 times:
 		loop 16 times:
@@ -60,7 +60,7 @@ Here is how it looks in the world.
 In this example we're doing a heck of a lot more work. Again using noise maps to be able to determine where blocks are going.    
 Also used in conjunction with a biome map to determine which blocks are placed per different types of biomes.   
 We also have an ocean/water layer in this as well.
-```vb
+```AppleScript
 chunk gen:
 	loop 16 times:
 		loop 16 times:
