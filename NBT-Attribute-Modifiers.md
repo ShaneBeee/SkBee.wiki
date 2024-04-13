@@ -1,7 +1,7 @@
 Attribute modifiers allow you to add instructions to an item, which will modify the attributes of an entity.   
 You can read more about attributes and modifiers on [**McWiki**](https://minecraft.wiki/w/Attribute)   
 
-If you need help making attribute modifiers check out [**THIS PAGE**](https://www.gamergeeks.nz/apps/minecraft/give-command-generator)     
+If you need help making attribute modifiers check out [**GamerGeeks Generator**](https://www.gamergeeks.nz/apps/minecraft/give-command-generator)     
 (click "show advanced options" then "attributes")
 
 In this tutorial, we will modify the player's max health for example.    
