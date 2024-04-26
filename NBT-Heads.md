@@ -1,3 +1,6 @@
+> [!WARNING]
+> This wiki currently relates to Minecraft 1.20.4 and below
+
 So you're looking to use some custom heads in your script?   
 Cool, well looks look at how you do that.
 
