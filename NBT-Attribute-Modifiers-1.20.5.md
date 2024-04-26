@@ -24,7 +24,7 @@ Don't forget to double up those inner quotes, ex:
 ```
 (see examples)
 
-## Simple Method ##
+## Simple Method
 
 This is a super simple way of adding a modifier (or 2 or 3) to an item
 ```vb
@@ -61,9 +61,9 @@ This is a simple function which will give us an iron chest plate, which will add
 function healthPlate() :: itemtype:
 	set {_i} to 1 of iron chestplate
 	set {_n} to nbt compound of {_i}
-	set {_a::*} to compound list tag "AttributeModifiers" of {_n}
-	add nbt compound of "{AttributeName:""generic.max_health"",Amount:10,Operation:0,Slot:chest,UUID:[I;-1201124,10148,125632,-20296],Name:""generic.max_health""}" to {_a::*}
-	set compound list tag "AttributeModifiers" of {_n} to {_a::*}
+	set {_a::*} to compound list tag "minecraft:attribute_modifiers;modifiers" of {_n}
+	add nbt compound of "{type:""generic.max_health"",amount:10,slot:chest,name:""generic.max_health"",uuid:[I;-124325,16844,232117,-33688],operation:add_value}" to {_a::*}
+	set compound list tag "minecraft:attribute_modifiers;modifiers" of {_n} to {_a::*}
 	return {_i}
 ```
 
