@@ -29,3 +29,9 @@ Pattern: `full nbt of %item%`
 ## Serialization Information:
 We got lucky here. NBT-API (the api behind SkBee's NBT system) luckily has made use of Minecraft's DataFixerUpper (their system for updating things during MC updates).    
 What this means for you is, any items previously serialized via `full nbt of %item%` will now be properly updated when using the `nbt item from %nbt%` expression.
+
+## Custom Data Changes:
+Previously all custom data on an item could be stored in the "tag" portion of an item's NBT.     
+Minecraft has changed this behaviour with their new component system.    
+The "tag" tag no longer exists. It has now be renamed "components".     
+Within that tag, all custom data must now be stored in the "minecraft:custom_data" component.
