@@ -28,14 +28,16 @@ give player 1 of {_i}
 
 5) Now we can give the item to a player, or throw it in a GUI. Let's see an example.
 ```vb
-command /test:
+command /monkeyman:
 	trigger:
 		set {_i} to a player head
 		set {_n} to nbt compound of {_i}
-		add nbt compound of "{SkullOwner:{Id:[I;560730361,-2039592014,-1344041958,-1058039007],Properties:{textures:[{Value:""eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDc1MzA1NmVjYzEyYjY0MWJhNmE1Y2JkZjUwMzlkZWRlYzQ5MmFjNGZiNTgzNTQ1N2QzYTRlNDMyMmJkYjNkIn19fQ==""}]}}}" to {_n}
-		
-		open chest inventory with 1 rows named "Le Test" to player
-		set slot 0 of current inventory of player to {_i}
+		add nbt compound of "{""minecraft:profile"":{id:[I;1012646827,1820739582,-1120930980,-1600539797],name:"""",properties:[{name:""textures"",value:""eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIzOGEyZWE0ZTk5OWM2OWQzZjQyMzdjOGY1MmRiNWFiZWNjMjI0Mzc0NWY5Yjg0M2ZiYjdmNjBjNmNlN2UyMCJ9fX0=""}]}}" to {_n}
+		set name of {_i} to "&bMr Monkey"
+
+		set {_g} to chest inventory with 1 rows named "Le Test"
+		set slot 0 of {_g} to {_i}
+		open {_g} to player
 ```
 
 And there you go, Bob's your uncle    
