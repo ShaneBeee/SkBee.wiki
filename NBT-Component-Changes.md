@@ -29,6 +29,15 @@ Pattern: `full nbt of %item%`
 - Will include the following tags "id", "count", "components", "Slot" (only on items within an inventory).
 - Editing this NBT will have no effect on the original item itself.
 
+## Item with NBT:
+Due to changes in how components are done now, when using the `%item% with %nbt%` expression, a few other changes need to be made.    
+Custom Data will need to be put in the `"minecraft:custom_data"` component.      
+### Previous behaviour:
+`give player diamond sword with nbt from "{points:10}"`
+### New Behaviour:
+`give player diamond sword with nbt from "{""minecraft:custom_data"":{points:10}}"`      
+
+
 ## Serialization Information:
 We got lucky here. NBT-API (the api behind SkBee's NBT system) luckily has made use of Minecraft's DataFixerUpper (their system for updating things during MC updates).    
 What this means for you is, any items previously serialized via `full nbt of %item%` will now be properly updated when using the `nbt item from %nbt%` expression.
