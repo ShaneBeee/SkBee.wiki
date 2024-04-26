@@ -34,4 +34,6 @@ What this means for you is, any items previously serialized via `full nbt of %it
 Previously all custom data on an item could be stored in the "tag" portion of an item's NBT.     
 Minecraft has changed this behaviour with their new component system.    
 The "tag" tag no longer exists. It has now be renamed "components".     
-Within that tag, all custom data must now be stored in the "minecraft:custom_data" component.
+Within that tag, all custom data must now be stored in the "minecraft:custom_data" component.     
+Any items that were saved prior to the 1.20.5 update, will automatically be updated.    
+This means any data you previously had in the "tag" compound, will be automatically moved to the new "minecraft:custom_data" compound within the "components" compound. 
