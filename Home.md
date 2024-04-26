@@ -9,7 +9,8 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 
 ## NBT Compounds   
 [**NBT Compound**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound) - Learn how to get an NBT compound from an item, entity, block, file, string or chunk.   
-[**NBT Compound Tags**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound-Tags) - Learn how to get/set/modify NBT compound tags.  
+[**NBT Compound Tags**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Compound-Tags) - Learn how to get/set/modify NBT compound tags.    
+[**NBT Data Component Format**](https://minecraft.wiki/w/Data_component_format) - Learn more about Minecraft's new data component format for NBT on items (Minecraft 1.20.5+).     
 
 ## NBT Extras     
 **NBT Effects** **(coming soon)** - Learn how to spawn an entity with NBT, set a block with NBT and some other fun stuff.    
