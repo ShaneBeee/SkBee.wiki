@@ -19,7 +19,7 @@ Pattern: `components nbt of %item%`
 - You cannot create custom components here, all custom data will need to be stored within the "minecraft:custom_data" component.
 - Editing this NBT will directly update the item itself.
 
-## Full NBT of Item:
+### Full NBT of Item:
 Pattern: `full nbt of %item%`    
 - This has no change from previous behaviour.
 - This will return the full NBT of an item, generally used for serialization.
