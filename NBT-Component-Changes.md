@@ -25,3 +25,7 @@ Pattern: `full nbt of %item%`
 - This will return the full NBT of an item, generally used for serialization.
 - Will include the following tags "id", "count", "components", "Slot" (only on items within an inventory).
 - Editing this NBT will have no effect on the original item itself.
+
+## Serialization Information:
+We got lucky here. NBT-API (the api behind SkBee's NBT system) luckily has made use of Minecraft's DataFixerUpper (their system for updating things during MC updates).    
+What this means for you is, any items previously serialized via `full nbt of %item%` will now be properly updated when using the `nbt item from %nbt%` expression.
