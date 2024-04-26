@@ -26,7 +26,7 @@ Don't forget to double up those inner quotes, ex:
 This is a super simple way of adding a modifier (or 2 or 3) to an item
 ```vb
 set {_i} to 1 of diamond sword
-add nbt of "{""minecraft:attribute_modifiers"":{modifiers:[{type:""generic.attack_damage"",amount:20,slot:mainhand,name:""generic.attack_damage"",uuid:[I;-124325,2370,23656,-4740],operation:add_value}]}}" to nbt of {_i}
+add nbt of "{""minecraft:attribute_modifiers"":{modifiers:[{type:""generic.attack_damage"",amount:20,slot:mainhand,name:""generic.attack_damage"",uuid:[I;-124325,2370,23656,-4740],operation:add_value}]}}" to components nbt of {_i}
 give player 1 of {_i} 
 ```
 
@@ -38,9 +38,10 @@ set {_i} to 1 of diamond sword
 ```
 I hope for your sake you know what this means.
 
-Now we add the attribute modifiers to our NBT:
+Now we add the attribute modifiers to our NBT:     
+(we use the `components nbt` expression to make sure we're not just grabbing the custom data component)    
 ```vb
-add nbt of "{""minecraft:attribute_modifiers"":{modifiers:[{type:""generic.attack_damage"",amount:20,slot:mainhand,name:""generic.attack_damage"",uuid:[I;-124325,2370,23656,-4740],operation:add_value}]}}" to nbt of {_i}
+add nbt of "{""minecraft:attribute_modifiers"":{modifiers:[{type:""generic.attack_damage"",amount:20,slot:mainhand,name:""generic.attack_damage"",uuid:[I;-124325,2370,23656,-4740],operation:add_value}]}}" to components nbt of {_i}
 ```
 If the item already has some attribute modifiers, this I believe will override, and you will most likely want to see the advanced method below for adding.   
 This may seem daunting but it's actually easy, you can use a website like [**This one**](https://www.gamergeeks.nz/apps/minecraft/give-command-generator) to create your attribute modifiers. 
@@ -57,9 +58,9 @@ This is a simple function which will give us an iron chest plate, which will add
 ```vb
 function healthPlate() :: itemtype:
 	set {_i} to 1 of iron chestplate
-	set {_n} to nbt of {_i}
+	set {_n} to components nbt of {_i}
 	set {_a::*} to compound list tag "minecraft:attribute_modifiers;modifiers" of {_n}
-	add nbt of "{type:""generic.max_health"",amount:10,slot:chest,name:""generic.max_health"",uuid:[I;-124325,16844,232117,-33688],operation:add_value}" to {_a::*}
+	add nbt of "{type:""generic.max_health"",amount:15,slot:chest,name:""generic.max_health"",uuid:[I;-124325,16844,232117,-33688],operation:add_value}" to {_a::*}
 	set compound list tag "minecraft:attribute_modifiers;modifiers" of {_n} to {_a::*}
 	return {_i}
 ```
@@ -71,9 +72,10 @@ This here just sets a variable to a new item. If you are stuck here, god help yo
 set {_i} to 1 of iron chestplate
 ```
 
-Now we need to get the NBT of that item:
+Now we need to get the NBT of that item:      
+(Here we make sure to use the `components nbt` expression to ensure we have access to components and not just the "minecraft:custom_data" component)
 ```vb
-set {_n} to nbt of {_i}
+set {_n} to components nbt of {_i}
 ```
 
 With me so far? Good!
