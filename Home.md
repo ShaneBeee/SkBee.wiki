@@ -16,7 +16,8 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 [**NBT Pretty Printing**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Pretty-Printing) - Learn how to send nicer looking NBT strings to players/console.   
 [**NBT Attribute Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Attribute-Modifiers) - Learn how to use NBT to apply attribute modifiers to items (Minecraft 1.20.4 and below).    
 [**NBT Attribute Modifiers - 1.20.5**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Attribute-Modifiers-1.20.5) - Learn how to use NBT to apply attribute modifiers to items (Minecraft 1.20.5+).     
-[**NBT Heads**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Heads) - Learn how to create custom heads.      
+[**NBT Heads**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Heads) - Learn how to create custom heads.   
+[**NBT Heads - 1.20.5+**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Heads-1.20.5) - Learn how to create custom heads (Minecraft 1.20.5+).  
    
 # ==Scoreboards==
 [**Scoreboards**](https://github.com/ShaneBeee/SkBee/wiki/Scoreboards) - Learn how to add spice to your server with a sexy scoreboard. 
