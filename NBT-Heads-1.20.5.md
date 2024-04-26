@@ -1,5 +1,5 @@
 > [!WARNING]
-> This page is currently a work in progress, most information here is incorrect
+> This wiki relates to Minecraft **1.20.5+**
 
 So you're looking to use some custom heads in your script?   
 Cool, well let's look at how you do that. 
