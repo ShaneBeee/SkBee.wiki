@@ -18,8 +18,9 @@ I will provide both a [**Simple Method**](https://github.com/ShaneBeee/SkBee/wik
 
 ## IMPORTANT NOTE:
 Don't forget to double up those inner quotes, ex:
-```vb
-"{someKey:""some value in double quotes""}"
+```patch
+- "{someKey:"some value in double quotes"}"
++ "{someKey:""some value in double quotes""}"
 ```
 (see examples)
 
@@ -27,8 +28,8 @@ Don't forget to double up those inner quotes, ex:
 
 This is a super simple way of adding a modifier (or 2 or 3) to an item
 ```vb
-set {_i} to iron chestplate
-add nbt compound of "{AttributeModifiers:[{AttributeName:""generic.max_health"",Amount:10,Operation:0,Slot:chest,UUID:[I;-1201124,10148,125632,-20296],Name:""generic.max_health""}]}" to nbt compound of {_i}
+set {_i} to 1 of diamond sword
+add nbt compound of "{""minecraft:attribute_modifiers"":{modifiers:[{type:""generic.attack_damage"",amount:20,slot:mainhand,name:""generic.attack_damage"",uuid:[I;-124325,2370,23656,-4740],operation:add_value}]}}" to nbt compound of {_i}
 give player 1 of {_i} 
 ```
 
@@ -36,13 +37,13 @@ Let's break it down.
 
 First we create a new item:
 ```vb
-set {_i} to iron chestplate
+set {_i} to 1 of diamond sword
 ```
 I hope for your sake you know what this means.
 
 Now we add the attribute modifiers to our NBT:
 ```vb
-add nbt compound of "{AttributeModifiers:[{AttributeName:""generic.max_health"",Amount:10,Operation:0,Slot:chest,UUID:[I;-1201124,10148,125632,-20296],Name:""generic.max_health""}]}" to nbt compound of {_i}
+add nbt compound of "{""minecraft:attribute_modifiers"":{modifiers:[{type:""generic.attack_damage"",amount:20,slot:mainhand,name:""generic.attack_damage"",uuid:[I;-124325,2370,23656,-4740],operation:add_value}]}}" to nbt compound of {_i}
 ```
 If the item already has some attribute modifiers, this I believe will override, and you will most likely want to see the advanced method below for adding.   
 This may seem daunting but it's actually easy, you can use a website like [**This one**](https://www.gamergeeks.nz/apps/minecraft/give-command-generator) to create your attribute modifiers. 
