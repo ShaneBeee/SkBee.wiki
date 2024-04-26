@@ -2,7 +2,10 @@
 > This page is currently a work in progress, most information here is incorrect
 
 So you're looking to use some custom heads in your script?   
-Cool, well looks look at how you do that.
+Cool, well let's look at how you do that. 
+
+The main goal here is to set the player profile nbt component tag of the player head item to some data.    
+You can read more about the profile component on [**McWiki**](https://minecraft.wiki/w/Data_component_format#profile)      
 
 1) First step is to find a head from a database, like [Minecraft-heads.com](https://Minecraft-heads.com)     
 2) Copy the nbt portion of the command it gives into a text editor of your choice, should look like this
