@@ -1,5 +1,5 @@
 > [!WARNING]
-> This wiki relates to Minecraft 1.20.5+
+> This wiki relates to Minecraft **1.20.5+**
 
 Attribute modifiers allow you to add instructions to an item, which will modify the attributes of an entity.   
 You can read more about attributes and modifiers on [**McWiki**](https://minecraft.wiki/w/Attribute)   
