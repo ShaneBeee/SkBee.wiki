@@ -24,7 +24,7 @@ set {_i} to a player head with nbt {_n}
 4b) Alternatively:
 ```vb
 set {_i} to a player head
-set {_n} to nbt compound of {_i}
+set {_n} to components nbt of {_i}
 add nbt compound of "{""minecraft:profile"":{id:[I;1012646827,1820739582,-1120930980,-1600539797],name:"""",properties:[{name:""textures"",value:""eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIzOGEyZWE0ZTk5OWM2OWQzZjQyMzdjOGY1MmRiNWFiZWNjMjI0Mzc0NWY5Yjg0M2ZiYjdmNjBjNmNlN2UyMCJ9fX0=""}]}}" to {_n}
 give player 1 of {_i}
 ```
