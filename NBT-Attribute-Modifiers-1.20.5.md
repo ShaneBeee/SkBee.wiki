@@ -24,7 +24,7 @@ Don't forget to double up those inner quotes, ex:
 ```
 (see examples)
 
-## Simple Method
+# Simple Method
 
 This is a super simple way of adding a modifier (or 2 or 3) to an item
 ```vb
@@ -54,7 +54,7 @@ give player 1 of {_i}
 ```
 While the player is wearing this chestplate, their max health will go up a bit, and when they remove it, their max health will go back to default.
 
-## Advanced Method ##
+# Advanced Method
 
 This is a simple function which will give us an iron chest plate, which will add 10 to the player's max health:
 ```vb
@@ -83,7 +83,7 @@ With me so far? Good!
 
 Let's get our attribute modifiers
 ```vb
-set {_a::*} to compound list tag "AttributeModifiers" of {_n}
+set {_a::*} to compound list tag "minecraft:attribute_modifiers;modifiers" of {_n}
 ```
 Here we're just creating a list of the attribute modifiers currently on the tool.    
 Since this is a new tool, it's actually just going to be an empty list, but in case you are adding to an already defined tool, let's just grab it.
@@ -91,14 +91,14 @@ Since this is a new tool, it's actually just going to be an empty list, but in c
 
 Now let's add a modifier:
 ```vb
-add nbt compound of "{AttributeName:""generic.max_health"",Amount:10,Operation:0,Slot:chest,UUID:[I;-1201124,10148,125632,-20296],Name:""generic.max_health""}" to {_a::*}
+add nbt compound of "{type:""generic.max_health"",amount:10,slot:chest,name:""generic.max_health"",uuid:[I;-124325,16844,232117,-33688],operation:add_value}" to {_a::*}
 ```
 This may seem daunting but it's actually easy, you can use a website like [**This one**](https://www.gamergeeks.nz/apps/minecraft/give-command-generator) to create your attribute modifiers.    
 Now all we are doing is adding this modifier to our list.
 
 Now we just want to set that list back to our NBT:
 ```vb
-set compound list tag "AttributeModifiers" of {_n} to {_a::*}
+set compound list tag "minecraft:attribute_modifiers;modifiers" of {_n} to {_a::*}
 ```
 This just set the attribute modifiers tag in our NBT to the list we created.
 
