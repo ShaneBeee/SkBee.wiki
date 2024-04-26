@@ -21,7 +21,7 @@ Don't forget to double up those inner quotes, ex:
 ```
 (see examples)
 
-# Simple Method
+# Simple Method:
 
 This is a super simple way of adding a modifier (or 2 or 3) to an item
 ```vb
