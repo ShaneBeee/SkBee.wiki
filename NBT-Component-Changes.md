@@ -33,23 +33,26 @@ Pattern: `full nbt of %item%`
 Due to changes in how components are done now, when using the `%item% with %nbt%` expression, a few other changes need to be made.    
 Custom Data will need to be put in the `"minecraft:custom_data"` component.      
 ### Previous behaviour:
+Previously, any custom data could be put anywhere in the NBT of an item.
 ```vb
 give player diamond sword with nbt from "{points:10}"
 ```
 ### New Behaviour:
+Minecraft now uses a component system, and all custom data must go into the `"Minecraft:custom_data"` component.
 ```vb
 give player diamond sword with nbt from "{""minecraft:custom_data"":{points:10}}"
 ``` 
 ### Secondary Option:
-(Using the `custom` part of the `item with [custom] %nbt%` expression, will put your custom data into the `"minecraft:custom_data"` component.     
+Using the `custom` part of the `item with [custom] %nbt%` expression, data will be into the `"minecraft:custom_data"` component.     
 ```vb
 give player diamond sword with custom nbt from "{points:10}"
 ```
 
-
 ## Serialization Information:
 We got lucky here. NBT-API (the api behind SkBee's NBT system) luckily has made use of Minecraft's DataFixerUpper (their system for updating things during MC updates).    
-What this means for you is, any items previously serialized via `full nbt of %item%` will now be properly updated when using the `nbt item from %nbt%` expression.
+What this means for you is, any items previously serialized via `full nbt of %item%` will now be properly updated when using the `nbt item from %nbt%` expression.    
+You can also use this as a cheat to convert old NBT to new NBT.     
+This can be handy if you find old NBT strings from websites.
 
 ## Custom Data Changes:
 Previously all custom data on an item could be stored in the "tag" portion of an item's NBT.     
