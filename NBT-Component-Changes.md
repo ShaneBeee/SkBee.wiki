@@ -33,9 +33,18 @@ Pattern: `full nbt of %item%`
 Due to changes in how components are done now, when using the `%item% with %nbt%` expression, a few other changes need to be made.    
 Custom Data will need to be put in the `"minecraft:custom_data"` component.      
 ### Previous behaviour:
-`give player diamond sword with nbt from "{points:10}"`
+```vb
+give player diamond sword with nbt from "{points:10}"
+```
 ### New Behaviour:
-`give player diamond sword with nbt from "{""minecraft:custom_data"":{points:10}}"`      
+```vb
+give player diamond sword with nbt from "{""minecraft:custom_data"":{points:10}}"
+``` 
+### Secondary Option:
+(Using the `custom` part of the `item with [custom] %nbt%` expression, will put your custom data into the `"minecraft:custom_data"` component.     
+```vb
+give player diamond sword with custom nbt from "{points:10}"
+```
 
 
 ## Serialization Information:
