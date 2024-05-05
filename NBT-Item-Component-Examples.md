@@ -36,6 +36,47 @@ set compound list tag "effects" of {_food} to {_e}
 set {YummyStick} to stick with nbt {_n}
 ```
 
+## Potion
+This example shows how you can make a potion item.    
+(Do note this can be done in vanilla Skript).     
+WIKI
+
+### One Line Method
+```applescript
+set {NightlyHastePotion} to potion with nbt from " {""minecraft:potion_contents"":{custom_color:7846721,custom_effects:[{amplifier:2b,duration:7200,id:""minecraft:night_vision"",show_icon:0b,show_particles:0b},{amplifier:2b,duration:12000,id:""minecraft:haste"",show_icon:0b,show_particles:0b}]}}"
+```
+
+### Compound Method
+```applescript
+# Create an empty compound
+set {_n} to empty nbt compound
+# Get the "minecraft:potion_contents" component
+set {_potion} to compound tag "minecraft:potion_contents" of {_n}
+# Set our potion properties
+set int tag "custom_color" of {_potion} to 7846721
+
+# Create an empty compound for our potion effects
+# We're using a list var so we can create multiple effects
+set {_effect::1} to empty nbt compound
+set string tag "id" of {_effect::1} to "minecraft:night_vision"
+set byte tag "amplifier" of {_effect::1} to 2
+set int tag "duration" of {_effect::1} to 7200
+set byte tag "show_particles" of {_effect::1} to 0
+set byte tag "show_icon" of {_effect::1} to 0
+
+set {_effect::2} to empty nbt compound
+set string tag "id" of {_effect::2} to "minecraft:haste"
+set byte tag "amplifier" of {_effect::2} to 2
+set int tag "duration" of {_effect::2} to 12000
+set byte tag "show_particles" of {_effect::2} to 0
+set byte tag "show_icon" of {_effect::2} to 0
+
+# Apply effects to the potion
+set compound list tag "custom_effects" of {_potion} to {_effect::*}
+
+set {NightlyHastePotion} to potion with nbt {_n} named "&bFancy&3Potion"
+```
+
 ## Tool
 This example shows how you can make a tool item.   
 See [**Tool Component**](https://minecraft.wiki/w/Data_component_format#tool) on McWiki for full details.    
