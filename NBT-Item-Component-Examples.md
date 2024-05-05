@@ -1,10 +1,10 @@
 This wiki explains how you can use Minecraft's Item Component system to create custom items.     
-## Table of Contents
+# Table of Contents
 - [**Food**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#food) Make a food item.
 - [**Potion**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#potion) Make a tool item.
 - [**Tool**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#tool) Make a tool item.
 
-## FOOD
+# FOOD
 This example shows how you can make a food item.     
 See [**Food Component**](https://minecraft.wiki/w/Data_component_format#food) on McWiki for full details.     
 ### One line method:    
@@ -37,7 +37,7 @@ set compound list tag "effects" of {_food} to {_e}
 set {YummyStick} to stick with nbt {_n}
 ```
 
-## Potion
+# Potion
 This example shows how you can make a potion item.    
 (Do note this can be done in vanilla Skript, just showing component stuff)     
 See [**Potion Contents Component**](https://minecraft.wiki/w/Data_component_format#potion_contents) on McWiki for full details.
@@ -79,7 +79,7 @@ set compound list tag "custom_effects" of {_potion} to {_effect::*}
 set {NightlyHastePotion} to potion with nbt {_n} named "&bFancy&3Potion"
 ```
 
-## Tool
+# Tool
 This example shows how you can make a tool item.   
 See [**Tool Component**](https://minecraft.wiki/w/Data_component_format#tool) on McWiki for full details.    
 
