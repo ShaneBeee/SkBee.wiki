@@ -39,7 +39,7 @@ set {YummyStick} to stick with nbt {_n}
 
 ## Potion
 This example shows how you can make a potion item.    
-(Do note this can be done in vanilla Skript).     
+(Do note this can be done in vanilla Skript, just showing component stuff)     
 See [**Potion Contents Component**](https://minecraft.wiki/w/Data_component_format#potion_contents) on McWiki for full details.
 
 ### One Line Method
@@ -75,6 +75,7 @@ set byte tag "show_icon" of {_effect::2} to 0
 # Apply effects to the potion
 set compound list tag "custom_effects" of {_potion} to {_effect::*}
 
+# Create an item with potion effects
 set {NightlyHastePotion} to potion with nbt {_n} named "&bFancy&3Potion"
 ```
 
