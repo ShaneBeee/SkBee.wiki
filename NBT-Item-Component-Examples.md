@@ -6,7 +6,9 @@ This wiki explains how you can use Minecraft's Item Component system to create c
 
 # FOOD
 This example shows how you can make a food item.     
-See [**Food Component**](https://minecraft.wiki/w/Data_component_format#food) on McWiki for full details.     
+> [!TIP]
+> See [**Food Component**](https://minecraft.wiki/w/Data_component_format#food) on McWiki for full details.     
+
 ### One line method:    
 ```vb
 set {-ifood} to stick with nbt from "{""minecraft:food"":{eat_seconds:1.5f,effects:[{effect:{amplifier:2b,duration:200,id:""minecraft:poison"",show_icon:0b,show_particles:0b}}],nutrition:3,saturation:3.0f}}"
@@ -39,8 +41,11 @@ set {YummyStick} to stick with nbt {_n}
 
 # Potion
 This example shows how you can make a potion item.    
-(Do note this can be done in vanilla Skript, just showing component stuff)     
-See [**Potion Contents Component**](https://minecraft.wiki/w/Data_component_format#potion_contents) on McWiki for full details.
+> [!NOTE]
+> This can be done in vanilla Skript, just showing component stuff    
+  
+> [!TIP] 
+> See [**Potion Contents Component**](https://minecraft.wiki/w/Data_component_format#potion_contents) on McWiki for full details.
 
 ### One Line Method
 ```applescript
@@ -81,7 +86,8 @@ set {NightlyHastePotion} to potion with nbt {_n} named "&bFancy&3Potion"
 
 # Tool
 This example shows how you can make a tool item.   
-See [**Tool Component**](https://minecraft.wiki/w/Data_component_format#tool) on McWiki for full details.    
+> [!TIP]
+> See [**Tool Component**](https://minecraft.wiki/w/Data_component_format#tool) on McWiki for full details.    
 
 ### One line method
 ```applescript
