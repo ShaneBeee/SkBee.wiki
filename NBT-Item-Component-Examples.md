@@ -1,9 +1,51 @@
 This wiki explains how you can use Minecraft's Item Component system to create custom items.     
 # Table of Contents
+- [**Attribute Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#attribute-modifier) Make an item with attribute modifiers.
 - [**Food**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#food) Make a food item.
 - [**Potion**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#potion) Make a potion item.
 - [**Tool**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#tool) Make a tool item.
 
+# ATTRIBUTE MODIFIER
+This example shows how you can make an item with attribute modifiers.     
+> [!TIP]
+> See [**Attribute Modifier Component**](https://minecraft.wiki/w/Data_component_format#attribute_modifiers) on McWiki for full details.     
+
+### One Line Method
+```vb
+set {PumpkinHelmet} to pumpkin with nbt from "{""minecraft:attribute_modifiers"":{modifiers:[{amount:10.0d,name:""blah blah blah"",operation:""add_value"",slot:""head"",type:""minecraft:generic.attack_damage"",uuid:[I;-410761057,1614499675,-1123824480,-1651913033]},{amount:5.0d,name:""blah blah blah"",operation:""add_value"",slot:""head"",type:""minecraft:generic.armor"",uuid:[I;-393082353,389891517,-1251997614,1051297152]}]}}"
+```
+
+### Compound Method
+```applescript
+# Create an empty compound
+set {_n} to empty nbt compound
+# Get the "Minecraft:attribute_modifiers" component
+set {_mod} to compound tag "minecraft:attribute_modifiers" of {_n}
+
+# Create an empty compound for our attribute modifiers
+# We're using a list var so we can create multiple modifiers
+set {_mod::1} to empty nbt compound
+set string tag "type" of {_mod::1} to "minecraft:generic.attack_damage"
+set string tag "slot" of {_mod::1} to "head"
+set uuid tag "uuid" of {_mod::1} to random uuid
+set string tag "name" of {_mod::1} to "blah blah blah"
+set double tag "amount" of {_mod::1} to 10
+set string tag "operation" of {_mod::1} to "add_value"
+
+set {_mod::2} to empty nbt compound
+set string tag "type" of {_mod::2} to "minecraft:generic.armor"
+set string tag "slot" of {_mod::2} to "head"
+set uuid tag "uuid" of {_mod::2} to random uuid
+set string tag "name" of {_mod::2} to "blah blah blah"
+set double tag "amount" of {_mod::2} to 5
+set string tag "operation" of {_mod::2} to "add_value"
+
+# Apply our modifiers to our nbt
+set compound list tag "modifiers" of {_mod} to {_mod::*}
+
+# Create an item with our modifiers
+set {PumpkinHelmet} to pumpkin with nbt {_n}
+```
 # FOOD
 This example shows how you can make a food item.     
 > [!TIP]
