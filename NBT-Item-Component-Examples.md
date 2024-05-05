@@ -1,6 +1,7 @@
 This wiki explains how you can use Minecraft's Item Component system to create custom items.     
 ## Table of Contents
 - [**Food**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#food) Make a food item.
+- [**Potion**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#potion) Make a tool item.
 - [**Tool**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#tool) Make a tool item.
 
 ## FOOD
@@ -39,7 +40,7 @@ set {YummyStick} to stick with nbt {_n}
 ## Potion
 This example shows how you can make a potion item.    
 (Do note this can be done in vanilla Skript).     
-WIKI
+See [**Potion Contents Component**](https://minecraft.wiki/w/Data_component_format#potion_contents) on McWiki for full details.
 
 ### One Line Method
 ```applescript
