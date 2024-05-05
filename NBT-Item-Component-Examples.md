@@ -15,8 +15,8 @@ set {-ifood} to stick with nbt from "{""minecraft:food"":{eat_seconds:1.5f,effec
 # Create an empty compound
 set {_n} to empty nbt compound
 # Get the "Minecraft:food" component
-# Set all the food properties
 set {_food} to compound tag "minecraft:food" of {_n}
+# Set all the food properties
 set float tag "saturation" of {_food} to 3
 set int tag "nutrition" of {_food} to 3
 set float tag "eat_seconds" of {_food} to 1.5
