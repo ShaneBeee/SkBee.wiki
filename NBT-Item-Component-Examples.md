@@ -37,7 +37,7 @@ set {YummyStick} to stick with nbt {_n}
 ```
 
 ## Tool
-Create a tool item.    
+This example shows how you can make a tool item.   
 See [**Tool Component**](https://minecraft.wiki/w/Data_component_format#tool) on McWiki for full details.    
 
 ### One line method
