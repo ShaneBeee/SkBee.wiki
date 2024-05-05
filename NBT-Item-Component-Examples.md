@@ -1,4 +1,8 @@
-# FOOD
+This wiki explains how you can use Minecraft's Item Component system to create custom items.     
+## Table of Contents
+- [**Food**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#food) Make a food item.
+
+## FOOD
 This example shows how you can make a food item.     
 See the [**Food Component**](https://minecraft.wiki/w/Data_component_format#food) on McWiki for full details.     
 ```vb
