@@ -30,6 +30,10 @@ The neat part about nbt is that you can put compounds within compounds, literall
 
 Now that you know how to recognize and read nbt, I think we should get into the types of data NBT can use and show some examples of each. Most values are suffixed with a letter that tells you the datatype, such as `1b`.
 
+### **Boolean**
+A boolean tag allows you to get/set a true/false value.     
+Within the NBT itself, it is stored as a 0/1 byte tag (see below).
+
 ### **Byte**
 
 Likely the most common datatype seen by players, it can only be a whole number and can range from `-128` to `127`, the game mainly uses this type for boolean states (`true`/`false`).
