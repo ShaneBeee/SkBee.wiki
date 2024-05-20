@@ -96,16 +96,16 @@ send all bound ids at target block
 ```
 
 # Entering and Leaving
+> [!WARNING]
+> Due to breaking changes in Bukkit API, enter/exit events will not be called when a player mounts/dismounts an entity if running SkBee 3.5.0+ on MC 1.20.4 and below.
 
 If you would like to know exactly when a player enters or exits a bound, luckily SkBee offers events just for that. Keep in mind that these events fire before the player is considered inside/outside of the bound in question:
 
-```vb
+```applescript
 # When they enter (optionally can include an ID to filter for)
-
 [on] (bound enter|enter bound) [with id %string%]
 
 # When they exit (optionally can include an ID to filter for)
-
 [on] (bound exit|exit bound) [with id %string%]
 ```
 
