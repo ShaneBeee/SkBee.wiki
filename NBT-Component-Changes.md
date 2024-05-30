@@ -38,12 +38,12 @@ Previously, any custom data could be put anywhere in the NBT of an item.
 give player diamond sword with nbt from "{points:10}"
 ```
 ### New Behaviour:
-Minecraft now uses a component system, and all custom data must go into the `"Minecraft:custom_data"` component.
+Minecraft now uses a component system, and all custom data must go into the `"minecraft:custom_data"` component.
 ```vb
 give player diamond sword with nbt from "{""minecraft:custom_data"":{points:10}}"
 ``` 
 ### Secondary Option:
-Using the `custom` part of the `item with [custom] %nbt%` expression, data will be into the `"minecraft:custom_data"` component.     
+Using the `custom` part of the `item with [custom] %nbt%` expression, data will be put into the `"minecraft:custom_data"` component.     
 ```vb
 give player diamond sword with custom nbt from "{points:10}"
 ```
