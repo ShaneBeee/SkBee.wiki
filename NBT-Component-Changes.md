@@ -1,7 +1,7 @@
 > [!NOTE]
 > This wiki is specifically for Minecraft 1.20.5+
 
-Minecraft 1.20.5 changed the structure of NBT for items, they introduced a component system which refactored the layout of where Item's store different datas.     
+Minecraft 1.20.5 changed the structure of NBT for items, they introduced a component system which refactored the layout of where items store different datas.     
 You can read more about the Data Component Format on [**McWiki**](https://minecraft.wiki/w/Data_component_format)     
 
 ## NBT Compound Changes:
