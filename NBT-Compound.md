@@ -52,13 +52,13 @@ Minecraft 1.20.4 and below:
 ```
 Minecraft 1.20.5 and above:
 ```
-{components:{"minecraft:enchantments":{levels:{"minecraft:sharpness":5}}},count:1,id:"minecraft:diamond_sword"}
+{id: "minecraft:diamond_sword", count: 1, components: {"minecraft:enchantments": {levels: {"minecraft:sharpness": 5}}}}
 ```
 
 ### NBT Compound
 The second option will return everything that is within the "tag" compound of an ItemStack.   
 **NOTE**: When getting NBT for an ItemStack this way, any changes you make to this compound will directly apply to the ItemStack.    
-**NOTE**: For Minecraft 1.20.5+ this will return everything with the "minecraft:custom_data" component of the "components" compound.
+**NOTE**: For Minecraft 1.20.5+ this will return everything within the "minecraft:custom_data" component of the "components" compound.
 
 Here is an example of getting the item NBT of an item looks like.   
 ```vb
@@ -75,7 +75,7 @@ Minecraft 1.20.5 and above:
 ```
 
 ### NBT Components Compound
-(This is for Minecraft 1.20.5+)
+(This is for Minecraft 1.20.5+)      
 This option will return everything that is within the "components" compound of an ItemStack.   
 **NOTE**: When getting NBT for an ItemStack this way, any changes you make to this compound will directly apply to the ItemStack.    
 
@@ -90,7 +90,11 @@ This is what the compound would visually look like:
 
 ### Custom Item NBT
 Anytime you want to add custom NBT to an item, it will need to be within the "tag" tag.    
-If you are using `nbt compound` just plop your custom NBT anywhere. But if you are using the `full nbt compound` expression, make sure to store all custom data within the "tag" tag.
+If you are using `nbt compound` just plop your custom NBT anywhere, but if you are using the `full nbt compound` expression, make sure to store all custom data within the "tag" tag.     
+For Minecraft 1.20.5+ you have a few options:
+- If using `full nbt of %item%` you will need to store custom data in the "minecraft:custom_data" tag of the "components" tag.
+- If using `nbt of %item%` you can put your data anywhere as this will already be in the "minecraft:custom_data" component.
+- If using `components nbt of %item%` you will need to store custom data in the "minecraft:custom_data" tag.
 
 ## Entities
 You can easily get the NBT compound from an entity
