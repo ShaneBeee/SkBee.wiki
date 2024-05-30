@@ -7,11 +7,9 @@ Here are the syntaxes:
 Syntax:
 ```vb
 %nbttype% %string% of %nbtcompound%"
-%string% %nbttype% of %nbtcompound%"
 ```
 You can find all available nbt type's on [**SkriptHub Docs**](https://skripthub.net/docs/?id=10835)   
-You can also read more about NBT data types on [**McWiki**](https://minecraft.wiki/w/NBT_format#Data_types)
-   
+You can also read more about NBT data types on [**McWiki**](https://minecraft.wiki/w/NBT_format#Data_types)    
 
 For the sake of this tutorial, we're going to use a made up NBT compound:
 ```
@@ -22,7 +20,7 @@ So let's say you wanna get the name from the compound:
 set {_name} to string tag "name" of {_nbt}
 ```
 This will return the string "ShaneBee".    
-This getter will return the correct type, if its a list, use a list variable.
+This getter will return the correct type, if it's a list, use a list variable.
 ```vb
 set {_pos::*} to int list tag "pos" of {_nbt}
 ```
