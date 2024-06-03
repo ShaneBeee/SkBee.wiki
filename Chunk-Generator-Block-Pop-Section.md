@@ -10,7 +10,7 @@ chunk[ ]data biome at %vector%
 ```
 This expression is used to determine which biome is located at a specific position.       
 You can use this to determine which blocks/structures to place based on biomes.   
-NOTE: The vector represents a position in a chunk (0-15) not in a world.    
+NOTE: The vector represents a world position, not the position in a chunk.       
 
 ### ChunkData Block:
 ```vb
@@ -26,8 +26,9 @@ In this simple example, we're randomly placing a structure in the chunk.
 block pop:
 	chance of 25%:
 		# We start off by getting the x/z of a random block in the chunk
-		set {_x} to (random integer between 0 and 15)
-		set {_z} to (random integer between 0 and 15)
+		# We will need to get the world position of this block
+		set {_x} to (chunk data chunk x * 16) + (random integer between 0 and 15)
+		set {_z} to (chunk data chunk z * 16) + (random integer between 0 and 15)
 
 		# This expression is a custom expression used to get our block noise (previously used in our chunk generator)
 		# This will help us determine the highest block location at this position
@@ -35,15 +36,11 @@ block pop:
 
 		# We can now use this data to get the biome of the block where we want to place a structure
 		set {_biome} to chunk data biome at vector({_x}, {_y}, {_z})
-
-		# Now we need to get the world position of this block
-		set {_x} to (chunk data chunk x * 16) + {_x}
-		set {_z} to (chunk data chunk z * 16) + {_z}
 		
 		# We can now place a structure at this location
 		# We can change the structure based on which biome we have here
-		if {_biome} = plains:
+		if {_biome} != desert:
 			place chunkdata structure {-structure::stone_blob} at vector({_x}, {_y}, {_z})
-		else if {_biome} = desert:
+		else:
 			place chunkdata structure {-structure::palm_tree} at vector({_x}, {_y}, {_z})
 ```
