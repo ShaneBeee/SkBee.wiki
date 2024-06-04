@@ -2,6 +2,9 @@ In this section, we can decorate our chunk.
 This section is called once per chunk.         
 This step is the last step in chunk generation. When this is called, blocks/biomes have been determined.
 
+> [!WARNING]
+> A lot of the stuff here is actually for a future update of SkBee.
+
 # AVAILABLE SYNTAXES:
 Let's talk about some of the available expressions/effects we have that work in this section.
 ### Highest Block Y:
