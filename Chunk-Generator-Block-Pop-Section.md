@@ -5,7 +5,7 @@ This step is the last step in chunk generation. When this is called, blocks/biom
 > [!WARNING]
 > A lot of the stuff here is actually for a future update of SkBee.
 
-# AVAILABLE SYNTAXES:
+# <ins>AVAILABLE SYNTAXES</ins>:
 Let's talk about some of the available expressions/effects we have that work in this section.
 ### Highest Block Y Expression:
 ```vb
@@ -48,7 +48,7 @@ NOTE: The vector represents a chunk position, not a world position.
 > [!CAUTION]
 > Do **NOT** use Skript's grow tree effect in this section. It will crash your server.
 
-# EXAMPLE:
+# <ins>EXAMPLE</ins>:
 In this simple example, we're randomly placing a structure in the chunk.   
 (The structure is loaded earlier in an on load event)     
 ```applescript
