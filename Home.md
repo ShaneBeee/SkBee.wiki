@@ -59,7 +59,10 @@ Create your own chunk generator
 [**Biome Gen**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Biome-Gen-Section)  
 [**Chunk Gen**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Chunk-Gen-Section)      
 [**Height Gen**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Heigh-Gen-Section)     
-[**Block Pop**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Block-Pop-Section)     
+[**Block Pop**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Block-Pop-Section)    
+
+## Examples:
+See my [**Skript Snippets**](https://github.com/ShaneBeee/SkriptSnippets/tree/master/snippets/chunkgenerator) repo for examples. 
 
 # ==Virtual Furnace==
 [**Virtual Furnace Intro**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace)
