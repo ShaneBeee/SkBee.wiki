@@ -59,7 +59,7 @@ block pop:
 		set {_z} to (random integer between 0 and 15)
 
 		# We will grab the highest Y so we can determine where to place our structure
-		set {_y} to chunkdata highest y at vector({_x}, 0, {_z})
+		set {_y} to chunkdata highest y at vector({_x}, 0, {_z}) + 1
 
 		# We can now use this data to get the biome of the block where we want to place a structure
 		set {_biome} to chunk data biome at vector({_x}, {_y}, {_z})
