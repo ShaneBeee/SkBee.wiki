@@ -28,7 +28,8 @@ NOTE: The vector represents a chunk position, not a world position.
 chunk[ ]data block[data] at %vector% 
 ```
 Represents BlockData of blocks in a ChunkData.      
-This can be used to get/set BlockData when decorating your chunk (ex: trees, bushes).  
+This can be used to get/set BlockData when decorating your chunk (ex: trees, bushes).     
+NOTE: The vector represents a chunk position, not a world position.       
 
 ### ChunkData Structure Place:
 ```vb
