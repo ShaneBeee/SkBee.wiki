@@ -7,7 +7,7 @@ This step is the last step in chunk generation. When this is called, blocks/biom
 
 # AVAILABLE SYNTAXES:
 Let's talk about some of the available expressions/effects we have that work in this section.
-### Highest Block Y:
+### Highest Block Y Expression:
 ```vb
 chunk[ ]data highest [block] y at %vector%
 ```
@@ -15,7 +15,7 @@ This expression allows us to grab the highest block Y at a specific coords.
 We can use this to determine where to place a structure or grow a tree.    
 NOTE: The vector represents a chunk position, not a world position.    
 
-### ChunkData Biome:
+### ChunkData Biome Expression:
 ```vb
 chunk[ ]data biome at %vector%
 ```
@@ -23,7 +23,7 @@ This expression is used to determine which biome is located at a specific positi
 You can use this to determine which blocks/structures to place based on biomes.   
 NOTE: The vector represents a chunk position, not a world position.       
 
-### ChunkData Block:
+### ChunkData BlockData Expression:
 ```vb
 chunk[ ]data block[data] at %vector% 
 ```
@@ -31,7 +31,7 @@ Represents BlockData of blocks in a ChunkData.
 This can be used to get/set BlockData when decorating your chunk (ex: trees, bushes).     
 NOTE: The vector represents a chunk position, not a world position.       
 
-### ChunkData Structure Place:
+### ChunkData Structure Place Effect:
 ```vb
 place chunk[ ]data structure %structure% at %vector%
 ```
@@ -39,12 +39,14 @@ This effect allows us to place structures in our chunk.
 This differs from the standard effect for placing structures as it doesn't take in a location.    
 NOTE: The vector represents a chunk position, not a world position. 
 
-### Populate Tree
+### Populate Tree Effect:
 ```vb
 populate %bukkittreetype% at %vectors%
 ```
 This effect allows us to populate trees in our chunk.     
-NOTE: The vector represents a chunk position, not a world position. 
+NOTE: The vector represents a chunk position, not a world position.     
+> [!CAUTION]
+> Do **NOT** use Skript's grow tree effect in this section. It will crash your server.
 
 # EXAMPLE:
 In this simple example, we're randomly placing a structure in the chunk.   
