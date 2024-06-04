@@ -53,7 +53,13 @@ Create your own custom worlds.
 
 # ==Chunk Generator==
 Create your own chunk generator      
-[**Chunk Generator**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator)      
+[**Chunk Generator**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator)    
+
+## Sections:
+[**Biome Gen**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Biome-Gen-Section)  
+[**Chunk Gen**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Chunk-Gen-Section)      
+[**Height Gen**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Heigh-Gen-Section)     
+[**Block Pop**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Block-Pop-Section)     
 
 # ==Virtual Furnace==
 [**Virtual Furnace Intro**](https://github.com/ShaneBeee/SkBee/wiki/Virtual-Furnace)
