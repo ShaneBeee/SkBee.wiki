@@ -10,7 +10,7 @@ chunk[ ]data highest [block] y at %vector%
 ```
 This expression allows us to grab the highest block Y at a specific coords.    
 We can use this to determine where to place a structure or grow a tree.    
-NOTE: The vector represents a chunk position, not a world position.    
+NOTE: The vector represents a chunk position (0 to 15), not a world position.    
 
 ### ChunkData Biome Expression:
 ```vb
@@ -18,7 +18,7 @@ chunk[ ]data biome at %vector%
 ```
 This expression is used to determine which biome is located at a specific position.       
 You can use this to determine which blocks/structures to place based on biomes.   
-NOTE: The vector represents a chunk position, not a world position.       
+NOTE: The vector represents a chunk position (0 to 15), not a world position.       
 
 ### ChunkData BlockData Expression:
 ```vb
@@ -26,7 +26,7 @@ chunk[ ]data block[data] at %vector%
 ```
 Represents BlockData of blocks in a ChunkData.      
 This can be used to get/set BlockData when decorating your chunk (ex: trees, bushes).     
-NOTE: The vector represents a chunk position, not a world position.      
+NOTE: The vector represents a chunk position (0 to 15), not a world position.      
 You CAN reach into neighbouring chunks by going below 0/above 15 in the vector.       
 I'm unsure how far you can reach, so use this liberally.      
 
@@ -36,14 +36,14 @@ place chunk[ ]data structure %structure% at %vector%
 ```
 This effect allows us to place structures in our chunk.    
 This differs from the standard effect for placing structures as it doesn't take in a location.    
-NOTE: The vector represents a chunk position, not a world position. 
+NOTE: The vector represents a chunk position (0 to 15), not a world position. 
 
 ### Populate Tree Effect:
 ```vb
 populate %bukkittreetype% at %vectors%
 ```
 This effect allows us to populate trees in our chunk.     
-NOTE: The vector represents a chunk position, not a world position.     
+NOTE: The vector represents a chunk position (0 to 15), not a world position.     
 > [!CAUTION]
 > Do **NOT** use Skript's grow tree effect in this section. It will crash your server.
 
