@@ -26,7 +26,9 @@ chunk[ ]data block[data] at %vector%
 ```
 Represents BlockData of blocks in a ChunkData.      
 This can be used to get/set BlockData when decorating your chunk (ex: trees, bushes).     
-NOTE: The vector represents a chunk position, not a world position.       
+NOTE: The vector represents a chunk position, not a world position.      
+You CAN reach into neighbouring chunks by going below 0/above 15 in the vector.       
+I'm unsure how far you can reach, so use this liberally.      
 
 ### ChunkData Structure Place Effect:
 ```vb
