@@ -10,7 +10,7 @@ on load:
 on some event:
 	give player {CoolSword}
 ```
-Simply put, we're creating a named item. 
+Simply put, we're creating a named item and giving it to the player.
 
 # COMPARISONS
 Now comes the issue with comparing.    
@@ -58,7 +58,7 @@ We're going to go over 2 common methods of creating an ID system:
 1) Custom Model Data (Vanilla Skript, doesn't need addons, super simple)
 2) NBT (Requires SkBee, a little more complex but not really)
 
-## CUSOTM MODEL DATA METHOD
+## CUSTOM MODEL DATA METHOD
 Custom model data is a system in Minecraft which allows you to apply custom models in a resource pack to an item.    
 If there are no custom models in a pack, this number is ignored... which allows for a great/simple method for creating an ID system.
 ### Creating the Item
@@ -69,7 +69,7 @@ on load:
 Yep, it's as simple as that. We just had to add the custom model data expression to our previous item.    
 
 ### Comparing
-```vb
+```applescript
 on some event:
 	if custom model data of player's tool = 500:
 		# do stuff
