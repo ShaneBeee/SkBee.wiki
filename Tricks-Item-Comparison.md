@@ -80,4 +80,26 @@ Since a player can't change the custom model data, we can now easily verify they
 
 ## NBT METHOD
 Storing an ID in the NBT of an item is a great way to identify your custom items.     
-There are several ways we can create a custom item with a custom NBT tag, let's look at a few ways.
+There are several ways we can create a custom item with a custom NBT tag, let's look at a few ways.   
+### Creating the Item 
+```AppleScript
+on load:
+	# Minecraft 1.20.4 and below
+	set {CoolSword} to diamond sword named "Cool Sword" with nbt from "{customitem:""cool_sword""}"
+	# Minecraft 1.20.5 and above
+	set {CoolSword} to diamond sword named "Cool Sword" with custom nbt from "{customitem:""cool_sword""}"
+	# or (for all MC versions)
+	set {CoolSword} to diamond sword named "Cool Sword"
+	set string tag "customitem" of nbt of {CoolSword} to "cool_sword"
+```
+Fairly simple right?     
+Now our item has a custom NBT tag identifying its uniqueness.
+
+### Comparing
+```applescript
+on some event:
+	if tag "customitem" of nbt of player's tool = "cool_sword"
+		# do stuff
+```
+Pretty simple yeah?    
+We can easily verify that the item is in fact our cool sword.
