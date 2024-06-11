@@ -98,7 +98,7 @@ Now our item has a custom NBT tag identifying its uniqueness.
 ### Comparing
 ```applescript
 on some event:
-	if tag "customitem" of nbt of player's tool = "cool_sword"
+	if string tag "customitem" of nbt of player's tool = "cool_sword"
 		# do stuff
 ```
 Pretty simple yeah?    
