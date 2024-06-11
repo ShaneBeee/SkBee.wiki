@@ -114,5 +114,5 @@ You can find all the docs on SkriptHub
 [**Scoreboard Benchmarks**](https://github.com/ShaneBeee/SkBee/wiki/Benchmark-Scoreboard)
 
 # ==Tricks & Quirks with Skript
-These wikis are not necessarily relating to SkBee but provide some insight to common issues Skripters may find.
+These wikis are not necessarily relating to SkBee but provide some insight to common issues Skripters may find.      
 [**Item Comparison**](https://github.com/ShaneBeee/SkBee/wiki/Tricks-Item-Comparison)
