@@ -11,12 +11,12 @@ This example shows how you can make an item with attribute modifiers.
 > [!TIP]
 > See [**Attribute Modifier Component**](https://minecraft.wiki/w/Data_component_format#attribute_modifiers) on McWiki for full details.     
 
-### One Line Method
+### One Line Method:
 ```vb
 set {PumpkinHelmet} to pumpkin with nbt from "{""minecraft:attribute_modifiers"":{modifiers:[{amount:10.0d,name:""blah blah blah"",operation:""add_value"",slot:""head"",type:""minecraft:generic.attack_damage"",uuid:[I;-410761057,1614499675,-1123824480,-1651913033]},{amount:5.0d,name:""blah blah blah"",operation:""add_value"",slot:""head"",type:""minecraft:generic.armor"",uuid:[I;-393082353,389891517,-1251997614,1051297152]}]}}"
 ```
 
-### Compound Method
+### Compound Method:
 ```applescript
 # Create an empty compound
 set {_n} to empty nbt compound
@@ -91,7 +91,7 @@ This example shows how you can make an item which has max damage and take damage
 set {-BreakySticky} to 1 of stick with nbt from "{""minecraft:damage"":0,""minecraft:max_damage"":100,""minecraft:max_stack_size"":1,""minecraft:tool"":{rules:[]}}"
 ```
 
-### Compound method
+### Compound method:
 ```applescript
 # Create an empty compound
 set {_n} to empty nbt compound
@@ -119,12 +119,12 @@ This example shows how you can make a potion item.
 > [!TIP] 
 > See [**Potion Contents Component**](https://minecraft.wiki/w/Data_component_format#potion_contents) on McWiki for full details.
 
-### One Line Method
+### One Line Method:
 ```applescript
 set {NightlyHastePotion} to potion with nbt from " {""minecraft:potion_contents"":{custom_color:7846721,custom_effects:[{amplifier:2b,duration:7200,id:""minecraft:night_vision"",show_icon:0b,show_particles:0b},{amplifier:2b,duration:12000,id:""minecraft:haste"",show_icon:0b,show_particles:0b}]}}"
 ```
 
-### Compound Method
+### Compound Method:
 ```applescript
 # Create an empty compound
 set {_n} to empty nbt compound
@@ -161,12 +161,12 @@ This example shows how you can make a tool item.
 > [!TIP]
 > See [**Tool Component**](https://minecraft.wiki/w/Data_component_format#tool) on McWiki for full details.    
 
-### One line method
+### One line method:
 ```applescript
 set {MyCoolTool} to stick with nbt from "{""minecraft:damage"":0,""minecraft:max_damage"":234,""minecraft:max_stack_size"":1,""minecraft:tool"":{damage_per_block:2,default_mining_speed:3.5f,rules:[{blocks:[""minecraft:grass_block"",""minecraft:dirt_path"",""minecraft:dirt""],correct_for_drops:1b,speed:10.0f},{blocks:[""minecraft:stone"",""minecraft:cobblestone"",""minecraft:granite""],correct_for_drops:1b,speed:0.1f}]}}"
 ```
 
-### Compound method
+### Compound method:
 ```applescript
 # Create an empty compound
 set {_n} to empty nbt compound
