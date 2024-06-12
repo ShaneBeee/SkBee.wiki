@@ -82,9 +82,9 @@ set compound list tag "effects" of {_food} to {_e}
 set {YummyStick} to stick with nbt {_n}
 ```
 # MAX DAMAGE
-This example shows how you can make an item which has max damage and take damage
+This example shows how you can make an item which can take damage.
 > [!TIP] 
-> See [**Max Stack Size Component**](https://minecraft.wiki/w/Data_component_format#max_damage) on McWiki for full details.
+> See [**Max Damage Component**](https://minecraft.wiki/w/Data_component_format#max_damage) on McWiki for full details.
 
 ## One Line Method:
 ```applescript
