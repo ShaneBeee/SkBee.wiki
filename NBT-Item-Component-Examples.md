@@ -2,7 +2,7 @@ This wiki explains how you can use Minecraft's Item Component system to create c
 # Table of Contents
 - [**Attribute Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#attribute-modifier) Make an item with attribute modifiers.
 - [**Food**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#food) Make a food item.
-- [**Max Damage**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#max_damage) Make an item which can take damage.
+- [**Max Damage**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#max-damage) Make an item which can take damage.
 - [**Potion**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#potion) Make a potion item.
 - [**Tool**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#tool) Make a tool item.
 
