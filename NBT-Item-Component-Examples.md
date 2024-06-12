@@ -57,7 +57,7 @@ This example shows how you can make a food item.
 set {-ifood} to stick with nbt from "{""minecraft:food"":{eat_seconds:1.5f,effects:[{effect:{amplifier:2b,duration:200,id:""minecraft:poison"",show_icon:0b,show_particles:0b}}],nutrition:3,saturation:3.0f}}"
 ```
 
-### Compound method
+### Compound method:
 ```AppleScript
 # Create an empty compound
 set {_n} to empty nbt compound
@@ -86,7 +86,13 @@ This example shows how you can make an item which has max damage and take damage
 > [!TIP] 
 > See [**Max Stack Size Component**](https://minecraft.wiki/w/Data_component_format#max_damage) on McWiki for full details.
 
-```AppleScript
+## One Line Method:
+```applescript
+set {-BreakySticky} to 1 of stick with nbt from "{""minecraft:damage"":0,""minecraft:max_damage"":100,""minecraft:max_stack_size"":1,""minecraft:tool"":{rules:[]}}"
+```
+
+### Compound method
+```applescript
 # Create an empty compound
 set {_n} to empty nbt compound
 # We will set our max damage value of our item
