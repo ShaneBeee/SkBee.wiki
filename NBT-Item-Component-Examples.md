@@ -2,6 +2,7 @@ This wiki explains how you can use Minecraft's Item Component system to create c
 # Table of Contents
 - [**Attribute Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#attribute-modifier) Make an item with attribute modifiers.
 - [**Food**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#food) Make a food item.
+- [**Max Damagee**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#max_damage) Make an item which can take damage.
 - [**Potion**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#potion) Make a potion item.
 - [**Tool**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Item-Component-Examples#tool) Make a tool item.
 
@@ -80,8 +81,31 @@ set compound list tag "effects" of {_food} to {_e}
 # Create an item with food properties
 set {YummyStick} to stick with nbt {_n}
 ```
+# MAX DAMAGE
+This example shows how you can make an item which has max damage and take damage
+> [!TIP] 
+> See [**Max Stack Size Component**](https://minecraft.wiki/w/Data_component_format#max_damage) on McWiki for full details.
 
-# Potion
+```AppleScript
+# Create an empty compound
+set {_n} to empty nbt compound
+# We will set our max damage value of our item
+set int tag "minecraft:max_damage" of {_n} to 100
+# We have to make sure the item can't be stacked
+set int tag "minecraft:max_stack_size" of {_n} to 1
+# We need to set the starter damage
+set int tag "minecraft:damage" of {_n} to 0
+
+# If the item isn't already a tool, we need to make it a tool
+# This allows the item to actually take damage when breaking blocks
+# You can omit this is you want to damage the item via Skript code later
+set compound tag "minecraft:tool" of {_n} to nbt from "{rules:[]}"
+
+# Apply that NBT to an item
+set {BreakySticky} to 1 of stick with nbt {_n}
+```
+
+# POTION
 This example shows how you can make a potion item.    
 > [!NOTE]
 > This can be done in vanilla Skript, just showing component stuff    
