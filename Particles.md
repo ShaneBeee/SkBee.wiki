@@ -98,6 +98,10 @@ draw 0 of note at player with offset vector(0.5, 0, 0) with extra 1
 
 ## Potion Swirl
 
+> [!IMPORTANT]
+> As of Minecraft 1.20.5, this particle is now called `entity_effect` and also takes in a color for its data.    
+> Example: `draw 1 of entity effect using rgb(51,255,187) above target block`
+
 The potion swirl (the particles that float around you when you have a potion applied) (called `ambient_entity_effect`) can also have its color changed and once again, it follows a similar procedure, but instead of having a function for the color like `dust` does, the XYZ of the vector are used as the RGB values (the values are from `0` to `1` instead of `0` to `255`). The `extra` also needs to be at `1` for the color to show:
 
 ```vb
