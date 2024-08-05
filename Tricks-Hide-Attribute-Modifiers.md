@@ -17,13 +17,14 @@ Another solution is adding a useless modifier then hiding it.
 ```applescript
 set {_i} to diamond boots
 
+# Apply a useless modifier to the item (since its amount is 0, it wont do anything)
 apply attribute modifier to {_i}:
 	id: "my_mod:scale"
 	attribute: scale
 	amount: 0.0
 	slot: feet_slot_group
 	operation: add_number
-# After applying the modifier, we can now hide in tooltip
+# Now hide in tooltip
 add hide attributes to item flags of {_i}
 give player {_i}
 ```
