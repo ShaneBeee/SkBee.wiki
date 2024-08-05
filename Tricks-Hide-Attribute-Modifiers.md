@@ -1,5 +1,5 @@
 As of Minecraft 1.20.5, hiding attributes with item flags no longer works for vanilla attribute modifiers.     
-This is caused by Mojang not properly writing the attribute modifier component.    
+This is caused by Mojang managing attribute modifiers 2 different ways (default modifiers are not part of the item/nbt itself) 
 
 Here are a few workarounds:
 
