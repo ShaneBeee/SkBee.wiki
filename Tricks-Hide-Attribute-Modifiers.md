@@ -6,7 +6,7 @@ Here are a few workarounds:
 # Remove Vanilla Attribute Modifiers
 A simple solution is just removing the vanilla attribute modifiers from the item.    
 > [!NOTE]
-> Keep in mind this will remove all vanilla modifiers. If you want to keep vanilla mods, see [**blah**]()
+> Keep in mind this will remove all vanilla modifiers. If you want to keep vanilla mods, see [**Copy Vanilla Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/Tricks-Hide-Attribute-Modifiers#copy-vanilla-modifiers-and-hide)
 ```applescript
 set {_i} to diamond sword with nbt from "{""minecraft:attribute_modifiers"":[]}"
 ```
