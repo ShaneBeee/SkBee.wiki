@@ -5,8 +5,8 @@ Here are a few workarounds:
 
 # Remove Vanilla Attribute Modifiers
 A simple solution is just removing the vanilla attribute modifiers from the item.    
-> [!NOTE]
-> Keep in mind this will remove all vanilla modifiers. If you want to keep vanilla mods, see [**Copy Vanilla Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/Tricks-Hide-Attribute-Modifiers#copy-vanilla-modifiers-and-hide)
+> [!IMPORTANT]
+> Keep in mind this will remove all vanilla modifiers. If you want to keep vanilla modifiers, see [**Copy/Hide Vanilla Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/Tricks-Hide-Attribute-Modifiers#copy-vanilla-modifiers-and-hide)
 ```applescript
 set {_i} to diamond sword with nbt from "{""minecraft:attribute_modifiers"":[]}"
 ```
@@ -28,7 +28,7 @@ add hide attributes to item flags of {_i}
 give player {_i}
 ```
 
-# Copy Vanilla Modifiers and Hide
+# Copy/Hide Vanilla Modifiers
 This method will copy the vanilla attribute modifiers into the item and then hide them
 ```applescript
 set {_i} to diamond boots
