@@ -6,13 +6,13 @@ Here are a few workarounds:
 # Remove Vanilla Attribute Modifiers
 A simple solution is just removing the vanilla attribute modifiers from the item.    
 > [!IMPORTANT]
-> Keep in mind this will remove all vanilla modifiers. If you want to keep vanilla modifiers, see [**Copy/Hide Vanilla Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/Tricks-Hide-Attribute-Modifiers#copy-vanilla-modifiers-and-hide)
+> Keep in mind this will remove all vanilla modifiers. If you want to keep vanilla modifiers, see [**Copy/Hide Vanilla Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/Tricks-Hide-Attribute-Modifiers#copyhide-vanilla-modifiers)
 ```applescript
 set {_i} to diamond sword with nbt from "{""minecraft:attribute_modifiers"":[]}"
 ```
 This appears to not work for armor items (Due to how attribute modifiers are handled internally), see next method.
 
-# Apply Empty Modifier and Hide It
+# Apply/Hide Empty Modifier
 Another solution is adding a useless modifier then hiding it.
 ```applescript
 set {_i} to diamond boots
