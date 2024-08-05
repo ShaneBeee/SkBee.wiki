@@ -115,4 +115,5 @@ You can find all the docs on SkriptHub
 
 # ==Tricks & Quirks with Skript
 These wikis are not necessarily relating to SkBee but provide some insight to common issues Skripters may find.      
-[**Item Comparison**](https://github.com/ShaneBeee/SkBee/wiki/Tricks-Item-Comparison)
+[**Item Comparison**](https://github.com/ShaneBeee/SkBee/wiki/Tricks-Item-Comparison)       
+[**Hiding Attribute Modifiers**](https://github.com/ShaneBeee/SkBee/wiki/Tricks-Hide-Attribute-Modifiers)
