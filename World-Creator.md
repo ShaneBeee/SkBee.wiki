@@ -99,9 +99,9 @@ delete world file for "my-world"
 I have been asked this a couple of times on how to make a "VOID WORLD", so after some research and a lot of trial and error, I present to you, code to make a void world:
 ```vb
 set {_w} to world creator named "world_void"
-set world type of {_w} to flat
-set generator settings of {_w} to "{""biome"": ""minecraft:plains"",""layers"": []}}"
-set should generate structures of {_w} to false
+set world type option of {_w} to flat
+set generator settings option of {_w} to "{""biome"": ""minecraft:plains"",""layers"": []}}"
+set should generate structures option of {_w} to false
 load world from {_w}
 ```
 Enjoy!!!
