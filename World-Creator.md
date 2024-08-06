@@ -6,7 +6,7 @@ To get started, we will need to create a new world creator.
 The syntaxes are quite simple
 ```vb
 [a] [new] world creator (with name|named) %string%
-[a] [new] world creator (with name|named) %string% to (0¦copy|1¦clone) %world%
+[a] [new] world creator (with name|named) %string% to (copy|clone) %world%
 ```
 We have an option to create a new creator (new world) or to copy (copy a worlds seed and settings) or clone (copy/paste an already generated world)   
 Let's see it in action
