@@ -28,10 +28,11 @@ We can set some simple options for our new world
 `should generate structures` = if structures should generate   
 `hardcore` = if the world will be a hardcore world   
 `keep spawn loaded` = if the world should keep its spawn in memory when loaded   
+`load on start` = if the world should automatically load when the server loads (do not enable this if you are using a chunk generator).    
 example:
 ```vb
 set {_w} to new world creator named "my-world"
-set seed of {_w} to 238654
+set seed option of {_w} to 238654
 set environment option of {_w} to nether
 ```
 
@@ -44,8 +45,8 @@ load world from [[world] creator] %worldcreator%
 Example:
 ```vb
 set {_w} to new world creator named "my-world"
-set seed of {_w} to 238654
-set environment of {_w} to nether
+set seed option of {_w} to 238654
+set environment option of {_w} to nether
 load world from creator {_w}
 ```
 
@@ -63,7 +64,10 @@ load world "my-world"
 ```
 
 ### NOTE:
-Worlds created then loaded by SkBee will be added to the SkBee world config (found in `plugins/SkBee/worlds.yml`). Upon server load, these worlds will load automatically. You can disable this feature in the SkBee config if you wish to manually load your worlds for whatever reason, ex: player worlds.
+Worlds created then loaded by SkBee will be added to the SkBee world config (found in `plugins/SkBee/worlds.yml`).      
+Upon server load, these worlds will NOT load automatically.       
+You can enable this feature in the SkBee config if you wish to automatically load your worlds.     
+You can also set each world individually to load automatically.
 
 ## UNLOAD WORLD
 You can unload a world.   
