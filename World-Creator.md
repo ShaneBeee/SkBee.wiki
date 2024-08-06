@@ -18,7 +18,7 @@ EASY PEASY!!!
 ## CREATOR OPTIONS
 We can set some simple options for our new world
 ```vb
-(0¦environment|1¦world type|2¦seed|3¦gen[erator] settings|4¦generator|5¦should gen[erate] structures|6¦[is] hardcore|7¦keep spawn loaded)
+[the] (environment|world type|world seed|gen[erator] settings|generator|should gen[erate] structures|[is] hardcore|keep spawn loaded|load on start) [option] of %worldcreator%
 ```
 `environment` = this is the type of environment our world will be, the options are `normal` (overworld), `nether` and `the end` (defaults to normal).  
 `world type` = this is the type of world we are creating, the options are: `normal`, `amplified`, `flat`, `large biomes`, `buffet`, `customized`, `legacy version` (these may differ depending on which server version you are running) (defaults to normal)   
@@ -32,7 +32,7 @@ example:
 ```vb
 set {_w} to new world creator named "my-world"
 set seed of {_w} to 238654
-set environment of {_w} to nether
+set environment option of {_w} to nether
 ```
 
 ## LOAD WORLD FROM CREATOR
