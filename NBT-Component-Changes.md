@@ -8,18 +8,17 @@ You can read more about the Data Component Format on [**McWiki**](https://minecr
 Due to the changes in with how Minecraft deals with NBT, the expression for getting an NBT compound has slightly changed.
 
 ### NBT of Item:
-Pattern: `nbt of %item%`       
+Pattern: `nbt of %item%`      
+- This will return the "components" tag of an item's full NBT.
+- This is where all Minecraft vanilla data is stored (ex: enchantments, attribute modifiers, damage, custom model data, etc).
+- You cannot create custom components here, all custom data will need to be stored within the "minecraft:custom_data" component.
+- Editing this NBT will directly update the item itself.
+
+### Custom NBT of Item:
+Pattern: `custom nbt of %item%`       
 - This syntax will now return everything in the Item's "minecraft:custom_data" component (see [**McWiki**](https://minecraft.wiki/w/Data_component_format#custom_data) for more details).      
 - This is where you will store all your custom data in an item.  
 - This will not include any Minecraft specific data (ex: enchantments, attribute modifiers, damage, custom model data, etc).    
-- Editing this NBT will directly update the item itself.
-- The main point of this change was to keep in line with Minecraft's old behaviour of returning the "tag" portion of an item's nbt, where you'd store all your custom data/tags.
-
-### Components NBT of Item:
-Pattern: `components nbt of %item%`      
-- This will return the "components" tag of an item's NBT.
-- This is where all Minecraft vanilla data is stored (ex: enchantments, attribute modifiers, damage, custom model data, etc).
-- You cannot create custom components here, all custom data will need to be stored within the "minecraft:custom_data" component.
 - Editing this NBT will directly update the item itself.
 
 ### Full NBT of Item:
