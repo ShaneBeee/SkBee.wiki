@@ -1,21 +1,42 @@
 You may be wondering why I have chosen to put SkBee to rest. Well, I hope this clears it up for you.
 
 ## Let's start with skUnity.      
-For WELL over the past year, BaeFell has sent me numerous DMs regarding his distrust for Kenzie. Claiming that adding Kenzie to the admin team was a huge mistake. He made comments as to how Kenzie said things about them wanting to leave and he wished they did.     
+For WELL over the past year, BaeFell has sent me numerous DMs regarding his distrust for Kenzie.   
+Claiming that adding Kenzie to the admin team was a huge mistake.    
+
+He made comments as to how Kenzie said things about them wanting to leave and he wished they did.     
 BaeFell even stated that Sam wanted Kenzie gone as well as they didn't get along.     
-BaeFell felt belittled by things Kenzie said to him/about him in the public channels.    
+BaeFell even stated that Kenzie went behind his back and asked Wrong (several times) to buy the "skunity.com" domain from Wrong.   
+So basically all the admins want Kenzie gone, but no one will do anything about it.     
+I think the entire team knows by now that Kenzie is just here for control, and nothing else.    
+
+BaeFell felt belittled by things Kenzie said to/about him in the public channels.    
+<sup>great reason to keep Kenzie right?</sup>      
 Along all this, Kenzie performed admin tasks that BaeFell either didn't like and/or approve.    
 When I asked BaeFell why he doesn't just demote Kenzie, I kept getting run around answers.    
 A big one was that he felt Kenzie had too much of a place in the community due to being the "LEAD" over at SkriptLang (more on that later).     
+
+BaeFell has also admitted to only keeping Kenzie as an admin was due to Kenzie's involvement in SkriptLang.   
+> "kenzie snuck their way to the top of skriptlang, keeping pickle and kenzie in my hands means skriptlang stays on skunity"     
+> "but yes - skriptlang is why i keep kenzie around
+> keep your friends close and your enemies closer"   
+
+BaeFell has admitted on one occasion that Kenzie is mean to the staff team.     
+Maybe this is why mods keep leaving?     
+(I can't find the message to quote it, will keep looking)
+
+So BaeFell chooses to keep Kenzie around for personal gain rather than do what is best for the community.    
+
 Long story short, BaeFell is too scared to removed Kenzie as he fears Kenzie will pull SkriptLang/Skript away from skUnity.
 
 I have noticed time and time again Kenzie making poor choices for skUnity, which has angered many users.    
 When discussing these things with BaeFell it usually went 1 of 2 ways:      
-1) BaeFell exclaiming his unhappiness with Kenzie and the actions
+1) BaeFell exclaiming his unhappiness with Kenzie and the actions, and proceeding to do nothing about it.
 2) BaeFell claiming to be on Kenzie's side with the decisions.    
 The 2 responses always seem odd and ass backwards.     
 
-Long story short, BaeFell hates/fears the confrontation and won't actually take action to do what is best for his community.
+Long story short, BaeFell hates/fears the confrontation and won't actually take action to do what is best for his community.      
+SkUnity is being run by a team of people who dislike and can't trust each other. Just what a community needs.    
 
 ## Now let's talk about SkriptLang.     
 When I was first added to the SkriptLang team years ago, before I got added the entire team discussed whether or not I'd be a good fit.    
