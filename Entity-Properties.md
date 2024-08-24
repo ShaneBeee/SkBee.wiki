@@ -10,6 +10,7 @@
 - **Return Type**: number
 - **Change Modes**: add, set, remove
 - **Since**: INSERT VERSION
+- **Examples**: 
 ```vb
 set {_h} to health property of player
 set health property of player to 10
@@ -23,4 +24,10 @@ remove 1 from health property of target entity
 - **Return Type**: item type
 - **Change Modes**: add, set, remove, delete/clear
 - **Since**: INSERT VERSION
+- **Examples**: 
+```vb
+set {_i::*} to inventory contents property of player
+add an apple to inventory contents property of player
+remove all diamonds from inventory contents property of player
+```
 
