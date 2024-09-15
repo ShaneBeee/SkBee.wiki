@@ -252,7 +252,7 @@ on chat:
 		set {_t} to merge components {_t::*}
 		broadcast component {_t}
 
-		# SkBee 1.16.0+
+		# SkBee 1.16.0-2.8.2
 		broadcast components {_t::*}
 
 		# SkBee 1.15.3-
