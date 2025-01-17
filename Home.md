@@ -4,6 +4,9 @@ This is an addon for [**Skript**](https://github.com/SkriptLang/Skript) which al
 > [!TIP]
 > You can download the plugin on [**SpigotMC**](https://www.spigotmc.org/resources/skbee-skript-addon.75839/) or in the [**Releases Tab**](https://github.com/ShaneBeee/SkBee/releases)
 
+# ==Switch Cases==
+Check out [**Switch Cases**](https://github.com/ShaneBeee/SkBee/wiki/Switch-Case) in SkBee.
+
 # ==NBT== 
 (This refers to NBT syntaxes in SkBee 3.0.0+)    
 [**NBT Intro**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Intro) - Learn what NBT is all about.
