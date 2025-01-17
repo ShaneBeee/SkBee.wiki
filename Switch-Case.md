@@ -70,7 +70,7 @@ on break:
 ```
 
 # Returnable Switches with Inline Cases
-Just like above, we can use inline cases to make things a bit shorter.  
+Just like [inline cases](https://github.com/ShaneBeee/SkBee/wiki/Switch-Case#inline-cases) to run code, we can use inline cases to return something in a returnable switch.
 These are useful when all you need to do in the case is 1 line of code.  
 Example:
 ```applescript
