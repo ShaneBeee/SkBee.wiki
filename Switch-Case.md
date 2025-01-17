@@ -95,7 +95,7 @@ on damage:
             broadcast "Monster"
         default:
             broadcast "Something else"
-...
+```
 Let's look at the same example but with inline cases:
 ```applescript
 on damage:
@@ -107,4 +107,4 @@ on damage:
 
 # Extra Notes:
 - `default` should always go last. If you put default before a case, all cases after it will get ignored.
-- 
+- Cases will always run in order from top to bottom.
