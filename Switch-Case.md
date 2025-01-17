@@ -6,6 +6,8 @@ A switch case is meant to be a short form of if/else if/else sections.
 In short, you switch a single object, and you use cases to compare to the object you switched.  
 A case is not a condition though, it's just an object you are comparing.
 
+Think of switch/case always being the equivalent of `if a = b:`
+
 Let's look at a quick example:
 ```applescript
 on damage:
@@ -81,3 +83,28 @@ on break:
         default -> 1 of stick
     give {_i} to player
 ```
+
+# Cases with Multiple Checks:
+Cases support checking for multiple objects at once, let's take our example from above and modify it a bit:
+```applescript
+on damage:
+    switch victim:
+        case sheep, cow, pig, chicken:
+            broadcast "Animal"
+        case zombie, skeleton, creeper:
+            broadcast "Monster"
+        default:
+            broadcast "Something else"
+...
+Let's look at the same example but with inline cases:
+```applescript
+on damage:
+    switch victim:
+        case sheep, cow, pig, chicken -> broadcast "Animal"
+        case zombie, skeleton, creeper -> broadcast "Monster"
+        default -> broadcast "Something else"
+```
+
+# Extra Notes:
+- `default` should always go last. If you put default before a case, all cases after it will get ignored.
+- 
