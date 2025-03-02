@@ -1,5 +1,5 @@
 # Properties
-Properties are simplied versions of full expression, which are used in the [Property Expression](LINK HERE)
+Properties are simplied versions of full expression, which are used in the [Property Expression](https://skripthub.net/docs/?id=13236)
 
 Table of contents:
 - [Entity](#Entity)
@@ -99,7 +99,7 @@ See the [Despawning](https://minecraft.wiki/w/Mob_spawning#Despawning) section M
 A silly side effect of this is that some mobs (such as sheep) will stop their random stroll goal when more than 32 blocks away from a player, setting this to true will prevent that and the mob will forever roam the lands.
 - **Return Type**: boolean (yes/no)
 - **Change Modes**: set
-- **Since**: null
+- **Since**: INSERT VERSION
 - **Examples**: 
 ```vb
 set persistence required property of all mobs to true
@@ -122,4 +122,9 @@ set aggressive property of event-mob to true
 - **Return Type**: boolean (yes/no)
 - **Change Modes**: set
 - **Since**: INSERT VERSION
+- **Examples**: 
+```vb
+set sitting property of target entity to true
+if sitting property of event-mob is false:
+```
 
