@@ -5,6 +5,9 @@ Table of contents:
 - [Entity](#Entity)
 - [InventoryHolder](#InventoryHolder)
 - [Item Type](#Item-Type)
+- [Living Entity](#Living-Entity)
+- [Mob](#Mob)
+- [Sittable](#Sittable)
 
 # Entity:
 Properties which can be used on [Entity](https://docs.skriptlang.org/classes.html#entity)
@@ -43,6 +46,16 @@ remove all diamonds from inventory contents property of player
 
 # Item Type:
 Properties which can be used on [Item Type](https://docs.skriptlang.org/classes.html#itemtype)
+## blast resistance:
+- **Description**: Repersents the blast resistance of a block.
+- **Return Type**: number
+- **Change Modes**: 
+- **Since**: INSERT VERSION
+- **Examples**: 
+```vb
+if blast resistance property of target block > 1:
+```
+
 ## fire resistant:
 - **Description**: Represents if an item is fire resistant. If true, it will not burn in fire or lava.
 - **Return Type**: boolean (yes/no)
@@ -77,4 +90,36 @@ if item rarity property of player's tool = "epic":
 set unbreakable property of player's tool to true
 set unbreakable property of player's tool to false
 ```
+
+# Living Entity:
+Properties which can be used on [Living Entity](https://docs.skriptlang.org/classes.html#livingentity)
+## persistence required:
+- **Description**: Prevent mobs from despawning naturally.    
+See the [Despawning](https://minecraft.wiki/w/Mob_spawning#Despawning) section McWiki for further details about despawning.    
+A silly side effect of this is that some mobs (such as sheep) will stop their random stroll goal when more than 32 blocks away from a player, setting this to true will prevent that and the mob will forever roam the lands.
+- **Return Type**: boolean (yes/no)
+- **Change Modes**: set
+- **Since**: null
+- **Examples**: 
+```vb
+set persistence required property of all mobs to true
+```
+
+# Mob:
+## aggressive:
+- **Description**: Whether the mob is aggressive. This will not work on all mobs, only mobs that can actually be aggressive.
+- **Return Type**: boolean (yes/no)
+- **Change Modes**: set
+- **Since**: INSERT VERSION
+- **Examples**: 
+```vb
+set aggressive property of event-mob to true
+```
+
+# Sittable:
+## sitting:
+- **Description**: Whether an entity is sitting. Currently supports Camel, Cat, Fox, Panda, Parrot, Wolf.
+- **Return Type**: boolean (yes/no)
+- **Change Modes**: set
+- **Since**: INSERT VERSION
 
