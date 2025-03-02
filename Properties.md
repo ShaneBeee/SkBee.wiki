@@ -47,9 +47,9 @@ remove all diamonds from inventory contents property of player
 # Item Type:
 Properties which can be used on [Item Type](https://docs.skriptlang.org/classes.html#itemtype)
 ## blast resistance:
-- **Description**: Repersents the blast resistance of a block.
+- **Description**: Represents the blast resistance of a block.
 - **Return Type**: number
-- **Change Modes**: 
+- **Change Modes**: *Cannot be changed*
 - **Since**: INSERT VERSION
 - **Examples**: 
 ```vb
