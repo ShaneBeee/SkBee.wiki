@@ -1,10 +1,13 @@
+# Properties
+Properties are simplied versions of full expression, which are used in the [Property Expression](LINK HERE)
+
 Table of contents:
-- [Damageable](#Damageable)
 - [Entity](#Entity)
 - [InventoryHolder](#InventoryHolder)
-- [ItemType](#ItemType)
+- [Item Type](#Item-Type)
 
-# Damageable:
+# Entity:
+Properties which can be used on [Entity](https://docs.skriptlang.org/classes.html#entity)
 ## health:
 - **Description**: Represents the health of an entity.
 - **Return Type**: number
@@ -18,18 +21,14 @@ add 1 to health property of player
 remove 1 from health property of target entity
 ```
 
-
-
-# Entity:
 ## name:
 - **Description**: Represents the name of an entity.
 - **Return Type**: text
 - **Change Modes**: set, delete/clear
 - **Since**: INSERT VERSION
 
-
-
 # InventoryHolder:
+Properties which can be used on [InventoryHolder](https://docs.skriptlang.org/classes.html#inventoryholder)
 ## inventory contents:
 - **Description**: Represents the contents of an object that holds an inventory.
 - **Return Type**: item type
@@ -42,9 +41,8 @@ add an apple to inventory contents property of player
 remove all diamonds from inventory contents property of player
 ```
 
-
-
-# ItemType:
+# Item Type:
+Properties which can be used on [Item Type](https://docs.skriptlang.org/classes.html#itemtype)
 ## fire resistant:
 - **Description**: Represents if an item is fire resistant. If true, it will not burn in fire or lava.
 - **Return Type**: boolean (yes/no)
@@ -79,6 +77,4 @@ if item rarity property of player's tool = "epic":
 set unbreakable property of player's tool to true
 set unbreakable property of player's tool to false
 ```
-
-
 
