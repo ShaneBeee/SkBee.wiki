@@ -1,8 +1,12 @@
-This page contains information regarding running SkBee on a Folia server.
+This page contains information regarding running SkBee on a Folia server.  
+> [!IMPORTANT]
+> As of Skript's current state (Skript 2.10.2), Skript does not run on Folia.  
+> SkBee is prepared for when Skript actually does work on Folia.
 
 ## NOTES:
 - I have done a moderate amount of testing, things work but can easily break.
-- Due to Folia spreading things out between different threads, you need to be extra careful how you're handling world changes. You can easily get thread errors if you’re doing things on the wrong thread.
+- Due to Folia spreading things out between different threads, you need to be extra careful how you're handling world changes.   
+You can easily get thread errors if you’re doing things on the wrong thread.
 
 ## DISABLED:
 Some elements are disabled due to Folia not currently supporting them
