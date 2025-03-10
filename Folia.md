@@ -1,21 +1,22 @@
-This page contains information regarding running SkBee on a Folia server.  
+This page contains information regarding running Skript/SkBee on a Folia server.  
 > [!WARNING]
 > This is not actually in SkBee yet, please see https://github.com/ShaneBeee/SkBee/pull/763
 
 > [!IMPORTANT]
 > As of Skript's current state (Skript 2.10.2), Skript does not run on Folia.  
 > SkBee is prepared for when Skript actually does work on Folia.
+> (I had to modify Skript myself just to get it to run on Folia, so I was able to update/test SkBee to work with Folia)
 
 ## NOTES:
 - I have done a moderate amount of testing, things work but can easily break.
 - Due to Folia spreading things out between different threads, you need to be extra careful how you're handling world changes.   
-You can easily get thread errors if you’re doing things on the wrong thread.
+You can easily get thread errors if you’re doing things in the wrong region.
 
 ## DISABLED:
-Some elements are disabled due to Folia not currently supporting them
+Some elements are disabled due to Folia not currently supporting them:
 - World Creator
 - Chunk Generator
-- Scoreboard/Teams (vanilla, not Fastboard)
+- Vanilla Scoreboard/Teams
 
 ## CHANGED:
 - Runnable Task/While loop sections have support for global/regional/entity schedulers
@@ -30,8 +31,11 @@ This section will talk about how Skript differs on a Folia server.
 
 ## Region Types:
 There are 2 types of regions to be concerned with.
-1) *Global Region* = This is a region that covers tasks not linked to blocks/players. This region is used for world related tasks such as weather, time, etc.
-2) *Local Region* = The world is broken up into regions based on where the player is. These regions are used for entity/block related tasks, basically anything that has to do with something in a specific spot vs. across the entire world.
+1) **Global Region** = The global region is responsible for maintaining world day time, world game time, weather cycle, sleep night skipping, executing commands for console, and other misc. tasks that do not belong to any specific region.   
+Blocks/Entities should **NOT** be manipulated in this region.
+
+2) **Local Regions** = The world is broken up into regions based on where the player is.   
+Any code execute that manipulates blocks/entities should be done in these regions.
 
 ## Current Region:
 When executing Skript code, you need to ensure your code is executed in the correct region.  
@@ -45,6 +49,7 @@ There are a few ways regions can be determined:
 Depending on the event you are listening to, the region will most likely be determined for you.  
 For example, entity based events, the current region will be the region at the entity involved in the event.  
 For block based events, the current region will be the region at the block in the event.  
+Some events (such as the periodical event) will be run on the global region.  
 
 ### Commands:
 If the command is run by a player, the current region will be the region at the player.  
@@ -53,6 +58,18 @@ If the command is run by console, the current region will be the *global* region
 ## Checking Current Region:
 You can check if an entity/block/location is owned by a current region using [Owned by Current Region]() condition.  
 If this returns false, you will have to pass off to the correct region or your code will fail.
+
+## Changing Regions:
+Depending how your code is execute, you may need to pass off to a different region.  
+You can do this in the following ways:
+### Run Tasks:
+SkBee's run tasks now have an option to explicitly run at the region of an entity/block/location.  
+If not specified, the task will run on the global region.  
+Entity based tasks will auto-cancel themselves if the entity is no longer valid (ie: death, unloading, logout).  
+
+### Repeating While Loops:
+Same as run tasks, you can chose to pass off to the region of an entity/block/location.  
+Just like run tasks, if using an entity, the while loop will auto cancel itself if the entity is no longer valid.
 
 Let's look at some ways your code can cause issues:
 1) Let's pretend you are listening to a break event... if you were to set a block 1000s of blocks away from this (for whatever reason), you're going to get a thread error in console (meaning you are attempting to set a block outside of the current region).  
