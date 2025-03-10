@@ -22,8 +22,12 @@ Some elements are disabled due to Folia not currently supporting them
   - You will need to use the appropriate scheduler to prevent async errors
 
 ## REGIONS:
-If you're using Folia, you probably know about ticking regions at this point.  
-It has to be noted how Skript will work along side regions.  
+This section will talk about how Skript differs on a Folia server.
+
+> [!CAUTION]
+> This section is written assuming you understand Folia's ticking regions.  
+> If you don't... maybe you shouldn't be using Folia, or at least shouldn't be writing code for it.  
+  
 The current region will be determined by the trigger of the code, in most cases this will be an event or a command.  
 For commands, the region is determined by who issued the command.  
 For events, the region will be determined based on where the event is called (For example, in block based events it's at the region of the block, for entity events, the region is at the entity involved in the event).  
