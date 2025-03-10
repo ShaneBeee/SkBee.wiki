@@ -71,6 +71,7 @@ Entity based tasks will auto-cancel themselves if the entity is no longer valid 
 Same as run tasks, you can chose to pass off to the region of an entity/block/location.  
 Just like run tasks, if using an entity, the while loop will auto cancel itself if the entity is no longer valid.
 
+## Things That Can Go Wrong:
 Let's look at some ways your code can cause issues:
 1) Let's pretend you are listening to a break event... if you were to set a block 1000s of blocks away from this (for whatever reason), you're going to get a thread error in console (meaning you are attempting to set a block outside of the current region).  
 You are going to want to pass this off to another region, this can be done with run tasks (Hopefully Skript will also implement something for this).
