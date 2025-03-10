@@ -1,4 +1,7 @@
 This page contains information regarding running SkBee on a Folia server.  
+> [!WARNING]
+> This is not actually in SkBee yet, please see https://github.com/ShaneBeee/SkBee/pull/763
+
 > [!IMPORTANT]
 > As of Skript's current state (Skript 2.10.2), Skript does not run on Folia.  
 > SkBee is prepared for when Skript actually does work on Folia.
