@@ -20,3 +20,17 @@ Some elements are disabled due to Folia not currently supporting them
 ## CHANGED:
 - Runnable Task/While loop sections have support for global/regional/entity schedulers
   - You will need to use the appropriate scheduler to prevent async errors
+
+## REGIONS:
+If you're using Folia, you probably know about ticking regions at this point.  
+It has to be noted how Skript will work along side regions.  
+The current region will be determined by the trigger of the code, in most cases this will be an event or a command.  
+For commands, the region is determined by who issued the command.  
+For events, the region will be determined based on where the event is called (For example, in block based events it's at the region of the block, for entity events, the region is at the entity involved in the event).  
+You must ensure your code you are calling is in the same region.  
+
+Let's look at some ways your code can cause issues:
+1) Let's pretend you are listening to a break event... if you were to set a block 1000s of blocks away from this (for whatever reason), you're going to get a thread error in console (meaning you are attempting to set a block outside of the current region).  
+You are going to want to pass this off to another region, this can be done with run tasks (Hopefully Skript will also implement something for this).
+
+2) Let's say you listen to some event or even use a command... if you were to teleport a player far far away and then set the block below the player, you will get a thread error, because the current region is at the location the player teleported from, you haven't moved the region yet. In this scenario you'd have to pass off to the new region using a run task.
