@@ -7,6 +7,12 @@ This is an addon for [**Skript**](https://github.com/SkriptLang/Skript) which al
 # ==Switch Cases==
 Check out [**Switch Cases**](https://github.com/ShaneBeee/SkBee/wiki/Switch-Case) in SkBee.
 
+# ==Properties==
+Looking for some [Properties](https://github.com/ShaneBeee/SkBee/wiki/Properties)?
+
+# ==Folia==
+Running Folia on your server? Check out some info regarding Skript/SkBee [on Folia](https://github.com/ShaneBeee/SkBee/wiki/Folia)
+
 # ==NBT== 
 (This refers to NBT syntaxes in SkBee 3.0.0+)    
 [**NBT Intro**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Intro) - Learn what NBT is all about.
