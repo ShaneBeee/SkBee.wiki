@@ -10,9 +10,6 @@ Check out [**Switch Cases**](https://github.com/ShaneBeee/SkBee/wiki/Switch-Case
 # ==Properties==
 Looking for some [Properties](https://github.com/ShaneBeee/SkBee/wiki/Properties)?
 
-# ==Folia==
-Running Folia on your server? Check out some info regarding Skript/SkBee [on Folia](https://github.com/ShaneBeee/SkBee/wiki/Folia)
-
 # ==NBT== 
 (This refers to NBT syntaxes in SkBee 3.0.0+)    
 [**NBT Intro**](https://github.com/ShaneBeee/SkBee/wiki/NBT-Intro) - Learn what NBT is all about.
@@ -118,6 +115,9 @@ The [**config**](https://github.com/ShaneBeee/SkBee/wiki/Config) for this addon 
 # ==Docs==
 You can find all the docs on SkriptHub   
 [![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](http://skripthub.net/docs/?addon=SkBee)
+
+# ==Folia==
+Running Folia on your server? Check out some info regarding Skript/SkBee [on Folia](https://github.com/ShaneBeee/SkBee/wiki/Folia)
 
 # ==Benchmarks==
 [**Scoreboard Benchmarks**](https://github.com/ShaneBeee/SkBee/wiki/Benchmark-Scoreboard)
