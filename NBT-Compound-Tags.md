@@ -7,7 +7,7 @@ Tags allow us to get/set/delete different parts of the NBT compound.
 - [Set a tag](#set)
 - [Delete a tag](#delete)
 - [Nested tags](#nested-tags)
-- [Custom tags of Entities/Blocks](#entityblock-custom-tags-)
+- [Custom tags of Entities/Blocks](#entityblock-custom-tags)
 
 ## Get
 If we need to get the specific element of an NBT compound, we simply grab its tag.   
