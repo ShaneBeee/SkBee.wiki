@@ -1,6 +1,14 @@
 # Tags
 As you may have learned before, NBT works with a key/value system. We refer to these keys as "tags".   
-Tags allow us to get/set/delete different parts of the NBT compound.   
+Tags allow us to get/set/delete different parts of the NBT compound. 
+
+## Table of Contents:
+- [Get a tag](#get)
+- [Set a tag](#set)
+- [Delete a tag](#delete)
+- [Nested tags](#nested-tags)
+- [Custom tags of Entities/Blocks](#entityblock-custom-tags-)
+
 ## Get
 If we need to get the specific element of an NBT compound, we simply grab its tag.   
 Here are the syntaxes:
@@ -108,11 +116,19 @@ Like the rest of NBT you can simply get the custom NBT compound, which will stor
 set {_nbt} to nbt compound of target entity
 set {_custom} to compound tag "custom" of {_nbt}
 ```
-This will retrieve the custom NBT compound.  
+Alternatively:
+```vb
+set {_custom} to custom nbt of target entity
+```
+These methods will retrieve the custom NBT compound of the entity.
  
 You can also get nested tags:
 ```vb
 set {_p} to int tag "custom;points" of {_nbt}
+```
+Alternatively:
+```vb
+set {_p} to int tag "points" of custom nbt of entity
 ```
 
 ## Set
@@ -120,6 +136,12 @@ To set custom NBT in a block/entity, use the "custom" tag. Everything you add ne
 
 ```vb
 set {_custom} to compound tag "custom" of nbt compound of player
+set int tag "points" of {_custom} to 10
+set string tag "game" of {_custom} to "MyGame"
+```
+Alternatively:
+```vb
+set {_custom} to custom nbt of player
 set int tag "points" of {_custom} to 10
 set string tag "game" of {_custom} to "MyGame"
 ```

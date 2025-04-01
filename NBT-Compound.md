@@ -1,5 +1,14 @@
 NBT Compounds are the base of how NBT works in SkBee. Let's break down the different ways to get an NBT compound.
 
+# Table of Contents:
+- [NBT from String](#strings)
+- [NBT of Item](#itemstacks)
+- [Custom NBT of Item](#custom-item-nbt)
+- [NBT of Entity](#entities)
+- [Custom NBT of Entity](#custom-entity-nbt)
+- [NBT of Block](#blocks)
+- [Custom NBT of Block](#custom-block-nbt)
+
 # Getting Values
 
 So now that you know what NBT looks like and a bit of how it works, now it's time to get into getting the values of a key (aka tag) and entire compounds of things, which is actually very simple to do.
@@ -58,7 +67,7 @@ Minecraft 1.20.5 and above:
 ### NBT Compound
 The second option will return everything that is within the "tag" compound of an ItemStack.   
 **NOTE**: When getting NBT for an ItemStack this way, any changes you make to this compound will directly apply to the ItemStack.    
-**NOTE**: For Minecraft 1.20.5+ this will return everything within the "minecraft:custom_data" component of the "components" compound.
+**NOTE**: For Minecraft 1.20.5+ this will return everything within the "components" compound of the item.
 
 Here is an example of getting the item NBT of an item looks like.   
 ```vb
@@ -66,26 +75,16 @@ set {_n} to nbt of diamond sword of sharpness 5
 ```
 This is what the compound would visually look like:      
 Minecraft 1.20.4 and below:
-```
+```yaml
 {Enchantments: [{id: "minecraft:sharpness", lvl: 5s}], Damage: 0}
 ```
-Minecraft 1.20.5 and above:    
-```
-{}
-```
-
-### NBT Components Compound
-(This is for Minecraft 1.20.5+)      
-This option will return everything that is within the "components" compound of an ItemStack.   
-**NOTE**: When getting NBT for an ItemStack this way, any changes you make to this compound will directly apply to the ItemStack.    
-
-Here is an example of getting the item NBT of an item looks like.   
-```vb
-set {_n} to components nbt of diamond sword of sharpness 5
-```
-This is what the compound would visually look like:      
-```
+Minecraft 1.20.5 to Minecraft 1.21.4:
+```yaml
 {"minecraft:enchantments":{levels:{"minecraft:sharpness":5}}}
+```
+Minecraft 1.21.5 and above:
+```yaml
+{"minecraft:enchantments":{"minecraft:sharpness":5}}
 ```
 
 ### Custom Item NBT
@@ -93,8 +92,8 @@ Anytime you want to add custom NBT to an item, it will need to be within the "ta
 If you are using `nbt compound` just plop your custom NBT anywhere, but if you are using the `full nbt compound` expression, make sure to store all custom data within the "tag" tag.     
 For Minecraft 1.20.5+ you have a few options:
 - If using `full nbt of %item%` you will need to store custom data in the "minecraft:custom_data" tag of the "components" tag.
-- If using `nbt of %item%` you can put your data anywhere as this will already be in the "minecraft:custom_data" component.
-- If using `components nbt of %item%` you will need to store custom data in the "minecraft:custom_data" tag.
+- If using `nbt of %item%` you will need to store data in the "minecraft:custom_data" tag.
+- If using `custom nbt of %item%` you can store your data anywhere.
 
 ## Entities
 You can easily get the NBT compound from an entity
@@ -108,25 +107,41 @@ set {_nbt} to nbt compound of event-entity
 Any changes you apply to this compound, will automatically update the entity.    
 
 ### Custom Entity NBT
-Minecraft does not natively support custom NBT on entities.    
+Minecraft does not natively support custom NBT on entities.
 Luckily SkBee has a hacky method to allow this.   
-All custom NBT on an entity will need to be stored within the "custom" tag.
+All custom NBT on an entity will need to be stored within the "custom" tag.  
+You can also get the custom nbt of an entity with:
+```
+custom nbt of %entity%
+```
+Example:
+```vb
+set {_n} to custom nbt of event-entity
+```
 
 ## Blocks
 You can easily get the NBT compound from a block.
 ```
-nbt compound of %block%
+nbt [compound] of %block%
 ```
 EX:
 ```vb
-set {_n} to nbt compound of target block of player
+set {_n} to nbt of target block of player
 ```
 Any changes you apply to this compound, will automatically update the block.    
 
 ### Custom Block NBT
 Minecraft does not natively support custom NBT on blocks.    
 Luckily SkBee has a hacky method to allow this.   
-All custom NBT on a block will need to be stored within the "custom" tag.
+All custom NBT on a block will need to be stored within the "custom" tag.  
+Same as entities/items, you can get the custom nbt:
+```
+custom nbt of %block%
+```
+Example:
+```vb
+set {_n} to custom nbt of target block of player
+```
 
 ## Chunks
 You can easily get the NBT compound of a chunk.
