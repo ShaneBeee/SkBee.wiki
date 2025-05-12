@@ -2,7 +2,7 @@ Welcome to **SkBee**.
 This is an addon for [**Skript**](https://github.com/SkriptLang/Skript) which allows you to do a whole bunch of things, like manage your server's recipes, manipulate block/item/entity NBT, create custom regions and make fancy scoreboards.   
 
 > [!TIP]
-> You can download the plugin on [**SpigotMC**](https://www.spigotmc.org/resources/skbee-skript-addon.75839/) or in the [**Releases Tab**](https://github.com/ShaneBeee/SkBee/releases)
+> You can download the plugin on [**Modrinth**](https://modrinth.com/plugin/skbee/versions)
 
 # ==Switch Cases==
 Check out [**Switch Cases**](https://github.com/ShaneBeee/SkBee/wiki/Switch-Case) in SkBee.
