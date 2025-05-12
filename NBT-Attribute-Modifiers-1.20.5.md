@@ -1,6 +1,7 @@
 > [!WARNING]
 > This wiki relates to Minecraft **1.20.5+**  
-> The NBT strings may have changed in newer versions.
+> The NBT here has been written specifically for Minecraft 1.20.5 and may differ in newer versions.
+> This wiki is set out to be a guide and may not be copy/paste ready for your specific versions.
 
 Attribute modifiers allow you to add instructions to an item, which will modify the attributes of an entity when held/worn.   
 You can read more about attributes on [**McWiki**](https://minecraft.wiki/w/Attribute) as well as the attribute modifier component format on [**McWiki**](https://minecraft.wiki/w/Data_component_format#attribute_modifiers)       
