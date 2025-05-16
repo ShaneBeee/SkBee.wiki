@@ -60,6 +60,12 @@ If this returns false, you will have to pass off to the correct region or your c
 ## Changing Regions:
 Depending how your code is execute, you may need to pass off to a different region.  
 You can do this in the following ways:
+### Skript's Delay Effect:
+> [!WARNING]
+> This will ONLY work if you are using the [**SkriptFolia**](https://github.com/ShaneBeee/SkriptFolia) fork.  
+You can use Skript's delay effect with an optional entity/block/location to use the correct region.  
+See [**Skript For Folia's Delay Effect Wiki**](https://github.com/ShaneBeee/SkriptFolia/wiki/Delay-Effect) for more info.
+
 ### Run Tasks:
 SkBee's run tasks now have an option to explicitly run at the region of an entity/block/location.  
 If not specified, the task will run on the global region.  
