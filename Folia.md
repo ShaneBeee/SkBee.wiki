@@ -63,6 +63,7 @@ You can do this in the following ways:
 ### Skript's Delay Effect:
 > [!WARNING]
 > This will ONLY work if you are using the [**SkriptFolia**](https://github.com/ShaneBeee/SkriptFolia) fork.  
+
 You can use Skript's delay effect with an optional entity/block/location to use the correct region.  
 See [**Skript For Folia's Delay Effect Wiki**](https://github.com/ShaneBeee/SkriptFolia/wiki/Delay-Effect) for more info.
 
