@@ -4,24 +4,16 @@ For more general information, please see [**Dialog**](https://minecraft.wiki/w/D
 This page is a work in progress.
 
 # Table Of Contents:
-- [**Usage**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#usage)
-- [**Dialog Types and Entries**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#dialog-types-and-entries)
-- [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#body-format)
-- [**Input Control**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#input-control)
-- [**Action Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format)
+- [**Dialog Types and Entries**](https://github.com/ShaneBeee/SkBee/wiki/Dialogs#dialog-types-and-entries)
+- [**Body Format**](https://github.com/ShaneBeee/SkBee/wiki/Dialogs#body-format)
+- [**Input Control**](https://github.com/ShaneBeee/SkBee/wiki/Dialogs#input-control)
+- [**Action Format**](https://github.com/ShaneBeee/SkBee/wiki/Dialogs#action-format)
 - [**Examples**](https://github.com/ShaneBeee/SkriptSnippets/tree/master/snippets/dialog)
 
-# Usage:
-Dialogs can be used in 2 ways:
-1) Static: Create and register in the `registry registration` structure, which you can then use the `open dialog` effect to open them to players.   
-This is similar to how Datapacks work.   
-Once registered, they cannot be changed/removed without a server restart. 
-2) Dynamic: Create and open dialogs on the fly.    
-This is useful if your action buttons/bodies/inputs need to change per player or any other reason.
 
 # Dialog Types and Entries:
 There are 5 types of dialogs in Minecraft:
-- server links (not covered in SkNMS)
+- server links (not covered in SkBee)
 - notice
 - confirmation
 - multi_action
@@ -33,7 +25,7 @@ These entires are common and can be used in all of the dialogs.
 
 - `title` = Screen title. Should be always visible on screen, no matter the specific type (Can use a string or text component/mini message).
 - `external_title` = Name to be used for a button leading to this dialog (for example, on the [pause menu](https://minecraft.wiki/w/Pause_menu)), optional. If not present, title will be used instead. (Can use a string or text component/mini message)
-- `body` = Optional section of body elements or a single body element. See [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#body-format)
+- `body` = Optional section of body elements or a single body element. See [**Body Format**](https://github.com/ShaneBeee/SkBee/wiki/Dialogs#body-format)
 - `inputs` = Optional section of input controls. See INCLUDE LINK HERE!!!
 - `can_close_with_escape` = Can dialog be dismissed with Escape key. Defaults to true.
 - `after_action` = An additional operation performed on the dialog after click or submit actions (accepts a string). 
@@ -46,34 +38,31 @@ Choices are:
 A dialog screen with a single action button in footer, specified by an action button.   
 By default, the exit action (which returns the player back to gameplay) is the same as the action button.
 
-### Syntax:
-Static = `register [new] notice dialog with id %string/namespacedkey%:`   
+### Syntax: 
 Dynamic = `open [new] notice dialog to %players%:`
 ### Entries:
 - `action` = Click action. Defaults to button with `gui.ok` label and no action or tooltip.   
-This is a section where you'll use an [**aAction Format Section**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format) to add your action[s].
+This is a section where you'll use an [**aAction Format Section**](https://github.com/ShaneBeee/SkBee/wiki/Dialogs#action-format) to add your action[s].
 
 ## Confirmation:
 A dialog screen with two action buttons in footer, specified by a YES and NO set of action buttons.  
 By default, the exit action is the no button.
 
 ### Syntax:
-Static = `register [new] confirmation dialog with id %string/namespacedkey%:`   
 Dynamic = `open [new] confirmation dialog to %players%:`
 ### Entries:
 - `actions` = Same as Notice above, but you must include 2 actions in this section.   
 The first is used for your "YES" action and the second used for your "NO" action.  
-Accepts [**Action Format Sections**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format)
+Accepts [**Action Format Sections**](https://github.com/ShaneBeee/SkBee/wiki/Dialogs#action-format)
 
 ## Multi Action:
 A dialog screen with a scrollable list of action buttons arranged in columns.   
 If an exit_action is present, a button for it will appear in the footer, otherwise the footer is not present.   
 exit_action is also used for the Escape action.
-### Syntax:
-Static = `register [new] multi action dialog with id %string/namespacedkey%:`   
+### Syntax: 
 Dynamic = `open [new] multi action dialog to %players%:`
 ### Entries:
-- `actions` = Similar to above, but you can include as many [action buttons](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format) in this section as you want.
+- `actions` = Similar to above, but you can include as many [action buttons](https://github.com/ShaneBeee/SkBee/wiki/Dialogs#action-format) in this section as you want.
 - `columns` = Positive integer describing number of columns. Defaults to 2. [Optional]
 - `exit_action` = Action for leaving the dialog. Same as action sections but will only accept one action. [Optional]
 
@@ -82,8 +71,7 @@ A dialog screen with scrollable list of buttons leading directly to other dialog
 Titles of those buttons will be taken from `external_title` fields of targeted dialogs.   
 If `exit_action` is present, a button for it will appear in the footer, otherwise the footer is not present.   
 `exit_action` is also used for the Escape action.
-### Syntax:
-Static = `register [new] dialog list dialog with id %string/namespacedkey%:`   
+### Syntax: 
 Dynamic = `open [new] dialog list dialog to %players%:`
 ### Entries:
 - `dialogs` = A list of strings of previously defined dialogs.   
@@ -97,7 +85,7 @@ All dialogs have a list of body elements describing contents between title and a
 
 ## Plain Message:
 A body element that takes in a string or text component.  
-In SkNMS this is created by a section which will be used in the `body` section of a dialog.  
+In SkBee this is created by a section which will be used in the `body` section of a dialog.  
 ### Syntax:  
 - `add (text|plain message) body:`
 ### Entries:
@@ -113,7 +101,7 @@ If the description is present, then it appears next to the right side of the ite
 - `add item body:`
 ### Entries:
 - `item` = Takes in a single ItemStack/ItemType.
-- `description` = A section that accepts a [plain message](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#plain-message) section to describe the item.
+- `description` = A section that accepts a [plain message](https://github.com/ShaneBeee/SkBee/wiki/Dialogs#plain-message) section to describe the item.
 - `show_decoration` = If true, count and damage bar will be rendered over the item. Defaults to true. [Optional]
 - `show_tooltip` = If true, item tooltip will show up when item is hovered. Defaults to true. [Optional]
 - `width` = Integer value between 1 and 256 — Horizontal size of element. Defaults to 16. [Optional]
@@ -188,7 +176,7 @@ Can be used in conjunction with input controls.
 See [**Dynamic Action Types**](https://minecraft.wiki/w/Dialog#Dynamic_action_types) on McWiki for further details.
 
 ### Dynamic Run Command:
-Currently not implemented in SkNMS.   
+Currently not implemented in SkBee.   
 The class for this has private access... no bueno!
 
 ### Dynamic Custom:
