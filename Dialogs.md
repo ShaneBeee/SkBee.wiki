@@ -169,29 +169,61 @@ See [**Static Action Types**](https://minecraft.wiki/w/Dialog#Static_action_type
 - `label` = String/text component labelled on the button.
 - `tooltip` = String/text component to display when button is highlighted or hovered over. [Optional]
 - `width` = Integer value between 1 and 1024 — Width of the button. Defaults to 150. [Optional]
-- `action` = An action to perform when button is clicked. Accepts a [**Click Events**](https://skripthub.net/docs/?id=10770) from SkBee.
+- `action` = An action to perform when button is clicked. Accepts [**Click Events**](https://skripthub.net/docs/?id=10770).
 
 ## Dynamic Action Types:
-Can be used in conjunction with input controls.
+Can be used in conjunction with input controls.  
 See [**Dynamic Action Types**](https://minecraft.wiki/w/Dialog#Dynamic_action_types) on McWiki for further details.
 
 ### Dynamic Run Command:
-Currently not implemented in SkBee.   
-The class for this has private access... no bueno!
+This method will run a command template with your included macros.  
+A macro is in the format `$(dialog_input_key)` that will take the keys from your inputs and apply them to your command.  
+Ex: `/somecommand $(some_input_key) $(another_input_key)`
+
+#### Syntax:
+`add dynamic run command action button:`
+#### Entries:
+- `label` = String/text component labeled on the button.
+- `tooltip` = String/text component to display when button is highlighted or hovered over. [Optional]
+- `width` = Integer value between 1 and 1024 — Width of the button. Defaults to 150. [Optional]
+- `template` = The command template including macros that will run when clicked.
+
 
 ### Dynamic Custom:
-> [!WARNING]
-> This may change based on how Paper/Adventure handles this in the future.  
-
 This method will build a `minecraft:custom` event using all input values.
-All input contents will be sent together inside an NBT Compound Tag, with tag value of each input put under id from key field of that input.  
-As of right now a custom event is called which allows you collect the player, key and NBT data when the action takes place.
+All input contents will be sent together inside an NBT Compound Tag, with tag value of each input put under id from key field of that input.
+
+There are two variations:
+
+#### Dynamic Action Button:
+The [Player Custom Click Event](https://skripthub.net/docs/?id=14207) will be called for this event, which allows you to retrieve the player/NBTCompound.    
+The NBTCompound will contain your input keys/values.
 
 #### Syntax:
 `add dynamic action button:`
 #### Entries:
-- `label` = String/text component labelled on the button.
+- `label` = String/text component labeled on the button.
 - `tooltip` = String/text component to display when button is highlighted or hovered over. [Optional]
 - `width` = Integer value between 1 and 1024 — Width of the button. Defaults to 150. [Optional]
 - `id` = The ID that will be referenced in the event. Accepts a string or [**NamespacedKey**](https://skripthub.net/docs/?id=10836) from SkBee.
 - `additions` = Additional NBT data that will be sent to the event, this accepts an NBT Compound.
+
+#### Dynamic Callback Button:
+This variation includes a `trigger` section which will run code when the button is clicked. 
+
+#### Syntax:
+`add callback action button:`
+#### Entries:
+- `label` = String/text component labeled on the button.
+- `tooltip` = String/text component to display when button is highlighted or hovered over. [Optional]
+- `width` = Integer value between 1 and 1024 — Width of the button. Defaults to 150. [Optional]
+- `trigger` = A section for code to run when the button is clicked.
+
+#### Event-Values:
+The `trigger` section is treated as an event and contains the following event-values:
+- `event-nbt` = Returns NBT from the event (will contain data from inputs).
+- `event-audience` = The audience represented in this event.
+- `event-playerconnection` = The player connection represented in this event (Used if opening a dialog in the async player connection config evnet).
+- `event-player` = The player represented in this event (Might be null if the player isn't available yet, such as in the async config event).
+- `event-string` = The name of the player/player connection represented in this event (Useful if the player is null).
+- `event-uuid` - The uuid of the player/player connection represented in this event.
