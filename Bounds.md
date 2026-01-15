@@ -208,11 +208,11 @@ if bound with id "area1" overlaps bound with id "area2":
 Self explanatory, returns all the blocks within a bound:
 
 ```vb
-[(all [[of] the]|the)] blocks within [bound] %bound%
+[(all [[of] the]|the)] blocks within bound %bound%
 ```
 
 ```vb
-send all of the blocks within bound with id "house"
+send all of the blocks within bound bound with id "house"
 ```
 
 ## Entities Within Bound
