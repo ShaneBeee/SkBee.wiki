@@ -3,6 +3,20 @@ This is caused by Mojang managing attribute modifiers 2 different ways (default 
 
 Here are a few workarounds:
 
+# Hide Components:
+The simplest solution is hiding a component.  
+Minecraft added a [Tooltip Display](https://minecraft.wiki/w/Data_component_format#tooltip_display) component in 1.21.5.  
+This allows you to hide any component from the item you don't want to be seen.  
+You can use SkBee's [Tooltip Style Component](https://skripthub.net/docs/?id=13416).  
+Example:
+```AppleScript
+set {_i} to 1 of diamond sword
+apply tooltip display component to {_i}:
+	hidden_components: attribute_modifiers
+
+give player 1 of {_i}
+```
+
 # Remove Vanilla Attribute Modifiers
 A simple solution is just removing the vanilla attribute modifiers from the item.    
 > [!IMPORTANT]
