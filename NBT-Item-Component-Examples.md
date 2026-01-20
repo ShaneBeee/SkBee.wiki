@@ -13,7 +13,7 @@ This example shows how you can make an item with attribute modifiers.
 
 ### One Line Method:
 ```vb
-set {PumpkinHelmet} to pumpkin with nbt from "{""minecraft:attribute_modifiers"":{modifiers:[{amount:10.0d,name:""blah blah blah"",operation:""add_value"",slot:""head"",type:""minecraft:generic.attack_damage"",uuid:[I;-410761057,1614499675,-1123824480,-1651913033]},{amount:5.0d,name:""blah blah blah"",operation:""add_value"",slot:""head"",type:""minecraft:generic.armor"",uuid:[I;-393082353,389891517,-1251997614,1051297152]}]}}"
+set {PumpkinHelmet} to pumpkin with nbt from "{""minecraft:attribute_modifiers"":[{amount:10.0d,operation:""add_value"",slot:""head"",type:""minecraft:attack_damage"",id:""some_id""},{amount:5.0d,id:""some_other_id"",operation:""add_value"",slot:""head"",type:""minecraft:armor""}]}"
 ```
 
 ### Compound Method:
