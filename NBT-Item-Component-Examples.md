@@ -21,28 +21,25 @@ set {PumpkinHelmet} to pumpkin with nbt from "{""minecraft:attribute_modifiers""
 # Create an empty compound
 set {_n} to empty nbt compound
 # Get the "Minecraft:attribute_modifiers" component
-set {_mod} to compound tag "minecraft:attribute_modifiers" of {_n}
 
 # Create an empty compound for our attribute modifiers
 # We're using a list var so we can create multiple modifiers
 set {_mod::1} to empty nbt compound
-set string tag "type" of {_mod::1} to "minecraft:generic.attack_damage"
+set string tag "type" of {_mod::1} to "minecraft:attack_damage"
 set string tag "slot" of {_mod::1} to "head"
-set uuid tag "uuid" of {_mod::1} to random uuid
-set string tag "name" of {_mod::1} to "blah blah blah"
+set string tag "id" of {_mod::1} to "some_id"
 set double tag "amount" of {_mod::1} to 10
 set string tag "operation" of {_mod::1} to "add_value"
 
 set {_mod::2} to empty nbt compound
-set string tag "type" of {_mod::2} to "minecraft:generic.armor"
+set string tag "type" of {_mod::2} to "minecraft:armor"
 set string tag "slot" of {_mod::2} to "head"
-set uuid tag "uuid" of {_mod::2} to random uuid
-set string tag "name" of {_mod::2} to "blah blah blah"
+set string tag "id" of {_mod::2} to "some_other_id"
 set double tag "amount" of {_mod::2} to 5
 set string tag "operation" of {_mod::2} to "add_value"
 
 # Apply our modifiers to our nbt
-set compound list tag "modifiers" of {_mod} to {_mod::*}
+set compound list tag "minecraft:attribute_modifiers" of {_n} to {_mod::*}
 
 # Create an item with our modifiers
 set {PumpkinHelmet} to pumpkin with nbt {_n}
