@@ -28,7 +28,7 @@ line %number% of [fast]board[s] of %player%
 ```
 Examples:
 ```vb
-set line 1 of player's fast board to "this is a line" 
+set line 1 of player's fastboard to "this is a line" 
 set line 3 of all players' fastboards to "hey, more lines"
 delete line 1 of player's fastboard
 delete line 15 of all players' fastboards
