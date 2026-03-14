@@ -1,7 +1,8 @@
 > [!WARNING]
 > This wiki relates to Minecraft **1.20.5+**
 
-SkBee now has a [**Profile Component**](https://skripthub.net/docs/?id=14507) which can be used to apply textures to a player head or mannequin
+> [!IMPORTANT]
+> SkBee now has a [**Profile Component**](https://skripthub.net/docs/?id=14507) which can be used to apply textures to a player head or mannequin
 
 So you're looking to use some custom heads in your script?   
 Cool, well let's look at how you do that. 
