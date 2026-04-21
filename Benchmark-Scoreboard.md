@@ -39,7 +39,7 @@ every tick:
 </details>
 
 ## Spark Profile:
-Here is how that code affects the server. Not too bad, but could be better.
+Here is how that code affects the server. Not too bad, but could be better.  
 (Averaging 7.8% of the server's tick)
 <img width="1312" height="274" alt="Screenshot 2026-04-21 at 3 33 59 PM" src="https://github.com/user-attachments/assets/45943363-bda4-4ec9-bcc8-f4bc96e995b6" />
 
@@ -70,7 +70,8 @@ on join:
 
 ## Spark Profile:
 Ouchie momma! This one is even higher than the previous one, nearly twice as stressful.      
-This would be caused due to a massive amount of waits (internally these are scheduled tasks).
+This would be caused due to a massive amount of waits (internally these are scheduled tasks).  
+(Averaging 19.13% of the server's tick)
 <img width="1312" height="335" alt="Screenshot 2026-04-21 at 3 39 29 PM" src="https://github.com/user-attachments/assets/07a7f844-9ab0-4fc6-b2b4-177b264fbd68" />
 
 
