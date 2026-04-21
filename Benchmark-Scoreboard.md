@@ -73,6 +73,37 @@ This would be caused due to a massive amount of waits (internally these are sche
 <img width="1312" height="335" alt="Screenshot 2026-04-21 at 3 39 29 PM" src="https://github.com/user-attachments/assets/07a7f844-9ab0-4fc6-b2b4-177b264fbd68" />
 
 
+# Repeating While Loop Scoreboard:
+This way to do scoreboards spreads out the work load a bit.    
+This is very much the same as a while loop scoreboard, but using SkBee's repeating while loop.   
+Each while loop has 1 scheduler, vs the other method which creates a new scheduler for every `wait 1 tick`.  
+<details>
+  <summary>Code</summary> 
+
+```vb
+on join:
+    while player is online repeating every 1 tick:
+        set title of fastboard of player to "this is a title"
+        set line 1 of fastboard of player to "&7Player:"
+        set line 2 of fastboard of player to name of player
+        set line 3 of fastboard of player to "Points:"
+        set line 4 of fastboard of player to "&7- &b%{-var::points::%uuid of player%}%"
+        set line 5 of fastboard of player to "Score:"
+        set line 6 of fastboard of player to "&7- &b%{-var::score::%uuid of player%}%"
+        set line 7 of fastboard of player to "KDR:"
+        set line 8 of fastboard of player to "&7- &b%{-var::kdr::%uuid of player%}%"
+        set line 9 of fastboard of player to "Blerp:"
+        set line 10 of fastboard of player to "&7- &b%{-var::blerp::%uuid of player%}%"
+        set line 11 of fastboard of player to "IP: play.myserver.com"
+```
+</details>
+
+## Spark Profile:
+Ouchie momma! This one is even higher than the previous one, nearly twice as stressful.      
+This would be caused due to a massive amount of waits (internally these are scheduled tasks).
+<img width="1312" height="319" alt="Screenshot 2026-04-21 at 3 48 36 PM" src="https://github.com/user-attachments/assets/59a35052-02c9-4a79-b3a8-52a35a663d84" />
+
+
 # On The Fly Scoreboard:
 In this version, we have created a scoreboard function and only update it when something on the scoreboard actually needs updating.
 <details>
