@@ -40,6 +40,7 @@ every tick:
 
 ## Spark Profile:
 Here is how that code affects the server. Not too bad, but could be better.
+(Averaging 7.8% of the server's tick)
 <img width="1312" height="274" alt="Screenshot 2026-04-21 at 3 33 59 PM" src="https://github.com/user-attachments/assets/45943363-bda4-4ec9-bcc8-f4bc96e995b6" />
 
 
