@@ -23,26 +23,24 @@ on join:
 
 every tick:
 	loop all players:
-		set title of scoreboard of loop-player to "this is a title"
-		set line 15 of scoreboard of loop-player to "&7Player:"
-		set line 14 of scoreboard of loop-player to name of loop-player
-		set line 13 of scoreboard of loop-player to "Points:"
-		set line 12 of scoreboard of loop-player to "&7- &b%{-var::one::%uuid of loop-player%}%"
-		set line 11 of scoreboard of loop-player to "Score:"
-		set line 10 of scoreboard of loop-player to "&7- &b%{-var::two::%uuid of loop-player%}%"
-		set line 9 of scoreboard of loop-player to "KDR:"
-		set line 8 of scoreboard of loop-player to "&7- &b%{-var::three::%uuid of loop-player%}%"
-		set line 7 of scoreboard of loop-player to "Blerp:"
-		set line 6 of scoreboard of loop-player to "&7- &b%{-var::four::%uuid of loop-player%}%"
-		set line 5 of scoreboard of loop-player to "IP: play.myserver.com"
+		set title of fastboard of loop-player to "this is a title"
+		set line 1 of fastboard of loop-player to "&7Player:"
+		set line 2 of fastboard of loop-player to name of loop-player
+		set line 3 of fastboard of loop-player to "Points:"
+		set line 4 of fastboard of loop-player to "&7- &b%{-var::one::%uuid of loop-player%}%"
+		set line 5 of fastboard of loop-player to "Score:"
+		set line 6 of fastboard of loop-player to "&7- &b%{-var::two::%uuid of loop-player%}%"
+		set line 7 of fastboard of loop-player to "KDR:"
+		set line 8 of fastboard of loop-player to "&7- &b%{-var::three::%uuid of loop-player%}%"
+		set line 9 of fastboard of loop-player to "Blerp:"
+		set line 10 of fastboard of loop-player to "&7- &b%{-var::four::%uuid of loop-player%}%"
+		set line 11 of fastboard of loop-player to "IP: play.myserver.com"
 ```
 </details>
 
 ## Spark Profile:
 Here is how that code affects the server. Not too bad, but could be better.
-<img width="1322" alt="Screenshot 2024-03-18 at 2 15 10 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/4ff65f16-18a6-4e51-a33d-69c8d7f7d47e">
-
-<img width="1316" height="195" alt="Screenshot 2026-04-21 at 3 33 20 PM" src="https://github.com/user-attachments/assets/793c620a-24dd-419d-8413-085b17621402" />
+<img width="1312" height="274" alt="Screenshot 2026-04-21 at 3 33 59 PM" src="https://github.com/user-attachments/assets/45943363-bda4-4ec9-bcc8-f4bc96e995b6" />
 
 
 # While Loop Scoreboard:
