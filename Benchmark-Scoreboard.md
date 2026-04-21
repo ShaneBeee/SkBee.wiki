@@ -149,6 +149,7 @@ on death of player:
 
 ## Spark Profile:
 As you can see in this image, there are significant performance improvements.    
-(This one was a bit more difficult to actually benchmark due to the bots not actually breaking blocks or doing anything, but I ran around killing them just so something was happening)
+(This one was a bit more difficult to actually benchmark due to the bots not actually breaking blocks or doing anything, but I ran around killing them just so something was happening)    
+(Averaging 0.43% of the server's tick)
 <img width="1312" height="319" alt="Screenshot 2026-04-21 at 3 43 35 PM" src="https://github.com/user-attachments/assets/98157708-b767-4bd8-a5ac-c0c26993d8de" />
 
