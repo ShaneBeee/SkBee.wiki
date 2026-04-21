@@ -2,7 +2,7 @@
 > All benchmarks on this page include the following:
 > - 50 players online
 > - Only the test code shown below is used on the server, no other scripts
-> - Plugins on the server include Skript, SkBee, Spark and StressTestBots (used to create fake players to test)
+> - Plugins on the server include Skript, SkBee and StressTestBots (used to create fake players to test)
 > - Spark profilers were run for 60 seconds
 
 # Periodical Scoreboard:
