@@ -80,43 +80,41 @@ In this version, we have created a scoreboard function and only update it when s
 
 ```vb
 function updateBoard(p: player):
-	set title of scoreboard of {_p} to "this is a title"
-	set line 15 of scoreboard of {_p} to "&7Player:"
-	set line 14 of scoreboard of {_p} to name of {_p}
-	set line 13 of scoreboard of {_p} to "Points:"
-	set line 12 of scoreboard of {_p} to "&7- &b%{-var::points::%uuid of {_p}%}%"
-	set line 11 of scoreboard of {_p} to "Score:"
-	set line 10 of scoreboard of {_p} to "&7- &b%{-var::score::%uuid of {_p}%}%"
-	set line 9 of scoreboard of {_p} to "KDR:"
-	set line 8 of scoreboard of {_p} to "&7- &b%{-var::kdr::%uuid of {_p}%}%"
-	set line 7 of scoreboard of {_p} to "Blerp:"
-	set line 6 of scoreboard of {_p} to "&7- &b%{-var::blerp::%uuid of {_p}%}%"
-	set line 5 of scoreboard of {_p} to "IP: play.myserver.com"
+    set title of fastboard of {_p} to "this is a title"
+    set line 1 of fastboard of {_p} to "&7Player:"
+    set line 2 of fastboard of {_p} to name of {_p}
+    set line 3 of fastboard of {_p} to "Points:"
+    set line 4 of fastboard of {_p} to "&7- &b%{-var::points::%uuid of {_p}%}%"
+    set line 5 of fastboard of {_p} to "Score:"
+    set line 6 of fastboard of {_p} to "&7- &b%{-var::score::%uuid of {_p}%}%"
+    set line 7 of fastboard of {_p} to "KDR:"
+    set line 8 of fastboard of {_p} to "&7- &b%{-var::kdr::%uuid of {_p}%}%"
+    set line 8 of fastboard of {_p} to "Blerp:"
+    set line 10 of fastboard of {_p} to "&7- &b%{-var::blerp::%uuid of {_p}%}%"
+    set line 11 of fastboard of {_p} to "IP: play.myserver.com"
 
 on join:
-	updateBoard(player)
+    updateBoard(player)
 
 on break:
-	add 1 to {-var::blerp::%uuid of player%}
-	updateBoard(player)
+    add 1 to {-var::blerp::%uuid of player%}
+    updateBoard(player)
 
 on place:
-	add 1 to {-var::points::%uuid of player%}
-	updateBoard(player)
+    add 1 to {-var::points::%uuid of player%}
+    updateBoard(player)
 
 on death of player:
-	if attacker is a player:
-		add 1 to {-var::kdr::%uuid of victim%}
-		add 1 to {-var::score::%uuid of attacker%}
-		updateBoard(attacker)
-		updateBoard(victim)
-
+    if attacker is a player:
+        add 1 to {-var::kdr::%uuid of victim%}
+        add 1 to {-var::score::%uuid of attacker%}
+        updateBoard(attacker)
+        updateBoard(victim)
 ```
 </details>
 
 ## Spark Profile:
 As you can see in this image, there are significant performance improvements.    
-(The redacted part is just spark, not significant for this benchmark)
-<img width="1322" alt="Screenshot 2024-03-18 at 2 43 20 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/cae842f3-6c84-4139-bde6-255bb7fad426">
-
+(This one was a bit more difficult to actually benchmark due to the bots not actually breaking blocks or doing anything, but I ran around killing them just so something was happening)
+<img width="1312" height="319" alt="Screenshot 2026-04-21 at 3 43 35 PM" src="https://github.com/user-attachments/assets/98157708-b767-4bd8-a5ac-c0c26993d8de" />
 
