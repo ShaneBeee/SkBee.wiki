@@ -101,8 +101,9 @@ on join:
 </details>
 
 ## Spark Profile:
-Ouchie momma! This one is even higher than the previous one, nearly twice as stressful.      
-This would be caused due to a massive amount of waits (internally these are scheduled tasks).
+This one looks like it's worse than the while loop version, but this one is better.  
+SkBee and Skript are actually sharing the same metric here.     
+(Averaging 10.97% of the server's tick)
 <img width="1312" height="319" alt="Screenshot 2026-04-21 at 3 48 36 PM" src="https://github.com/user-attachments/assets/59a35052-02c9-4a79-b3a8-52a35a663d84" />
 
 
