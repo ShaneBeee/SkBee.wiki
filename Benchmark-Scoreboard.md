@@ -3,6 +3,7 @@
 > - 50 players online
 > - Only the test code shown below is used on the server, no other scripts
 > - Plugins on the server include Skript, SkBee, Spark and StressTestBots (used to create fake players to test)
+> - Spark profilers were run for 60 seconds
 
 # Periodical Scoreboard:
 This scoreboard updates all players every tick.    
@@ -40,6 +41,9 @@ every tick:
 ## Spark Profile:
 Here is how that code affects the server. Not too bad, but could be better.
 <img width="1322" alt="Screenshot 2024-03-18 at 2 15 10 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/4ff65f16-18a6-4e51-a33d-69c8d7f7d47e">
+
+<img width="1316" height="195" alt="Screenshot 2026-04-21 at 3 33 20 PM" src="https://github.com/user-attachments/assets/793c620a-24dd-419d-8413-085b17621402" />
+
 
 # While Loop Scoreboard:
 This way to do scoreboards spreads out the work load a bit.   
