@@ -15,26 +15,26 @@ This is generally not a good way to do it for multiple reasons:
 
 ```vb
 on join:
-	# this is just to setup our fake scores
-	set {-var::one::%uuid of player%} to 1
-	set {-var::two::%uuid of player%} to 2
-	set {-var::three::%uuid of player%} to 3
-	set {-var::four::%uuid of player%} to 4
+    # this is just to setup our fake scores
+    set {-var::one::%uuid of player%} to 1
+    set {-var::two::%uuid of player%} to 2
+    set {-var::three::%uuid of player%} to 3
+    set {-var::four::%uuid of player%} to 4
 
 every tick:
-	loop all players:
-		set title of fastboard of loop-player to "this is a title"
-		set line 1 of fastboard of loop-player to "&7Player:"
-		set line 2 of fastboard of loop-player to name of loop-player
-		set line 3 of fastboard of loop-player to "Points:"
-		set line 4 of fastboard of loop-player to "&7- &b%{-var::one::%uuid of loop-player%}%"
-		set line 5 of fastboard of loop-player to "Score:"
-		set line 6 of fastboard of loop-player to "&7- &b%{-var::two::%uuid of loop-player%}%"
-		set line 7 of fastboard of loop-player to "KDR:"
-		set line 8 of fastboard of loop-player to "&7- &b%{-var::three::%uuid of loop-player%}%"
-		set line 9 of fastboard of loop-player to "Blerp:"
-		set line 10 of fastboard of loop-player to "&7- &b%{-var::four::%uuid of loop-player%}%"
-		set line 11 of fastboard of loop-player to "IP: play.myserver.com"
+    loop all players:
+        set title of fastboard of loop-player to "this is a title"
+        set line 1 of fastboard of loop-player to "&7Player:"
+        set line 2 of fastboard of loop-player to name of loop-player
+        set line 3 of fastboard of loop-player to "Points:"
+        set line 4 of fastboard of loop-player to "&7- &b%{-var::one::%uuid of loop-player%}%"
+        set line 5 of fastboard of loop-player to "Score:"
+        set line 6 of fastboard of loop-player to "&7- &b%{-var::two::%uuid of loop-player%}%"
+        set line 7 of fastboard of loop-player to "KDR:"
+        set line 8 of fastboard of loop-player to "&7- &b%{-var::three::%uuid of loop-player%}%"
+        set line 9 of fastboard of loop-player to "Blerp:"
+        set line 10 of fastboard of loop-player to "&7- &b%{-var::four::%uuid of loop-player%}%"
+        set line 11 of fastboard of loop-player to "IP: play.myserver.com"
 ```
 </details>
 
@@ -70,7 +70,7 @@ on join:
 ## Spark Profile:
 Ouchie momma! This one is even higher than the previous one, nearly twice as stressful.      
 This would be caused due to a massive amount of waits (internally these are scheduled tasks).
-
+<img width="1312" height="335" alt="Screenshot 2026-04-21 at 3 39 29 PM" src="https://github.com/user-attachments/assets/07a7f844-9ab0-4fc6-b2b4-177b264fbd68" />
 
 
 # On The Fly Scoreboard:
