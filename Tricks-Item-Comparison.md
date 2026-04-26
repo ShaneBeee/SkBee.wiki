@@ -49,14 +49,17 @@ on some event:
 		# do stuff
 ```
 Simply put, we compare the item type and name separately.     
-This cuts away having to worry about other things modifying the tool (such as enchants, lore, damage) and breaking the comparison.
+This cuts away having to worry about other things modifying the tool (such as enchants, lore, damage) and breaking the comparison.   
+It's generally not recommended to compare things a player can change, ie: the name of the item.   
+Lore is also a bad alternative as it can get messy if you need to update lore.
 
 # ID SYSTEM
 Another great practice for comparison is using an ID system.     
 This is essentially making your item's "custom" and comparing just the custom part.    
-We're going to go over 2 common methods of creating an ID system:
+We're going to go over a few common methods of creating an ID system:
 1) Custom Model Data (Vanilla Skript, doesn't need addons, super simple)
 2) NBT (Requires SkBee, a little more complex but not really)
+3) PDC (Requires Skript 2.15.0+, fairly simple/straight forward)
 
 ## CUSTOM MODEL DATA METHOD
 Custom model data is a system in Minecraft which allows you to apply custom models in a resource pack to an item.    
@@ -84,13 +87,10 @@ There are several ways we can create a custom item with a custom NBT tag, let's 
 ### Creating the Item 
 ```AppleScript
 on load:
-	# Minecraft 1.20.4 and below
-	set {CoolSword} to diamond sword named "Cool Sword" with nbt from "{customitem:""cool_sword""}"
-	# Minecraft 1.20.5 and above
 	set {CoolSword} to diamond sword named "Cool Sword" with custom nbt from "{customitem:""cool_sword""}"
-	# or (for all MC versions)
+	# or
 	set {CoolSword} to diamond sword named "Cool Sword"
-	set string tag "customitem" of nbt of {CoolSword} to "cool_sword"
+	set string tag "customitem" of custom nbt of {CoolSword} to "cool_sword"
 ```
 Fairly simple right?     
 Now our item has a custom NBT tag identifying its uniqueness.
@@ -98,8 +98,29 @@ Now our item has a custom NBT tag identifying its uniqueness.
 ### Comparing
 ```applescript
 on some event:
-	if string tag "customitem" of nbt of player's tool = "cool_sword":
+    if all:
+        custom nbt of player's tool has tag "customitem"
+        string tag "customitem" of custom nbt of player = "cool_sword"
+	then:
 		# do stuff
 ```
 Pretty simple yeah?    
 We can easily verify that the item is in fact our cool sword.
+
+## PDC METHOD
+PDC allows you to create/read an ID on the item.
+### Creating the Item
+Here we create our item just like before, but we also add a custom tag so we can compare it later.
+```applescript
+on load:
+	set {CoolSword} to diamond sword named "Cool Sword"
+    set string data tag "customitem" of {CoolSword} to "cool_sword"
+```
+
+### Comparing
+Now we can compare the item's custom tag to our ID.
+```applescript
+on some event:
+    if string data tag "customitem" of player's tool = "cool_sword":
+        # do stuff
+```
