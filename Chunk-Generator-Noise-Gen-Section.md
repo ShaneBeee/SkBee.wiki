@@ -27,7 +27,7 @@ Same as the above expression, the vector represents a position in the chunk not 
 
 ## ChunkData Chunk X/Z:
 ```vb
-chunk[ ]data chunk (:x|z)
+chunk[ ]data chunk (x|z)
 ```
 This expression is used to the get X/Z coordinations of a chunk.    
 You can multiply this number by 16 to help get where in the world a block is located.
@@ -37,19 +37,17 @@ This can be used to help with noise generation.
 ## Simple Example:
 In this example we're simply filling the underground layers with red concrete and setting the top surface layer to red concrete powder.
 ```AppleScript
-chunk gen:
-	loop 16 times:
-		loop 16 times:
-			set {_x} to (loop-number-1) - 1
-			set {_z} to (loop-number-2) - 1
+noise gen:
+	loop integers from 0 to 15:
+		loop integers from 0 to 15:
+			set {_x} to (loop-number-1)
+			set {_z} to (loop-number-2)
 
 			# This is a custom expression I have created in my own script, this is not from SkBee
 			# This is just meant to give you an idea of how noise works
-			set {_n} to biome noise at vector({_x} + (chunkdata chunk x * 16), 1, {_z} + (chunkdata chunk z * 16))
+			set {_n} to block noise at vector({_x} + (chunkdata chunk x * 16), 1, {_z} + (chunkdata chunk z * 16))
 			# Now we set the blocks from 0 to our noise level filling in our world
 			set chunkdata blocks within vector({_x}, 0, {_z}) and vector({_x}, {_n}, {_z}) to red_concrete[]
-			# Now we set our surface layer
-			set chunkdata block at vector({_x}, {_n}, {_z}) to red_concrete_powder[]
 ```
 ## Visual:
 Here is how it looks in the world.      
