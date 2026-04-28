@@ -2,12 +2,8 @@ So you wanna generate a world with Skript?
 Well you came to the right place.    
 
 > [!NOTE]
-> - You will need to enable `chunk-generator` in the SkBee config. Because this is a complex system, it is disabled in the config by default.
 > - This will not work for the main/default world. This will only work for worlds created with SkBee's world creator.
 > - This will not work if your world is auto-loaded by SkBee, so either disable auto loading in the SkBee config, or make sure to disable auto-load for this specific world in the SkBee Worlds config.      
-
-> [!WARNING]
-> - This system is still considered highly experimental. I've done a lot of testing but small moves can crash your server.
 
 > [!TIP]
 > I recommend using [**SkNoise**](https://github.com/ReportCardsMC/SKNoise) to generate noise for your biomes/chunks (if you need that)
@@ -31,10 +27,11 @@ Pretty straight forward here, pick an ID and register your generator, we will la
 
 ## SECTIONS:
 (These are all optional, but some do rely on others. `height gen` and `block pop` require `chunk gen`)       
-`biome gen` = Generate the biomes to be placed in the world. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Biome-Gen-Section)     
-`chunk gen` = Generate your surface layer of your world. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Chunk-Gen-Section)     
-`height gen` = Tell Minecraft where the highest block in a chunk is for generating structures. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Heigh-Gen-Section)     
-`block pop` = Used to decorate after initial surface is generated (Structures can be placed during this stage). [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Block-Pop-Section)   
+- `biome gen` = Generate the biomes to be placed in the world. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Biome-Gen-Section)     
+- `noise gen` = This section is used to generate the basic terrain of the world.
+- `surface gen` = This section is used to apply the top surface layer on your terrain.
+- `height gen` = Tell Minecraft where the highest block in a chunk is for generating structures. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Heigh-Gen-Section)     
+- `block pop` = Used to decorate after initial surface is generated (Structures can be placed during this stage). [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Block-Pop-Section)   
 
 # WORLD CREATOR WITH GENERATOR:
 Now that we have registered our chunk generator, let's apply it to our world creator.    
@@ -52,19 +49,26 @@ on load:
 		load world from creator {_w}
 
 register chunk generator with id "mars":
-	chunk gen:
-		loop 16 times:
-			loop 16 times:
-				set {_x} to (loop-number-1) - 1
-				set {_z} to (loop-number-2) - 1
+	noise gen:
+		loop integers from 0 to 15:
+			loop integers from 0 to 15:
+				set {_x} to (loop-number-1)
+				set {_z} to (loop-number-2)
 
 				# This is a custom expression I have created in my own script, this is not from SkBee
 				# This is just meant to give you an idea of how noise works
-				set {_n} to biome noise at vector({_x} + (chunkdata chunk x * 16), 1, {_z} + (chunkdata chunk z * 16))
+				set {_n} to block noise at vector({_x} + (chunkdata chunk x * 16), 1, {_z} + (chunkdata chunk z * 16))
 				# Now we set the blocks from 0 to our noise level filling in our world
 				set chunkdata blocks within vector({_x}, 0, {_z}) and vector({_x}, {_n}, {_z}) to red_concrete[]
+	surface gen:
+		loop integers from 0 to 15:
+			loop integers from 0 to 15:
+				set {_x} to (loop-number-1)
+				set {_z} to (loop-number-2)
+				set {_y} to chunkdata highest block y at vector({_x}, 0, {_z})
+
 				# Now we set our surface layer
-				set chunkdata block at vector({_x}, {_n}, {_z}) to red_concrete_powder[]
+				set chunkdata block at vector({_x}, {_y}, {_z}) to red_concrete_powder[]
 	biome gen:
 		# Let's give our world a lil mars lookin biome
 		set chunkdata biome to crimson forest
