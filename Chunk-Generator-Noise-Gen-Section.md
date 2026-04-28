@@ -57,7 +57,8 @@ Here is how it looks in the world.
 ## Complex Example:
 In this example we're doing a little bit more work.    
 Again using noise maps to be able to determine where blocks are going.     
-Here we're going to have some ocean area and some higher mountains.
+Here we're going to have some ocean area and some higher mountains.    
+For the custom `biome noise` expression, you can find it on my [**Snippets**](https://github.com/ShaneBeee/SkriptSnippets/blob/master/snippets/chunkgenerator/vanilla-vanilla-decor.sk) repo.
 ```AppleScript
 noise gen:
 	loop 16 times:
