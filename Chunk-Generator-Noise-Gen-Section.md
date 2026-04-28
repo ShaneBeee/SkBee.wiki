@@ -55,11 +55,11 @@ Here is how it looks in the world.
 
 
 ## Complex Example:
-In this example we're doing a heck of a lot more work. Again using noise maps to be able to determine where blocks are going.    
-Also used in conjunction with a biome map to determine which blocks are placed per different types of biomes.   
-We also have an ocean/water layer in this as well.
+In this example we're doing a little bit more work.    
+Again using noise maps to be able to determine where blocks are going.     
+Here we're going to have some ocean area and some higher mountains.
 ```AppleScript
-chunk gen:
+noise gen:
 	loop 16 times:
 		loop 16 times:
 			set {_x} to (loop-number-1) - 1
@@ -70,49 +70,13 @@ chunk gen:
 
 			# Fill stone
 			set chunkdata blocks between vector({_x},-64,{_z}) and vector(({_x}),({_n}),({_z})) to stone[]
-			
 
-			# Place surface
-			loop integers between {_n} and {_top}:
-				set {_y} to loop-number-3
-				set {_biome} to calculated biome at vector({_x} + (16 * chunkdata chunk x), {_y}, {_z} + (16 * chunkdata chunk z))
-				
-				# Surface
-				if {_y} = {_n}:
-					if {_y} > 64:
-						if {_biome} = desert, badlands or beach:
-							set {_data} to sand[]
-						else if all:
-							{_biome} = mangrove swamp
-							chance of 45%
-						then:
-							set {_data} to mud[]
-						else:
-							set {_data} to grass_block[]
-					else:
-						set {_data} to sand[]
-
-				# Water
-				else if all:
-					{_y} > {_n}
-					{_y} < 64
-				then:
-					set {_data} to water[]
-
-				if {_data} is set:
-					set chunkdata block at vector({_x}, {_y}, {_z}) to {_data}
-					if {_data} is grass_block[] or mud[]:
-						set {_below} to dirt[]
-					else if {_data} is sand[]:
-						set {_below} to sandstone[]
-					if {_below} is set:
-						loop 3 times:
-							set {_yy} to loop-number-4
-							set chunkdata block at vector({_x}, {_y} - {_yy}, {_z}) to {_below}
-					delete {_data}
-					delete {_below}
+			# Fill water
+			if {_n} < 61:
+				set chunkdata blocks between vector({_x},{_n} + 1,{_z}) and vector(({_x}),61,({_z})) to water[]
 ```
 
 ## Visual:
 Here is how it looks in game:
-<img width="966" alt="Screenshot 2024-04-08 at 8 53 47 PM" src="https://github.com/ShaneBeee/SkBee/assets/20008482/41f07073-8072-4715-8c72-2363872821b7">
+<img width="966" alt="Screenshot 2026-04-27 at 5 42 29 PM" src="https://github.com/user-attachments/assets/1696aaf3-069f-48bd-84a5-bb859ace31af" />
+
