@@ -61,10 +61,10 @@ Here we're going to have some ocean area and some higher mountains.
 For the custom `biome noise` expression, you can find it on my [**Snippets**](https://github.com/ShaneBeee/SkriptSnippets/blob/master/snippets/chunkgenerator/vanilla-vanilla-decor.sk) repo.
 ```AppleScript
 noise gen:
-	loop 16 times:
-		loop 16 times:
-			set {_x} to (loop-number-1) - 1
-			set {_z} to (loop-number-2) - 1
+	loop integers between 0 and 15:
+		loop integers between 0 and 15:
+			set {_x} to (loop-number-1)
+			set {_z} to (loop-number-2)
 			set {_n} to block noise at ({_x} + (16 * chunkdata chunk x)), ({_z} + (16 * chunkdata chunk z))
 
 			set {_top} to {_n} if {_n} > 64 else 64
