@@ -1,7 +1,7 @@
 [**ChunkGen Home**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator)    
 
 # Surface Generation:
-After we're doing creating our noise terrain, let's give our surface a little love.
+After we're done creating our noise terrain, let's give our surface a little love.
 
 ## Expressions:
 You can use the same expressions from [**Noise Gen**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Noise-Gen-Section).
