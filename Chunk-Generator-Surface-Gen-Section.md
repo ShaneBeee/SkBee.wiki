@@ -1,1 +1,47 @@
-coming soon
+```applescript
+surface gen:
+	loop integers between 0 and 15:
+		loop integers between 0 and 15:
+			set {_x} to (loop-number-1)
+			set {_z} to (loop-number-2)
+			#set {_n} to chunkdata highest y at vector({_x}, 0, {_z})
+			set {_y} to block noise at ({_x} + (16 * chunkdata chunk x)), ({_z} + (16 * chunkdata chunk z))
+
+			set {_top} to {_n} if {_n} > 64 else 64
+			set {_biome} to calculated biome at vector({_x} + (16 * chunkdata chunk x), {_y}, {_z} + (16 * chunkdata chunk z))
+
+			# Place surface
+		
+			# Surface
+	
+			#if {_y} >= 61:
+			if any:
+				{_biome} = desert, badlands or beach
+				"%{_biome}%" contains "ocean"
+			then:
+				set {_data} to sand[]
+			else if all:
+				{_biome} = mangrove swamp
+				chance of 45%
+			then:
+				set {_data} to mud[]
+			else:
+				set {_data} to grass_block[]
+
+			if {_data} is set:
+				#if chunkdata block at vector({_x}, {_y}, {_z}) != water[] or air[]:
+				set chunkdata block at vector({_x}, {_y}, {_z}) to {_data}
+				if {_data} is grass_block[] or mud[]:
+					set {_below} to dirt[]
+				else if {_data} is sand[]:
+					set {_below} to sandstone[]
+				if {_below} is set:
+					loop 3 times:
+						set {_yy} to loop-number-3
+						set chunkdata block at vector({_x}, {_y} - {_yy}, {_z}) to {_below}
+				delete {_data}
+				delete {_below}
+```
+
+How it looks:
+<img width="966" alt="Screenshot 2026-04-27 at 6 24 21 PM" src="https://github.com/user-attachments/assets/464c61aa-2651-4cd0-a8cf-e73c67685506" />
