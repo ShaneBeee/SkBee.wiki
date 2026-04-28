@@ -1,3 +1,5 @@
+After we're doing creating our noise terrain, let's give our surface a little love.
+
 ```applescript
 surface gen:
 	loop integers between 0 and 15:
