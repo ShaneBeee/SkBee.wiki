@@ -51,7 +51,7 @@ noise gen:
 ```
 ## Visual:
 Here is how it looks in the world.      
-<img width="966" height="620" alt="Screenshot 2026-04-27 at 5 25 53 PM" src="https://github.com/user-attachments/assets/021a4523-affb-44f8-8b44-c50a57845b53" />
+<img width="1780" height="960" alt="Screenshot 2026-04-27 at 5 25 53 PM" src="https://github.com/user-attachments/assets/021a4523-affb-44f8-8b44-c50a57845b53" />
 
 
 ## Complex Example:
