@@ -45,3 +45,7 @@ surface gen:
 
 How it looks:
 <img width="966" alt="Screenshot 2026-04-27 at 6 24 21 PM" src="https://github.com/user-attachments/assets/464c61aa-2651-4cd0-a8cf-e73c67685506" />
+
+Same view but with vanilla decor turned on:
+<img width="966" alt="Screenshot 2026-04-27 at 6 29 12 PM" src="https://github.com/user-attachments/assets/24446589-be05-4615-a4d6-0d196af496a8" />
+
