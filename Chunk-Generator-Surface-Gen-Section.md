@@ -1,5 +1,10 @@
 After we're doing creating our noise terrain, let's give our surface a little love.
 
+# Expressions:
+You can use the same expressions from [**Noise Gen**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Noise-Gen-Section).
+
+# Examples:
+Working from our same code for the Noise Gen section, we'll apply a top layer surface.  
 ```applescript
 surface gen:
 	loop integers between 0 and 15:
