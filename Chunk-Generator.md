@@ -28,9 +28,9 @@ Pretty straight forward here, pick an ID and register your generator, we will la
 ## SECTIONS:
 (These are all optional, but some do rely on others. `height gen` and `block pop` require `chunk gen`)       
 - `biome gen` = Generate the biomes to be placed in the world. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Biome-Gen-Section)     
-- `noise gen` = This section is used to generate the basic terrain of the world.
-- `surface gen` = This section is used to apply the top surface layer on your terrain.
-- `height gen` = Tell Minecraft where the highest block in a chunk is for generating structures. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Heigh-Gen-Section)     
+- `noise gen` = This section is used to generate the basic terrain of the world. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Noise-Gen-Section) 
+- `surface gen` = This section is used to apply the top surface layer on your terrain. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Surface-Gen-Section) 
+- `height gen` = Tell Minecraft where the highest block in a chunk is for generating structures. [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Height-Gen-Section)     
 - `block pop` = Used to decorate after initial surface is generated (Structures can be placed during this stage). [**Further Reading**](https://github.com/ShaneBeee/SkBee/wiki/Chunk-Generator-Block-Pop-Section)   
 
 # WORLD CREATOR WITH GENERATOR:
