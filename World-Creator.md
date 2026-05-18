@@ -115,7 +115,7 @@ Here is an example of a Superflat world with 1 grass layer, 5 dirt layers and 1 
 on load:
 	set {_data} to "{""layers"": [{""block"": ""minecraft:bedrock"", ""height"": 1}, {""block"": ""minecraft:dirt"", ""height"": 5}, {""block"": ""minecraft:grass_block"", ""height"": 1}], ""features"": false, ""lakes"": false, ""structure_overrides"": ""minecraft:villages"", ""biome"": ""minecraft:plains""}"
 	set {_w} to new world creator:
-		key: "test:test2"
+		key: "my_worlds:my_flat_world"
 		generator_settings: {_data}
 		environment: normal
 		world_type: flat
