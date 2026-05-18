@@ -107,3 +107,18 @@ load world from {_w}
 Enjoy!!!
 
 Ok, I think that about sums this all up. Happy World Creating!!!
+
+
+## FLAT WORLD
+Here is an example of a Superflat world with 1 grass layer, 5 dirt layers and 1 bedrock layer.
+```vb
+on load:
+	set {_data} to "{""layers"": [{""block"": ""minecraft:bedrock"", ""height"": 1}, {""block"": ""minecraft:dirt"", ""height"": 5}, {""block"": ""minecraft:grass_block"", ""height"": 1}], ""features"": false, ""lakes"": false, ""structure_overrides"": ""minecraft:villages"", ""biome"": ""minecraft:plains""}"
+	set {_w} to new world creator:
+		key: "test:test2"
+		generator_settings: {_data}
+		environment: normal
+		world_type: flat
+
+	load world from creator {_w}
+```
