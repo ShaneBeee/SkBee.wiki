@@ -56,6 +56,7 @@ Tab completion allows you to manipulate the completion lists in a tab complete e
 Create your own custom worlds.   
 [**World Creator**](https://github.com/ShaneBeee/SkBee/wiki/World-Creator)    
 [**Void World**](https://github.com/ShaneBeee/SkBee/wiki/World-Creator#void-world)   
+[**Flat World**](https://github.com/ShaneBeee/SkBee/wiki/World-Creator#flat-world)
 
 # ==Chunk Generator==
 Create your own chunk generator      
