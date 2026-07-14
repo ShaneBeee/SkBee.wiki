@@ -7,6 +7,9 @@ This is an addon for [**Skript**](https://github.com/SkriptLang/Skript) which al
 # ==Switch Cases==
 Check out [**Switch Cases**](https://github.com/ShaneBeee/SkBee/wiki/Switch-Case) in SkBee.
 
+# ==Dialogs==
+Check out [**Dialogs**](https://github.com/ShaneBeee/SkBee/wiki/Dialogs) in SkBee.
+
 # ==Properties==
 Looking for some [Properties](https://github.com/ShaneBeee/SkBee/wiki/Properties)?
 
